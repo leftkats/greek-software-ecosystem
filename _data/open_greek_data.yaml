@@ -12,3 +12,10 @@ entries:
     description: >
       Curated pointers to open datasets about Greece—government open data (e.g. data.gov.gr),
       geodata, Greek Wikipedia dumps, and related sources for research and NLP.
+
+  - name: "liveVAT: statistics on Greek businesses"
+    url: https://livevat.gr/statistika
+    description: >
+      Businesses in Greece by trade and area: how many there are, how many open, and their
+      average turnover, from AADE, ELSTAT, Eurostat and the open data of GEMI, each with its
+      source and year. In Greek, free, no account. New companies by month as CSV (ODC-BY 1.0).
