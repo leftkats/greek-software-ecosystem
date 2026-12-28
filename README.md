@@ -20,7 +20,7 @@
 
 ## Overview
 
-**Greek Software Ecosystem** is a community-maintained collection for people exploring software and technology careers in Greece. This repository contains a list of **remote-first companies** — a **sortable remote jobs directory**, **curated remote job links** and tips, pointers to **Greek tech podcasts**, and a short list of **remote café / laptop-friendly workspace** resources—linked from the overview below.
+**Greek Software Ecosystem** is a community-maintained collection for people exploring software and technology careers in Greece. This repository contains a list of **remote-first companies** - a **sortable remote jobs directory**, **curated remote job links** and tips, pointers to **Greek tech podcasts**, and a short list of **remote café / laptop-friendly workspace** resources - linked from the overview below.
 
 
 Currently tracking **59** remote-first companies. The most common sectors are **Software Development** (11), **AI** (10), **IT Services** (5), **Consulting** (4), **Data** (3).
@@ -31,11 +31,11 @@ Currently tracking **59** remote-first companies. The most common sectors are **
 
 **What's in this repository**
 
-- **[engineering-hubs.md](docs/engineering-hubs.md)** — the sortable remote-first employer table: sectors, work policy, and talent portals.
-- **[search-queries-and-resources.md](docs/search-queries-and-resources.md)** — job search links, curated lists, and tips & notes.
-- **[greek-tech-podcasts.md](docs/greek-tech-podcasts.md)** — Greek tech & startup podcasts (video and audio).
-- **[open-source-projects.md](docs/open-source-projects.md)** — open source Greek tech projects on GitHub you can contribute to.
-- **[remote-cafe-resources.md](docs/remote-cafe-resources.md)** — remote café & laptop-friendly workspace guides (e.g. [Remote Work Café](https://remotework.cafe/)).
+- **[engineering-hubs.md](docs/engineering-hubs.md)** - the sortable remote-first employer table: sectors, work policy, and talent portals.
+- **[search-queries-and-resources.md](docs/search-queries-and-resources.md)** - job search links, curated lists, and tips & notes.
+- **[greek-tech-podcasts.md](docs/greek-tech-podcasts.md)** - Greek tech & startup podcasts (video and audio).
+- **[open-source-projects.md](docs/open-source-projects.md)** - open source Greek tech projects on GitHub you can contribute to.
+- **[remote-cafe-resources.md](docs/remote-cafe-resources.md)** - remote café & laptop-friendly workspace guides (e.g. [Remote Work Café](https://remotework.cafe/)).
 
 
 ---
@@ -82,7 +82,7 @@ This project is for **community and educational purposes only**. All data is agg
   All company names and links are the property of their respective owners.
 
 * **Accuracy:** Information is gathered from public sources. Company
-  policies and openings change frequently — always verify on the
+  policies and openings change frequently - always verify on the
   official company website. **Work policy** labels may be wrong;
   rely on each employer's own careers pages and URLs.
 

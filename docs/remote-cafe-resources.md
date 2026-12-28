@@ -2,7 +2,7 @@
 
 ← [README.md](../README.md)
 
-**Laptop-friendly cafés**, workspace finders, and **remote hubs** across Greece—curated for people who work away from a traditional office. Use the **table** or **map** view below (map pins need `lat`/`lng` in the YAML).
+**Laptop-friendly cafés**, workspace finders, and **remote hubs** across Greece - curated for people who work away from a traditional office. Use the **table** or **map** view below (map pins need `lat`/`lng` in the YAML).
 
 ---
 
@@ -34,7 +34,7 @@ Greek examples appear among global listings (e.g. **Thessaloniki**, **Cyclades**
 
 **Tags:** `wifi`, `power`, `all-day`, `brunch`, `coffee`
 
-All-day **restaurant and coffee spot** on Vissis 25 (former Dope site): specialty coffee (Qahwa), brunch, and an upper **mezzanine suited for laptop work** with natural light. Evenings shift to dining and cocktails—confirm laptop policy if you stay late.
+All-day **restaurant and coffee spot** on Vissis 25 (former Dope site): specialty coffee (Qahwa), brunch, and an upper **mezzanine suited for laptop work** with natural light. Evenings shift to dining and cocktails - confirm laptop policy if you stay late.
 
 ---
 
@@ -50,7 +50,7 @@ All-day **restaurant and coffee spot** on Vissis 25 (former Dope site): specialt
 
 **Tags:** `coworking`, `day-pass`, `meeting-rooms`, `private-offices`
 
-Independent **coworking and private offices** on the 5th–6th floors at Akadimias & Charilaou Trikoupi 18—one of Athens’ longest-running shared workspaces, run by its founders with flexible desks and meeting rooms.
+Independent **coworking and private offices** on the 5th-6th floors at Akadimias & Charilaou Trikoupi 18 - one of Athens’ longest-running shared workspaces, run by its founders with flexible desks and meeting rooms.
 
 ---
 
@@ -82,7 +82,7 @@ Independent **coworking and private offices** on the 5th–6th floors at Akadimi
 
 **Tags:** `coworking`, `events`, `social-innovation`, `day-pass`
 
-**Coworking, events, and community** for social innovation at Karaiskaki 28 (Psiri)—part of the global Impact Hub network, with open desks, private offices, and a garden-connected campus.
+**Coworking, events, and community** for social innovation at Karaiskaki 28 (Psiri) - part of the global Impact Hub network, with open desks, private offices, and a garden-connected campus.
 
 ---
 
@@ -98,7 +98,7 @@ Independent **coworking and private offices** on the 5th–6th floors at Akadimi
 
 **Tags:** `coworking`, `inclusion`, `childcare`, `meeting-rooms`
 
-Co-working and advocacy hub at Sokratous 29 (Omonia) with desks, meeting rooms, a podcast studio, and **WHEN Mini Hub** creative childcare—focused on gender equality and inclusive workplaces.
+Co-working and advocacy hub at Sokratous 29 (Omonia) with desks, meeting rooms, a podcast studio, and **WHEN Mini Hub** creative childcare - focused on gender equality and inclusive workplaces.
 
 ---
 
@@ -114,7 +114,7 @@ Co-working and advocacy hub at Sokratous 29 (Omonia) with desks, meeting rooms, 
 
 **Tags:** `coworking`, `web3`, `free`, `community`
 
-**Free coworking** and Web3 builder hub at Agiou Markou 22, powered by the Sui Foundation. Open Mon–Fri 10:00–19:00; email **suihubathens@sui.io** to reserve a slot.
+**Free coworking** and Web3 builder hub at Agiou Markou 22, powered by the Sui Foundation. Open Mon-Fri 10:00-19:00; email **suihubathens@sui.io** to reserve a slot.
 
 ---
 
@@ -130,7 +130,7 @@ Co-working and advocacy hub at Sokratous 29 (Omonia) with desks, meeting rooms, 
 
 **Tags:** `coworking`, `wifi`, `free`, `snappi-customers`
 
-**Free co-working** for Snappi bank customers at Korai 5, steps from Panepistimio metro—Wi‑Fi, coffee/tea, and a quiet city-centre space (book hourly slots on the Snappi site; Mon–Fri 10:00–17:00).
+**Free co-working** for Snappi bank customers at Korai 5, steps from Panepistimio metro - Wi‑Fi, coffee/tea, and a quiet city-centre space (book hourly slots on the Snappi site; Mon-Fri 10:00-17:00).
 
 ---
 
@@ -146,7 +146,7 @@ Co-working and advocacy hub at Sokratous 29 (Omonia) with desks, meeting rooms, 
 
 **Tags:** `coworking`, `day-pass`, `meeting-rooms`
 
-**Spaces / Regus** location at Solonos 53 & Sina Street (Kolonaki)—hot desks, dedicated desks, private offices, and meeting rooms near the Parliament and Benaki Museum.
+**Spaces / Regus** location at Solonos 53 & Sina Street (Kolonaki) - hot desks, dedicated desks, private offices, and meeting rooms near the Parliament and Benaki Museum.
 
 ---
 
@@ -162,11 +162,11 @@ Co-working and advocacy hub at Sokratous 29 (Omonia) with desks, meeting rooms, 
 
 **Tags:** `coworking`, `day-pass`, `meeting-rooms`
 
-**Spaces / Regus** on Ermou 56 in the retail heart of Athens—coworking, offices, and meeting rooms near Monastiraki and Syntagma metro.
+**Spaces / Regus** on Ermou 56 in the retail heart of Athens - coworking, offices, and meeting rooms near Monastiraki and Syntagma metro.
 
 ---
 
-## NXT – Private Offices
+## NXT - Private Offices
 
 **Website:** [https://thenxtcity.com/](https://thenxtcity.com/)
 
@@ -186,4 +186,4 @@ To add a café or remote hub, see **[contributing.md](../contributing.md)** (*Ho
 
 ---
 
-**Disclaimer:** This list is community-maintained. Hours, Wi‑Fi quality, and laptop policies change—confirm with the venue before visiting.
+**Disclaimer:** This list is community-maintained. Hours, Wi‑Fi quality, and laptop policies change - confirm with the venue before visiting.
