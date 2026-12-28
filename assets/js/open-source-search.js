@@ -12,6 +12,8 @@
     const rows = Array.from(tbody.querySelectorAll("tr.agtj-osp-row"));
     const total = rows.length;
     const countEl = document.getElementById("osp-filter-hint");
+    const emptyEl = document.getElementById("osp-empty");
+    const archived = countEl ? Number(countEl.dataset.archived || 0) : 0;
     const DEBOUNCE_MS = 160;
 
     let debounceTimer = null;
@@ -31,11 +33,14 @@
         if (countEl) {
             if (q) {
                 countEl.textContent =
-                    "Showing " + visible + " of " + total + " · press Esc to clear";
+                    "Showing " + visible + " of " + total;
             } else {
                 countEl.textContent =
-                    total + " repositories · sorted by GitHub stars (highest first)";
+                    total + " repositories" + (archived ? " · " + archived + " archived" : "");
             }
+        }
+        if (emptyEl) {
+            emptyEl.hidden = visible !== 0;
         }
     }
 

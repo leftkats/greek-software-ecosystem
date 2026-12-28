@@ -272,21 +272,9 @@ function initPolicyFilters() {
         const badge = row.querySelector(".policy-badge-slot");
         if (!badge) return;
 
-        const iconName = policy === "remote" ? "home_work" : policy === "hybrid" ? "swap_horiz" : "apartment";
-
         const label = policy === "on-site" ? "On-site" : policy.charAt(0).toUpperCase() + policy.slice(1);
 
-        badge.innerHTML = `
-                    <button type="button"
-                        class="policy-filter inline-flex items-center gap-1 px-1 rounded-full"
-                        data-policy="${policy}"
-                        aria-pressed="false"
-                        title="Filter by ${label}"
-                    >
-                        <span class="material-symbols-outlined text-[14px] leading-none">${iconName}</span>
-                        <span class="uppercase">${label}</span>
-                    </button>
-                `;
+        badge.innerHTML = `<button type="button" class="policy-filter" data-policy="${policy}" aria-pressed="false" title="Filter by ${label}">${label}</button>`;
 
         const btn = badge.querySelector("button.policy-filter");
         if (btn)
@@ -448,6 +436,16 @@ function updatePagination() {
     document.getElementById("prevBtn").disabled = currentPage === 1;
     document.getElementById("nextBtn").disabled = currentPage === totalPages;
     document.getElementById("paginationControls").style.display = totalPages > 1 ? "flex" : "none";
+    const jobsHint = document.getElementById("jobs-filter-hint");
+    const jobsEmpty = document.getElementById("jobs-empty");
+    const jobsTotal = allRows.length;
+    const jobsFiltered = filtered.length !== jobsTotal || query || activeSectors.length || activeLocations.length || activePolicies.length || activeIndustries.length || filterWorkableHiringOnly;
+    if (jobsHint) {
+        jobsHint.textContent = jobsFiltered
+            ? "Showing " + filtered.length + " of " + jobsTotal
+            : jobsTotal + " employers";
+    }
+    if (jobsEmpty) jobsEmpty.hidden = filtered.length !== 0;
     updateOpenRolesSortButtonUI();
     updateStatHeaderTriggersUI();
 }
@@ -476,7 +474,8 @@ function syncUrlFromState() {
     if (workableCountsEnabled && activeSort && ALLOWED_SORTS.has(activeSort) && activeSort !== "name") {
         params.set("sort", activeSort);
     } else params.delete("sort");
-    const next = `${window.location.pathname}?${params.toString()}`;
+    const query = params.toString();
+    const next = query ? `${window.location.pathname}?${query}` : window.location.pathname;
     window.history.replaceState({}, "", next);
 }
 
@@ -651,19 +650,12 @@ function initWorkableJobCounts() {
         try {
             const d = new Date(iso);
             if (Number.isNaN(d.getTime())) return iso;
-            const dateStr = d.toLocaleDateString("en-GB", {
+            return d.toLocaleDateString("en-GB", {
                 day: "numeric",
                 month: "short",
                 year: "numeric",
                 timeZone: "UTC",
             });
-            const timeStr = d.toLocaleTimeString("en-GB", {
-                hour: "2-digit",
-                minute: "2-digit",
-                hour12: false,
-                timeZone: "UTC",
-            });
-            return `${dateStr}, ${timeStr} UTC`;
         } catch (_) {
             return iso;
         }
@@ -706,7 +698,6 @@ function initWorkableJobCounts() {
         if (careerLink && careerLabel) {
             const roleLabel = n === 1 ? "1 open role" : `${n} open roles`;
             careerLabel.textContent = roleLabel;
-            careerLabel.classList.add("text-emerald-700", "dark:text-emerald-300");
             careerLink.classList.add("company-career-link-has-roles");
             careerLink.setAttribute("title", `View ${n === 1 ? "this role" : "these roles"} on Workable (Greece)`);
             careerLink.setAttribute("aria-label", `${roleLabel} - open Workable careers page`);
@@ -716,14 +707,8 @@ function initWorkableJobCounts() {
     if (totalEl) {
         if (numericRows === 0) {
             totalEl.textContent = "-";
-            totalEl.classList.remove("text-emerald-700", "dark:text-emerald-400");
         } else {
             totalEl.textContent = String(aggregateOpen);
-            if (aggregateOpen > 0) {
-                totalEl.classList.add("text-emerald-700", "dark:text-emerald-400");
-            } else {
-                totalEl.classList.remove("text-emerald-700", "dark:text-emerald-400");
-            }
         }
     }
 
@@ -737,7 +722,7 @@ function initWorkableJobCounts() {
     if (sublineEl && explainerEl) {
         if (!generatedAt && numericRows === 0) {
             explainerEl.innerHTML =
-                'No snapshot found. Run <code class="font-mono text-[11px]">just fetch</code> then <code class="font-mono text-[11px]">just index</code> (or the equivalent <code class="font-mono text-[11px]">uv run python -m greek_software_ecosystem.…</code>), or wait for CI.';
+                'No snapshot found. Run <code>just fetch</code> then <code>just index</code> (or the equivalent <code>uv run python -m greek_software_ecosystem.…</code>), or wait for CI.';
             sublineEl.textContent = "";
         } else if (generatedAt && numericRows === 0) {
             explainerEl.textContent =

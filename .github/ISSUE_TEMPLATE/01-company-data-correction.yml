@@ -8,7 +8,7 @@ body:
     attributes:
       value: |
         Use this when something in the employer table is incorrect (links, sectors, policy, etc.).
-        Updates are made via pull requests to `_data/companies/` — the more detail you give, the faster we can fix it.
+        Updates are made via pull requests to `_data/companies/` - the more detail you give, the faster we can fix it.
 
   - type: input
     id: company_name

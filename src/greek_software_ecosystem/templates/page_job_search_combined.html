@@ -8,71 +8,28 @@
 <script src="{{ assets_base }}/js/index.js"></script>
 {% endblock %}
 {% block main %}
-<section class="max-w-6xl mx-auto px-4 pt-6 pb-2" aria-labelledby="remote-jobs-hub-heading">
-    <div
-        class="agtj-hero-card rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/90 dark:bg-slate-900/70 shadow-soft dark:shadow-soft-dark p-4 sm:p-5">
-        <p class="text-[11px] font-mono uppercase tracking-widest text-cyan-700 dark:text-cyan-400">{{ page_kicker }}</p>
-        <h1 id="remote-jobs-hub-heading"
-            class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white mt-1.5">{{ page_title }}</h1>
+{# Policy labels and filters only earn their space when the list mixes policies. #}
+{% set policies = [("remote", "Remote"), ("hybrid", "Hybrid"), ("on-site", "On-site"), ("n/a", "N/A")] %}
+{% set mixed_policies = stats.policy_counts.get("remote", 0) != stats.total_companies %}
+{% include "_page_header.html" %}
+{% if mixed_policies or (show_workable_job_counts and stats.workable_companies_count) %}
+<div class="oc-lead oc-stats" role="region" aria-label="Remote jobs statistics">
+    {% if mixed_policies %}
+    {% for key, label in policies if stats.policy_counts.get(key, 0) %}
+    <button type="button" class="stat-header-policy" data-policy="{{ key }}" aria-pressed="false">{{ label }} {{ stats.policy_counts.get(key, 0) }}</button>
+    {% endfor %}
+    {% endif %}
+    {% if show_workable_job_counts and stats.workable_companies_count %}
+    <button type="button" id="statWorkableHiringBtn" aria-pressed="false" disabled
+        title="Show only companies with open Workable roles in Greece"><span id="workableLiveTotal">...</span> open roles via Workable</button>
+    <span id="workableLiveSummary" role="status" aria-live="polite"><span id="workableLiveExplainer"></span><span id="workableLiveSubline"></span></span>
+    {% endif %}
+</div>
+{% endif %}
 
-        <div class="mt-3 space-y-1" role="region" aria-label="Remote jobs statistics">
-            <p
-                class="text-xs sm:text-sm font-mono text-slate-600 dark:text-slate-300 leading-relaxed flex flex-wrap gap-x-2 gap-y-1 items-center">
-                <span>Remote employers {{ stats.total_companies }}</span>
-                <span aria-hidden="true">·</span>
-                <button type="button" class="stat-header-policy hover:text-slate-900 dark:hover:text-slate-100"
-                    data-policy="remote" aria-pressed="false" title="Show only remote companies">
-                    Remote {{ stats.policy_counts.get('remote', 0) }}
-                </button>
-                {% if stats.policy_counts.get('hybrid', 0) %}
-                <span aria-hidden="true">·</span>
-                <button type="button" class="stat-header-policy hover:text-slate-900 dark:hover:text-slate-100"
-                    data-policy="hybrid" aria-pressed="false" title="Show only hybrid companies">
-                    Hybrid {{ stats.policy_counts.get('hybrid', 0) }}
-                </button>
-                {% endif %}
-                {% if stats.policy_counts.get('on-site', 0) %}
-                <span aria-hidden="true">·</span>
-                <button type="button" class="stat-header-policy hover:text-slate-900 dark:hover:text-slate-100"
-                    data-policy="on-site" aria-pressed="false" title="Show only on-site companies">
-                    On-site {{ stats.policy_counts.get('on-site', 0) }}
-                </button>
-                {% endif %}
-                {% if stats.policy_counts.get('n/a', 0) %}
-                <span aria-hidden="true">·</span>
-                <button type="button" class="stat-header-policy hover:text-slate-900 dark:hover:text-slate-100"
-                    data-policy="n/a" aria-pressed="false" title="Show only N/A policy companies">
-                    N/A {{ stats.policy_counts.get('n/a', 0) }}
-                </button>
-                {% endif %}
-                {% if show_workable_job_counts and stats.workable_companies_count %}
-                <span aria-hidden="true">·</span>
-                <button type="button" id="statWorkableHiringBtn"
-                    class="stat-workable-hiring inline-flex items-center gap-1 hover:text-slate-900 dark:hover:text-slate-100"
-                    aria-pressed="false" disabled
-                    title="Show only companies with open Workable roles in Greece">
-                    <span id="workableLiveTotal"
-                        class="tabular-nums text-emerald-700 dark:text-emerald-400">...</span>
-                    <span>open roles via Workable</span>
-                </button>
-                {% endif %}
-            </p>
-            {% if show_workable_job_counts and stats.workable_companies_count %}
-            <p class="text-[11px] text-slate-500 dark:text-slate-400" id="workableLiveSummary" role="status"
-                aria-live="polite">
-                <span id="workableLiveExplainer">Build-time snapshot; embedded in this page.</span>
-                <span id="workableLiveSubline"></span>
-            </p>
-            {% endif %}
-        </div>
-
-        <div class="mt-3 space-y-2.5" role="region" aria-label="Search and filter remote employers">
-            {% include "_index_directory_toolbar_inner.html" %}
-        </div>
-    </div>
-</section>
-
-<section id="employers" class="scroll-mt-28 pb-10">
-    {% include "_index_directory_list.html" %}
-</section>
+{% include "_index_directory_toolbar_inner.html" %}
+{% include "_index_directory_list.html" %}
+{% set add_label = "Add an employer on GitHub" %}
+{% set add_href = github_repo_url ~ "/issues/new?template=02-add-company.yml" %}
+{% include "_add_on_github.html" %}
 {% endblock %}

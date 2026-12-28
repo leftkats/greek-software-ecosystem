@@ -4,7 +4,7 @@ What this PR changes (companies, job links, podcasts, workspaces, tooling, etc.)
 
 ## Repository rules (content PRs)
 
-- [ ] I edited **source data** under `_data/` (or `_data/companies/`) — **not** generated `docs/*.md` or `README.md` alone
+- [ ] I edited **source data** under `_data/` (or `_data/companies/`) - **not** generated `docs/*.md` or `README.md` alone
 - [ ] I ran **`just readme`** and/or **`just generate`** when outputs should change (or noted in the PR that maintainers should regenerate)
 - [ ] Regenerated `docs/*.md` / `README.md` are included in this PR if I ran the generators locally
 

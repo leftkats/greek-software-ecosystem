@@ -6,6 +6,7 @@
     const locationSelect = document.getElementById("ws-location-filter");
     const tbody = document.getElementById("ws-tbody");
     const countEl = document.getElementById("ws-filter-hint");
+    const emptyEl = document.getElementById("ws-empty");
     const tablePanel = document.getElementById("ws-table-panel");
     const mapPanel = document.getElementById("ws-map-panel");
     const btnTable = document.getElementById("ws-view-table");
@@ -20,7 +21,7 @@
         return;
     }
 
-    const rows = Array.from(tbody.querySelectorAll("tr.agtj-ws-row"));
+    const rows = Array.from(tbody.querySelectorAll(".agtj-ws-row"));
     const total = rows.length;
     const DEBOUNCE_MS = 160;
     const GREECE_CENTER = [39.074, 21.824];
@@ -28,7 +29,6 @@
 
     let debounceTimer = null;
     let mapInstance = null;
-    let tileLayer = null;
     let markerLayer = null;
     let activeView = "table";
     let allMarkers = [];
@@ -125,11 +125,14 @@
                     tableVisible +
                     " of " +
                     total +
-                    " · press Esc to clear search";
+                    "";
             } else {
                 countEl.textContent =
-                    total + " places · edit _data/cafe_resources.yaml to add more";
+                    total + " places";
             }
+        }
+        if (emptyEl) {
+            emptyEl.hidden = tableVisible !== 0;
         }
         if (mapCountEl) {
             if (allMarkers.length === 0 && locKey && cityBounds[locKey]) {
@@ -137,10 +140,10 @@
                     "Focused on " +
                     (locationSelect &&
                         locationSelect.options[locationSelect.selectedIndex].text.split(" (")[0]) +
-                    " — add lat/lng to show pins";
+                    ". No mapped places here yet.";
             } else if (allMarkers.length === 0) {
                 mapCountEl.textContent =
-                    "No mapped places yet — add lat/lng (or a Maps link with coordinates)";
+                    "No mapped places yet";
             } else if (hasFilter) {
                 mapCountEl.textContent =
                     "Showing " + mapVisible + " of " + allMarkers.length + " on map";
@@ -177,8 +180,6 @@
         updateCountHint();
         if (activeView === "map") {
             rebuildMapMarkers();
-        } else if (locKey) {
-            setView("map");
         }
     }
 
@@ -240,39 +241,12 @@
         });
     }
 
-    function isDarkTheme() {
-        return document.documentElement.classList.contains("dark");
-    }
-
-    function applyTileLayer() {
-        if (!mapInstance || typeof L === "undefined") {
-            return;
-        }
-        if (tileLayer) {
-            mapInstance.removeLayer(tileLayer);
-        }
-        if (isDarkTheme()) {
-            tileLayer = L.tileLayer(
-                "https://{s}.basemaps.cartocdn.com/dark_nolabels/{z}/{x}/{y}{r}.png",
-                {
-                    attribution:
-                        '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
-                    subdomains: "abcd",
-                    maxZoom: 19,
-                }
-            );
-        } else {
-            tileLayer = L.tileLayer(
-                "https://{s}.basemaps.cartocdn.com/light_nolabels/{z}/{x}/{y}{r}.png",
-                {
-                    attribution:
-                        '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> &copy; <a href="https://carto.com/attributions">CARTO</a>',
-                    subdomains: "abcd",
-                    maxZoom: 19,
-                }
-            );
-        }
-        tileLayer.addTo(mapInstance);
+    /* Same keyless OpenStreetMap tiles in both themes; index.css tones them down and inverts them for dark mode. */
+    function addTileLayer() {
+        L.tileLayer("https://tile.openstreetmap.org/{z}/{x}/{y}.png", {
+            attribution: '&copy; <a href="https://www.openstreetmap.org/copyright">OpenStreetMap</a> contributors',
+            maxZoom: 19,
+        }).addTo(mapInstance);
     }
 
     function rebuildMapMarkers() {
@@ -295,7 +269,18 @@
         }
         focusMapOnLocation(locKey, bounds);
         if (mapEmpty) {
-            mapEmpty.hidden = bounds.length > 0 || !!(locKey && cityBounds[locKey]);
+            const hasFilter = Boolean(getFilterQuery() || locKey);
+            const message = mapEmpty.querySelector("p");
+            if (bounds.length > 0) {
+                mapEmpty.hidden = true;
+            } else {
+                mapEmpty.hidden = false;
+                if (message) {
+                    message.textContent = hasFilter
+                        ? "No places match these filters."
+                        : "No mapped places yet.";
+                }
+            }
         }
         updateCountHint();
     }
@@ -308,8 +293,8 @@
         const card = mapEmpty.querySelector("div");
         if (card) {
             card.innerHTML =
-                '<p class="font-semibold text-slate-800 dark:text-slate-100">Map could not load</p>' +
-                '<p class="mt-1 text-xs leading-relaxed">' +
+                '<p>Map could not load</p>' +
+                '<p>' +
                 escapeHtml(message || "Leaflet failed to load. Refresh the page or check your network.") +
                 "</p>";
         }
@@ -329,7 +314,7 @@
             scrollWheelZoom: true,
             zoomControl: true,
         });
-        applyTileLayer();
+        addTileLayer();
         markerLayer = L.layerGroup().addTo(mapInstance);
         mapInstance.setView(GREECE_CENTER, GREECE_ZOOM);
         rebuildMapMarkers();
@@ -376,6 +361,17 @@
         });
     }
 
+    tbody.addEventListener("click", function (e) {
+        const btn = e.target.closest(".ws-details-btn");
+        if (!btn) {
+            return;
+        }
+        const open = btn.getAttribute("aria-expanded") !== "true";
+        btn.setAttribute("aria-expanded", open ? "true" : "false");
+        btn.textContent = open ? "Close" : "Details";
+        document.getElementById(btn.getAttribute("aria-controls")).hidden = !open;
+    });
+
     input.addEventListener("input", scheduleFilter);
     input.addEventListener("keydown", function (e) {
         if (e.key === "Escape") {
@@ -394,16 +390,6 @@
             applyFilters();
         });
     }
-
-    const themeObserver = new MutationObserver(function () {
-        if (mapInstance) {
-            applyTileLayer();
-        }
-    });
-    themeObserver.observe(document.documentElement, {
-        attributes: true,
-        attributeFilter: ["class"],
-    });
 
     updateCountHint();
 })();

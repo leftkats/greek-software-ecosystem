@@ -7,7 +7,7 @@ body:
   - type: markdown
     attributes:
       value: |
-        For broad questions, meta discussion, or anything else. If your request is about **company data**, please use one of the company-specific templates when possible — it helps triage faster.
+        For broad questions, meta discussion, or anything else. If your request is about **company data**, please use one of the company-specific templates when possible - it helps triage faster.
 
   - type: textarea
     id: topic

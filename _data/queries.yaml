@@ -1,4 +1,4 @@
-# SOURCE DATA — do not add job boards by editing docs/search-queries-and-resources.md
+# SOURCE DATA - do not add job boards by editing docs/search-queries-and-resources.md
 # (that file is overwritten by generate_readme; changes without this YAML are lost on the next build).
 #
 # Sections render as ## headings in docs/search-queries-and-resources.md (generate_readme)
@@ -17,7 +17,7 @@ sections:
         description: "Innovative Greeks (IGWork) search for data engineering roles with an Athens location focus."
       - name: "Kariera.gr: Tech Jobs"
         url: https://www.kariera.gr/en/jobs/it-telecoms
-        description: "Major Greek careers site — IT and telecoms job category."
+        description: "Major Greek careers site - IT and telecoms job category."
       - name: "LinkedIn: Data Engineer in Greece"
         url: https://www.linkedin.com/jobs/search/?keywords=Data%20Engineer&location=Greece
         description: "LinkedIn listings for data engineers with Greece as the location."
@@ -29,7 +29,7 @@ sections:
         description: "Independent publication on Greek startups, funding, and the local tech scene."
       - name: "Wellfound: Tech Jobs in Athens, Greece"
         url: https://wellfound.com/location/athens-greece
-        description: "Wellfound (formerly AngelList) — startup and tech roles tied to Athens."
+        description: "Wellfound (formerly AngelList) - startup and tech roles tied to Athens."
       - name: "Indeed Greece: IT jobs in Athens"
         url: https://gr.indeed.com/q-it-l-%CE%91%CE%B8%CE%AE%CE%BD%CE%B1-%CE%B8%CE%AD%CF%83%CE%B5%CE%B9%CF%82-%CE%B5%CF%81%CE%B3%CE%B1%CF%83%CE%AF%CE%B1%CF%82.html?vjk=b93f8fe12c26c296
         description: "Indeed Greece listings for IT positions in Athens."
@@ -38,16 +38,16 @@ sections:
         description: "NewJobs.gr search example for data engineering roles in Athens."
       - name: "Randstad: IT jobs remote all over Greece"
         url: https://www.randstad.gr/en/jobs/s-information-technology/attica/remote-all-over-greece/
-        description: "Randstad Greece — IT roles with a remote-across-Greece filter."
+        description: "Randstad Greece - IT roles with a remote-across-Greece filter."
       - name: "Glassdoor: Data Engineer jobs in Greece"
         url: https://www.glassdoor.com/Job/greece-data-engineer-jobs-SRCH_IL.0,6_IN100_KO7,20.htm
         description: "Glassdoor listings for data engineers in Greece (reviews and salaries alongside listings)."
       - name: "Elevate Greece: Startup job positions"
         url: https://elevategreece.gov.gr/el/theseis-ergasias/
-        description: "Official Elevate Greece portal — startup and innovation ecosystem job postings."
+        description: "Official Elevate Greece portal - startup and innovation ecosystem job postings."
       - name: "Jobs in Greece: Data Scientist jobs"
         url: https://www.jobs-greece.gr/JobAds/Data-Scientist-Jobs/all/EN/jobs-in-greece
-        description: "Jobs in Greece — example category search for data scientist roles."
+        description: "Jobs in Greece - example category search for data scientist roles."
       - name: "EuroJobs.ai: IT Jobs in Greece"
         url: https://eurojobs.ai/jobs/countries/greece
         description: "28,000+ IT jobs across Europe aggregated hourly from employers' own career pages (Greenhouse, Lever, Ashby, Workable, Personio and others). Filters for visa sponsorship, English-speaking teams, remote, and salary. Greece is one of the 22+ countries covered."

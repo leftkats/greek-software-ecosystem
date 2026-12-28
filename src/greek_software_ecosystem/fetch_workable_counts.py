@@ -53,7 +53,7 @@ _FALLBACK_REPO_SLUG = "leftkats/greek-software-ecosystem"
 
 
 def _repo_slug_for_requests() -> str:
-    """``owner/repo`` from ``_data/readme.yaml`` — same source as the published site."""
+    """``owner/repo`` from ``_data/readme.yaml`` - same source as the published site."""
     if _README_YAML.is_file():
         try:
             with _README_YAML.open(encoding="utf-8") as f:

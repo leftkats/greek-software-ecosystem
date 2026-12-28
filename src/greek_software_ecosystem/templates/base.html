@@ -4,6 +4,7 @@
 <head>
     <meta name="agtj-theme-cookie-path"
         content="{% if site_baseurl %}{{ site_baseurl }}/{% else %}/{% endif %}" />
+    <meta name="theme-color" content="#fdfcfc" />
     <script>
         (function () {
             try {
@@ -31,9 +32,15 @@
                 if (v === "dark") {
                     r.classList.add("dark");
                     r.classList.remove("light");
+                    document.querySelector('meta[name="theme-color"]').content = "#161414";
                 } else if (v === "light") {
                     r.classList.remove("dark");
                     r.classList.add("light");
+                }
+            } catch (e) { }
+            try {
+                if (localStorage.getItem("agtj-notice-dismissed") === "1") {
+                    document.documentElement.classList.add("agtj-notice-dismissed");
                 }
             } catch (e) { }
         })();
@@ -44,7 +51,6 @@
     <meta name="description" content="{{ og_description }}" />
     <meta name="keywords" content="{{ seo_keywords }}" />
     <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
-    <meta name="theme-color" content="#0f172a" />
     <meta name="color-scheme" content="light dark" />
     <link rel="canonical" href="{{ canonical_url }}" />
     <link rel="sitemap" type="application/xml" title="Sitemap" href="{{ sitemap_url }}" />
@@ -75,46 +81,36 @@
 
     <script type="application/ld+json">{{ schema_json_ld | safe }}</script>
 
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link
-        href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;600;700&display=swap"
-        rel="stylesheet" />
-    <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@300..700,0..1&display=swap"
-        rel="stylesheet" />
-    <script id="tailwind-config" src="{{ assets_base }}/js/tailwind-config.js"></script>
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
     <link rel="stylesheet" href="{{ assets_base }}/css/index.css" />
     {% block extra_head %}{% endblock %}
 </head>
 
-<body class="bg-surface dark:bg-surface-dark text-slate-900 dark:text-slate-100 min-h-screen antialiased">
-    <a href="#main-content"
-        class="absolute left-0 top-0 z-[100] -translate-y-full focus:translate-y-0 bg-cyan-600 text-white text-sm font-medium px-4 py-2.5 rounded-br-xl shadow-lg outline-none ring-2 ring-offset-2 ring-cyan-400 ring-offset-slate-900">Skip
-        to content</a>
-    <div class="absolute inset-0 pointer-events-none">
-        <div class="mx-auto max-w-6xl">
-            <div class="h-60 bg-gradient-to-b from-cyan-100/70 to-transparent dark:from-cyan-500/10"></div>
-        </div>
-    </div>
+<body>
+    <a href="#main-content" class="sr-only skip-link">Skip to content</a>
 
-    <div class="relative z-10">
-        <div
-            class="bg-slate-900 text-slate-100 agtj-site-px py-2 text-[11px] sm:text-xs tracking-wide leading-snug text-balance">
-            Open-source hub for remote-first software engineering careers in Greece — employers, job links, resources, and podcasts.
-            Static build; data may lag behind live company sites.
+    <header class="site-header">
+        <div class="agtj-notice" role="note" aria-label="Site notice">
+            <p>Community-maintained. Verify details with each company.</p>
+            <button type="button" id="noticeDismissBtn" aria-label="Dismiss notice" title="Dismiss notice">&times;</button>
         </div>
-
         {% include "_nav.html" %}
+    </header>
 
-        <div id="main-content">
-            {% block main %}{% endblock %}
+    <main id="main-content" tabindex="-1">
+        {% block main %}{% endblock %}
+    </main>
+
+    <footer class="site-footer" aria-label="Repository and disclaimer">
+        <div>
+            <a href="{{ github_repo_url }}">GitHub</a>
+            <a href="{{ github_repo_url }}/blob/main/contributing.md" target="_blank" rel="noopener noreferrer">Contribute</a>
+            <details>
+                <summary>Disclaimer</summary>
+                <div class="site-disclaimer">{% include "_site_footer_disclaimer_body.html" %}</div>
+            </details>
         </div>
-
-        {% block site_footer %}
-        <footer class="w-full mt-12 sm:mt-16" role="contentinfo" aria-label="Repository and disclaimer">
-            {% include "_site_footer_disclaimer_card.html" %}
-        </footer>
-        {% endblock %}
-    </div>
+    </footer>
 
     {% block body_scripts %}
     <script src="{{ assets_base }}/js/site-chrome.js"></script>

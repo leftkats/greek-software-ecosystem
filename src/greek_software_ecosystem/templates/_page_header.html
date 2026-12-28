@@ -1,0 +1,11 @@
+{# Shared page heading, identical position on every page. Expects: page_kicker, page_title; optional page_subtitle #}
+<header>
+    <p class="oc-kicker">[*] {{ page_kicker }}</p>
+    <h1 class="oc-display">{{ page_title }}</h1>
+    {% if page_subtitle %}
+    <p class="oc-lead">{{ page_subtitle }}</p>
+    {% endif %}
+    {% if page_updated_display or stars_updated_display %}
+    <p class="oc-updated">{% if page_updated_display %}Updated {{ page_updated_display }}{% endif %}{% if page_updated_display and stars_updated_display %} · {% endif %}{% if stars_updated_display %}Stars updated {{ stars_updated_display }}{% endif %}</p>
+    {% endif %}
+</header>

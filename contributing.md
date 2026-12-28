@@ -22,7 +22,7 @@ Thank you for wanting to improve this list! We love community contributions. To 
 1. Change the **source** file under `_data/` (or add a company YAML).
 2. Run **`just readme`** and/or **`just generate`** locally when you can.
 3. Include **both** the YAML and the regenerated outputs in the same PR when outputs change (maintainers can regenerate if you cannot).
-4. Never commit **only** a generated `.md` change with no `_data/` update — that pattern breaks on the next build (see [commit 8e82ef6](https://github.com/leftkats/greek-software-ecosystem/commit/8e82ef63f7be2ff08f36483036dce886632eb244) for a job-board link added only in Markdown).
+4. Never commit **only** a generated `.md` change with no `_data/` update - that pattern breaks on the next build (see [commit 8e82ef6](https://github.com/leftkats/greek-software-ecosystem/commit/8e82ef63f7be2ff08f36483036dce886632eb244) for a job-board link added only in Markdown).
 
 **Validation:** PRs that touch `_data/**` run **`just check`** in CI (`.github/workflows/pr-validation.yaml`).
 
@@ -40,7 +40,7 @@ This repository organizes its data under the `_data` directory. Below is a descr
 
 These files are **overwritten** by **`src/greek_software_ecosystem/generate_readme.py`** when you run **`just readme`** or **`just generate`**. The repo root **`README.md`** is generated with doc links prefixed by **`docs/`** so navigation works from the repository root (for example on GitHub).
 
-- **`README.md`** (root — what GitHub displays by default)
+- **`README.md`** (root - what GitHub displays by default)
 - **`docs/engineering-hubs.md`**
 - **`docs/search-queries-and-resources.md`**
 - **`docs/greek-tech-podcasts.md`**

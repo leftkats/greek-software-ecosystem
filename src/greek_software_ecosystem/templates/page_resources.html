@@ -1,81 +1,63 @@
 {% extends "base.html" %}
 {% block body_scripts %}
 {{ super() }}
-<script src="{{ assets_base }}/js/resources-search.js" defer></script>
+<script src="{{ assets_base }}/js/resources-search.js?v=3" defer></script>
 {% endblock %}
 {% block main %}
-<section class="max-w-6xl mx-auto px-4 pt-6 pb-3" aria-labelledby="res-heading">
-    <div
-        class="agtj-hero-card rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-white/90 dark:bg-slate-900/70 shadow-soft dark:shadow-soft-dark p-4 sm:p-5">
-        <p class="text-[11px] font-mono uppercase tracking-widest text-cyan-700 dark:text-cyan-400">{{ page_kicker }}</p>
-        <h1 id="res-heading" class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white mt-1.5">
-            {{ page_title }}</h1>
-        <p class="mt-2 max-w-3xl text-sm sm:text-base leading-snug text-slate-600 dark:text-slate-300">{{ page_subtitle }}</p>
+{% include "_page_header.html" %}
+{% if has_resource_rows %}
+<div class="oc-toolbar">
+    <div role="search">
+        <input type="search" id="res-filter-input" name="q" class="oc-field" autocomplete="off" enterkeyhint="search"
+            aria-label="Filter resource links" placeholder="Search by category, title, or description…" />
     </div>
-</section>
-
-<div class="max-w-6xl mx-auto px-4 pb-14">
-    {% if has_resource_rows %}
-    <div class="mt-2 flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between sm:gap-4">
-        <div class="w-full max-w-md" role="search" aria-label="Filter resource links">
-            <label for="res-filter-input" class="block text-[11px] font-mono uppercase tracking-wider text-slate-500 dark:text-slate-400 mb-1.5">Filter links</label>
-            <div class="relative">
-                <span class="pointer-events-none absolute left-3 top-1/2 -translate-y-1/2 text-slate-400 dark:text-slate-500" aria-hidden="true">
-                    <span class="material-symbols-outlined text-[1.25rem]">search</span>
-                </span>
-                <input type="search" id="res-filter-input" name="q" autocomplete="off" enterkeyhint="search"
-                    placeholder="Search by category, title, URL, or description…"
-                    class="w-full rounded-xl border border-slate-200 bg-white py-2.5 pl-10 pr-3 text-sm text-slate-900 shadow-sm placeholder:text-slate-400 focus:border-cyan-500 focus:outline-none focus:ring-2 focus:ring-cyan-500/30 dark:border-slate-600 dark:bg-slate-900 dark:text-slate-100 dark:placeholder:text-slate-500 dark:focus:border-cyan-500" />
-            </div>
-        </div>
-        <p id="res-filter-hint" class="text-sm text-slate-600 dark:text-slate-400 sm:pb-2 sm:text-right">
-            <span class="font-semibold text-slate-800 dark:text-slate-200">{{ resource_count }}</span> links
-        </p>
-    </div>
-    <div
-        class="mt-4 overflow-x-auto rounded-2xl border border-slate-200/90 dark:border-slate-700/90 bg-white/90 dark:bg-slate-900/50 shadow-sm ring-1 ring-slate-200/60 dark:ring-slate-700/50">
-        <div class="agtj-open-source-scroll max-h-[min(75vh,48rem)] overflow-y-auto overscroll-y-contain">
-            <table class="w-full min-w-[52rem] border-collapse text-left text-sm">
-                <thead>
-                    <tr
-                        class="sticky top-0 z-10 border-b border-slate-200 bg-slate-100/95 text-xs font-mono uppercase tracking-wide text-slate-600 shadow-[0_1px_0_0_rgb(15_23_42_/_0.06)] dark:border-slate-600 dark:bg-slate-800/95 dark:text-slate-300 dark:shadow-[0_1px_0_0_rgb(0_0_0_/_0.35)]">
-                        <th scope="col" class="w-[11rem] min-w-[9rem] px-3 py-3 sm:px-4">Category</th>
-                        <th scope="col" class="min-w-[14rem] px-3 py-3 sm:px-4">Link</th>
-                        <th scope="col" class="min-w-[12rem] px-3 py-3 sm:px-4">Description</th>
-                    </tr>
-                </thead>
-                <tbody id="res-tbody" class="divide-y divide-slate-200/90 dark:divide-slate-700/80">
-                    {% for row in resource_rows %}
-                    <tr
-                        class="agtj-res-row align-top odd:bg-white/90 even:bg-slate-50/70 dark:odd:bg-slate-900/35 dark:even:bg-slate-900/55"
-                        data-search="{{ row.search_text|e }}">
-                        <td class="px-3 py-3 text-sm text-slate-700 dark:text-slate-300 sm:px-4">
-                            {{ row.category }}
-                        </td>
-                        <td class="px-3 py-3 sm:px-4">
-                            <a href="{{ row.url }}" target="_blank" rel="noopener noreferrer"
-                                class="font-semibold text-cyan-800 underline-offset-2 hover:underline dark:text-cyan-300">{{ row.name }}</a>
-                            <div class="mt-1 break-all text-[11px] font-mono text-slate-500 dark:text-slate-500">{{ row.url }}</div>
-                        </td>
-                        <td
-                            class="px-3 py-3 text-slate-600 dark:text-slate-400 sm:px-4 [&_a]:text-cyan-700 [&_a]:underline dark:[&_a]:text-cyan-400 [&_code]:rounded [&_code]:bg-slate-100 [&_code]:px-1 [&_code]:text-xs dark:[&_code]:bg-slate-800 [&_p]:my-1 [&_p:first-child]:mt-0 [&_p:last-child]:mb-0">
-                            {{ row.description_html | safe }}
-                        </td>
-                    </tr>
-                    {% endfor %}
-                </tbody>
-            </table>
-        </div>
-    </div>
-    <p class="mt-4 text-xs leading-relaxed text-slate-500 dark:text-slate-500">
-        Search uses a precomputed text index per row (category, title, URL, description) so filtering stays fast with long lists.
-    </p>
-    {% else %}
-    <div
-        class="mt-6 rounded-2xl border border-dashed border-slate-300 dark:border-slate-600 bg-slate-50/50 dark:bg-slate-900/40 p-8 text-center text-sm text-slate-600 dark:text-slate-400">
-        No resource links configured. Edit <code class="font-mono text-cyan-700 dark:text-cyan-400">_data/queries.yaml</code> and
-        <code class="font-mono">_data/open_greek_data.yaml</code>, then run <code class="font-mono">just generate</code>.
-    </div>
-    {% endif %}
+    <p id="res-filter-hint" class="oc-hint">{{ resource_count }} links</p>
 </div>
+{% set res_labels = {
+    "Job boards, portals & search": ("Job boards", "Places to search for roles."),
+    "Curated awesome lists (GitHub)": ("Curated lists", "GitHub lists collected by others."),
+    "Open Greek data & public knowledge": ("Open data", "Public datasets and reference sites."),
+} %}
+<div class="res-cats" role="group" aria-label="Resource category">
+    <button type="button" class="res-cat is-active" data-category="" aria-pressed="true">All <span>{{ resource_count }}</span></button>
+    {% for group in resource_groups %}
+    {% set label = res_labels.get(group.category, (group.category, "")) %}
+    <button type="button" class="res-cat" data-category="{{ group.category|e }}" aria-pressed="false">{{ label[0] }} <span>{{ group.rows|length }}</span></button>
+    {% endfor %}
+</div>
+<div id="res-groups">
+    {% for group in resource_groups %}
+    {% set label = res_labels.get(group.category, (group.category, "")) %}
+    <section class="res-group" data-category="{{ group.category|e }}">
+        <h2 class="res-group-title"><span class="oc-mark" aria-hidden="true">[*]</span> {{ label[0] }} <span class="res-group-count">{{ group.rows|length }}</span></h2>
+        {% if label[1] %}<p class="res-group-lead">{{ label[1] }}</p>{% endif %}
+        <table class="oc-table">
+            <thead>
+                <tr>
+                    <th scope="col" style="width: 36%">Link</th>
+                    <th scope="col">Description</th>
+                </tr>
+            </thead>
+            <tbody>
+                {% for row in group.rows %}
+                <tr class="agtj-res-row" data-search="{{ row.search_text|e }}">
+                    <td class="is-wide">
+                        <a href="{{ row.url }}" target="_blank" rel="noopener noreferrer" class="oc-link">{{ row.name }}</a>
+                        <div class="oc-sub">{{ row.url.split("/")[2] | replace("www.", "") }}{% if row.added_display %} · Added {{ row.added_display }}{% endif %}</div>
+                    </td>
+                    <td class="is-wide oc-prose">{{ row.description_html | safe }}</td>
+                </tr>
+                {% endfor %}
+            </tbody>
+        </table>
+    </section>
+    {% endfor %}
+</div>
+<p id="res-empty" class="oc-empty" hidden>No links match this search.</p>
+{% else %}
+<p class="oc-empty">No resource links are listed yet.</p>
+{% endif %}
+{% set add_label = "Add a link on GitHub" %}
+{% set add_href = github_repo_url ~ "/blob/main/contributing.md#how-to-contribute-via-pull-request" %}
+{% include "_add_on_github.html" %}
 {% endblock %}

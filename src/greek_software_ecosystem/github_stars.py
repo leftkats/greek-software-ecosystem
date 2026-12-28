@@ -31,7 +31,7 @@ def parse_github_repo_url(url: str) -> tuple[str, str] | None:
 def format_compact_github_count(n: int | None) -> str:
     """Format star/fork counts for README + HTML tables: ``127_000`` → ``127K``; under 1k unchanged."""
     if n is None:
-        return "—"
+        return "-"
     if n < 0:
         return str(n)
     if n < 1000:

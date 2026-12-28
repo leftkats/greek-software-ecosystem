@@ -1,65 +1,55 @@
-<section class="max-w-6xl mx-auto px-4 pt-6 pb-4" aria-label="Introduction">
-    <div
-        class="agtj-hero-card rounded-2xl border border-slate-200/80 dark:border-slate-800 bg-gradient-to-br from-white/95 via-white/90 to-cyan-50/50 dark:from-slate-900/85 dark:via-slate-900/75 dark:to-slate-900/60 shadow-soft dark:shadow-soft-dark p-4 sm:p-5 ring-1 ring-slate-200/60 dark:ring-slate-700/50">
-        <p class="text-[11px] font-mono uppercase tracking-widest text-cyan-700 dark:text-cyan-400">Community · Open
-            data ·
-            Greece</p>
-        <h1 class="text-2xl sm:text-3xl font-extrabold tracking-tight text-slate-900 dark:text-white mt-1.5">Greek
-            Software
-            Ecosystem</h1>
-        <p class="mt-2 text-sm sm:text-base text-slate-600 dark:text-slate-300 max-w-3xl leading-snug">{{
-            site_tagline }}
-        </p>
-        <p class="mt-1.5 text-xs text-slate-500 dark:text-slate-400 max-w-3xl leading-snug">{{ site_intro_blurb }}</p>
+{% set page_kicker = "community directory" %}
+{% set page_title = "Greek Software Ecosystem" %}
+{% set page_subtitle = "Index of remote-first employers, open-source repos, podcasts, and workspaces in Greece." %}
+{% include "_page_header.html" %}
 
-        <div class="mt-4 grid gap-2.5 grid-cols-1 sm:grid-cols-2 xl:grid-cols-3">
-            <a href="{{ nav.job_search }}"
-                class="group rounded-xl border border-slate-200 dark:border-slate-700 bg-white/90 dark:bg-slate-900/50 p-4 hover:border-cyan-500/70 dark:hover:border-cyan-500/50 hover:shadow-md transition flex flex-col gap-2">
-                <span class="material-symbols-outlined text-cyan-600 dark:text-cyan-400 text-2xl"
-                    aria-hidden="true">work</span>
-                <span class="font-semibold text-slate-900 dark:text-white">Remote jobs</span>
-                <span class="text-xs text-slate-500 dark:text-slate-400 leading-snug">{% if show_workable_job_counts %}Remote-first employers hiring in Greece: sector &amp; location filters; Workable Greece counts. Boards &amp; links on Resources.{% else %}Remote-first employers hiring in Greece: sector &amp; location filters. Job boards &amp; links on Resources.{% endif %}</span>
-            </a>
-            <a href="{{ nav.resources }}"
-                class="group rounded-xl border border-slate-200 dark:border-slate-700 bg-white/90 dark:bg-slate-900/50 p-4 hover:border-cyan-500/70 dark:hover:border-cyan-500/50 hover:shadow-md transition flex flex-col gap-2">
-                <span class="material-symbols-outlined text-cyan-600 dark:text-cyan-400 text-2xl"
-                    aria-hidden="true">library_books</span>
-                <span class="font-semibold text-slate-900 dark:text-white">Resources</span>
-                <span class="text-xs text-slate-500 dark:text-slate-400 leading-snug">Remote job boards, awesome GitHub lists
-                    &amp; open Greek data</span>
-            </a>
-            <a href="{{ nav.podcasts }}"
-                class="group rounded-xl border border-slate-200 dark:border-slate-700 bg-white/90 dark:bg-slate-900/50 p-4 hover:border-cyan-500/70 dark:hover:border-cyan-500/50 hover:shadow-md transition flex flex-col gap-2">
-                <span class="material-symbols-outlined text-cyan-600 dark:text-cyan-400 text-2xl"
-                    aria-hidden="true">podcasts</span>
-                <span class="font-semibold text-slate-900 dark:text-white">Podcasts</span>
-                <span class="text-xs text-slate-500 dark:text-slate-400 leading-snug">Greek tech & startup shows</span>
-            </a>
-            <a href="{{ nav.open_source }}"
-                class="group rounded-xl border border-slate-200 dark:border-slate-700 bg-white/90 dark:bg-slate-900/50 p-4 hover:border-cyan-500/70 dark:hover:border-cyan-500/50 hover:shadow-md transition flex flex-col gap-2">
-                <span class="material-symbols-outlined text-cyan-600 dark:text-cyan-400 text-2xl"
-                    aria-hidden="true">code</span>
-                <span class="font-semibold text-slate-900 dark:text-white">Open source projects</span>
-                <span class="text-xs text-slate-500 dark:text-slate-400 leading-snug">Greek-related repos on GitHub—sorted by stars; stats at build. Same YAML as the repo docs.</span>
-            </a>
-            <div class="relative rounded-xl border border-slate-200 dark:border-slate-700 bg-slate-50/80 dark:bg-slate-900/40 p-4 flex flex-col gap-2 cursor-not-allowed select-none opacity-95"
-                role="group" aria-label="Community meetups — coming soon (not a link)">
-                <span
-                    class="absolute top-3 right-3 text-[10px] font-mono uppercase tracking-wider text-amber-800/90 dark:text-amber-300/90 border border-amber-400/45 dark:border-amber-500/35 rounded px-1.5 py-0.5 bg-amber-50/90 dark:bg-amber-950/50">Soon</span>
-                <span class="material-symbols-outlined text-slate-500 dark:text-slate-500 text-2xl"
-                    aria-hidden="true">groups</span>
-                <span class="font-semibold text-slate-700 dark:text-slate-200">Community meetups</span>
-                <span class="text-xs text-slate-500 dark:text-slate-400 leading-snug">User groups, meetups, and local
-                    tech gatherings—we’re assembling a directory.</span>
-            </div>
-            <a href="{{ nav.workspaces }}"
-                class="group rounded-xl border border-slate-200 dark:border-slate-700 bg-white/90 dark:bg-slate-900/50 p-4 hover:border-cyan-500/70 dark:hover:border-cyan-500/50 hover:shadow-md transition flex flex-col gap-2">
-                <span class="material-symbols-outlined text-cyan-600 dark:text-cyan-400 text-2xl"
-                    aria-hidden="true">local_cafe</span>
-                <span class="font-semibold text-slate-900 dark:text-white">Workspaces &amp; cafés</span>
-                <span class="text-xs text-slate-500 dark:text-slate-400 leading-snug">Laptop-friendly venues and
-                    directories—same YAML as the repository docs.</span>
-            </a>
+<h2 class="sr-only">Sections</h2>
+<ul class="oc-list">
+    <li>
+        <a href="{{ nav.job_search }}" class="oc-row">
+            <span class="oc-mark" aria-hidden="true">[*]</span>
+            <span class="oc-row-name">Remote jobs</span>
+            <span class="oc-row-desc">Remote-first employers hiring in Greece</span>
+            <span class="oc-row-count">{{ hub_employer_count }} employers</span>
+        </a>
+    </li>
+    <li>
+        <a href="{{ nav.resources }}" class="oc-row">
+            <span class="oc-mark" aria-hidden="true">[*]</span>
+            <span class="oc-row-name">Resources</span>
+            <span class="oc-row-desc">Job boards, lists, and open Greek data</span>
+            <span class="oc-row-count">{{ hub_resource_count }} links</span>
+        </a>
+    </li>
+    <li>
+        <a href="{{ nav.open_source }}" class="oc-row">
+            <span class="oc-mark" aria-hidden="true">[*]</span>
+            <span class="oc-row-name">Open source</span>
+            <span class="oc-row-desc">Greek GitHub projects, sorted by stars</span>
+            <span class="oc-row-count">{{ hub_repository_count }} repositories</span>
+        </a>
+    </li>
+    <li>
+        <a href="{{ nav.podcasts }}" class="oc-row">
+            <span class="oc-mark" aria-hidden="true">[*]</span>
+            <span class="oc-row-name">Podcasts</span>
+            <span class="oc-row-desc">Greek tech and startup shows</span>
+            <span class="oc-row-count">{{ hub_podcast_count }} podcasts</span>
+        </a>
+    </li>
+    <li>
+        <div class="oc-row oc-row-soon" role="group" aria-label="Community meetups - coming soon (not a link)">
+            <span class="oc-mark" aria-hidden="true">[]</span>
+            <span class="oc-row-name">Community meetups <span class="oc-tag">Coming soon</span></span>
+            <span class="oc-row-desc">User groups and meetups</span>
         </div>
-    </div>
-</section>
+    </li>
+    <li>
+        <a href="{{ nav.workspaces }}" class="oc-row">
+            <span class="oc-mark" aria-hidden="true">[*]</span>
+            <span class="oc-row-name">Workspaces &amp; cafés</span>
+            <span class="oc-row-desc">Laptop-friendly venues and directories</span>
+            <span class="oc-row-count">{{ hub_workspace_count }} places</span>
+        </a>
+    </li>
+</ul>

@@ -3,9 +3,9 @@ tagline: "The open-source pulse on remote-first IT and software jobs in Greece"
 description: >
   **Greek Software Ecosystem** is a community-maintained collection for people exploring
   software and technology careers in Greece. This repository contains a list of
-  **remote-first companies** — a **sortable remote jobs directory**, **curated remote job links**
+  **remote-first companies** - a **sortable remote jobs directory**, **curated remote job links**
   and tips, pointers to **Greek tech podcasts**, and a short list of **remote café /
-  laptop-friendly workspace** resources—linked from the overview below.
+  laptop-friendly workspace** resources - linked from the overview below.
 
 # Shown on the README overview, the site home hero, and the remote jobs page (Markdown; ``generate_index`` renders HTML).
 work_policy_notice: >
@@ -20,7 +20,7 @@ repo: "leftkats/greek-software-ecosystem"
 
 # Prose for Markdown files produced by greek_software_ecosystem.generate_readme
 # (outputs under docs/). Do not edit those generated *.md files by hand.
-# Use {issue_chooser_url} in engineering_hubs.disclaimer — replaced when generating engineering-hubs.md.
+# Use {issue_chooser_url} in engineering_hubs.disclaimer - replaced when generating engineering-hubs.md.
 # Omit disclaimer or leave it empty to use the built-in default (disclaimer is always emitted).
 generated_markdown:
   search_queries:
@@ -34,7 +34,7 @@ generated_markdown:
       Curated remote-first organizations, focus sectors, and talent links.
     disclaimer: >
       **Disclaimer:** This list is community-maintained and includes **remote-first companies only**.
-      Information may be incomplete, outdated, or incorrect—including **work policy** tags,
+      Information may be incomplete, outdated, or incorrect - including **work policy** tags,
       which are not verified with employers. Always confirm policies and openings on each
       company's official site. If you notice an error or want an update, please
       [open a GitHub issue]({issue_chooser_url}) (pick the template that fits).
@@ -42,11 +42,11 @@ generated_markdown:
     overview_links_paragraph: |
       **What's in this repository**
 
-      - **[engineering-hubs.md](engineering-hubs.md)** — the sortable remote-first employer table: sectors, work policy, and talent portals.
-      - **[search-queries-and-resources.md](search-queries-and-resources.md)** — job search links, curated lists, and tips & notes.
-      - **[greek-tech-podcasts.md](greek-tech-podcasts.md)** — Greek tech & startup podcasts (video and audio).
-      - **[open-source-projects.md](open-source-projects.md)** — open source Greek tech projects on GitHub you can contribute to.
-      - **[remote-cafe-resources.md](remote-cafe-resources.md)** — remote café & laptop-friendly workspace guides (e.g. [Remote Work Café](https://remotework.cafe/)).
+      - **[engineering-hubs.md](engineering-hubs.md)** - the sortable remote-first employer table: sectors, work policy, and talent portals.
+      - **[search-queries-and-resources.md](search-queries-and-resources.md)** - job search links, curated lists, and tips & notes.
+      - **[greek-tech-podcasts.md](greek-tech-podcasts.md)** - Greek tech & startup podcasts (video and audio).
+      - **[open-source-projects.md](open-source-projects.md)** - open source Greek tech projects on GitHub you can contribute to.
+      - **[remote-cafe-resources.md](remote-cafe-resources.md)** - remote café & laptop-friendly workspace guides (e.g. [Remote Work Café](https://remotework.cafe/)).
     development_section_blurb: >
       Setup, regeneration commands, and CI checks are documented in **[development.md](development.md)** (copy-paste shell blocks).
 
@@ -83,7 +83,7 @@ community:
     color: "5865F2"
     # Optional. Use {url} for the invite link, or omit for the default sentence.
     # description: |
-    #   **[Our Discord]({url})** — your text here.
+    #   **[Our Discord]({url})** - your text here.
 
 disclaimer: >
   This project is for **community and educational purposes only**.
@@ -98,7 +98,7 @@ disclaimer: >
     All company names and links are the property of their respective owners.
 
   * **Accuracy:** Information is gathered from public sources. Company
-    policies and openings change frequently — always verify on the
+    policies and openings change frequently - always verify on the
     official company website. **Work policy** labels may be wrong;
     rely on each employer's own careers pages and URLs.
 

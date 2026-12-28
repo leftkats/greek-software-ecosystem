@@ -73,15 +73,15 @@ _DEFAULT_EH_DISCLAIMER = (
 )
 _DEFAULT_README_OVERVIEW_LINKS = (
     "**What’s in this repository**\n\n"
-    f"- **[{ENGINEERING_HUBS_MD}]({ENGINEERING_HUBS_MD})** — the sortable remote-first employer "
+    f"- **[{ENGINEERING_HUBS_MD}]({ENGINEERING_HUBS_MD})** - the sortable remote-first employer "
     "table: sectors, work policy, and talent portals.\n"
-    f"- **[{SEARCH_QUERIES_MD}]({SEARCH_QUERIES_MD})** — job search links, "
+    f"- **[{SEARCH_QUERIES_MD}]({SEARCH_QUERIES_MD})** - job search links, "
     "curated lists, and tips & notes.\n"
-    f"- **[{GREEK_TECH_PODCASTS_MD}]({GREEK_TECH_PODCASTS_MD})** — Greek tech "
+    f"- **[{GREEK_TECH_PODCASTS_MD}]({GREEK_TECH_PODCASTS_MD})** - Greek tech "
     "& startup podcasts (video and audio).\n"
-    f"- **[{OPEN_SOURCE_PROJECTS_MD}]({OPEN_SOURCE_PROJECTS_MD})** — open source "
+    f"- **[{OPEN_SOURCE_PROJECTS_MD}]({OPEN_SOURCE_PROJECTS_MD})** - open source "
     "Greek tech projects on GitHub you can contribute to.\n"
-    f"- **[{REMOTE_CAFE_RESOURCES_MD}]({REMOTE_CAFE_RESOURCES_MD})** — remote "
+    f"- **[{REMOTE_CAFE_RESOURCES_MD}]({REMOTE_CAFE_RESOURCES_MD})** - remote "
     "café & laptop-friendly workspace guides (e.g. "
     "[Remote Work Café](https://remotework.cafe/))."
 )
@@ -189,7 +189,7 @@ def _append_query_bullets_to(out: list[str], query_items: list) -> None:
         if not name or not url:
             continue
         if desc:
-            out.append(f"- [{name}]({url}) — {desc}")
+            out.append(f"- [{name}]({url}) - {desc}")
         else:
             out.append(f"- [{name}]({url})")
 
@@ -377,7 +377,7 @@ def build_open_source_projects_markdown(data: dict | None) -> str:
 
     if not valid:
         lines.append(
-            "*No projects listed yet—add entries under `projects` in "
+            "*No projects listed yet - add entries under `projects` in "
             "`_data/open_source_projects.yaml` and run `just readme`.*"
         )
         lines.append("")
@@ -529,7 +529,7 @@ def build_remote_cafe_resources_markdown(
 
     if not valid_entries:
         lines.append(
-            "*No café resources yet—add `entries` to `_data/cafe_resources.yaml` "
+            "*No café resources yet - add `entries` to `_data/cafe_resources.yaml` "
             "and run `just readme`.*"
         )
         lines.append("")
@@ -970,9 +970,9 @@ def generate() -> None:
         color = p_colors.get(raw, "lightgrey")
         pbadge = f"![](https://img.shields.io/badge/-{raw}-{color}?style=flat-square)"
 
-        careers = f"[Careers]({c['careers_url']})" if c.get("careers_url") else "—"
+        careers = f"[Careers]({c['careers_url']})" if c.get("careers_url") else "-"
         lid = c.get("linkedin_company_id", "")
-        li = f"[LinkedIn](https://www.linkedin.com/company/{lid})" if lid else "—"
+        li = f"[LinkedIn](https://www.linkedin.com/company/{lid})" if lid else "-"
 
         sectors = ", ".join(f"`{s}`" for s in c.get("sectors", []))
 

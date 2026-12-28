@@ -43,7 +43,19 @@
             root.classList.remove("dark");
             root.classList.add("light");
         }
+        var meta = document.querySelector('meta[name="theme-color"]');
+        if (meta) meta.content = on ? "#161414" : "#fdfcfc";
         persist(on);
+    }
+
+    var noticeBtn = document.getElementById("noticeDismissBtn");
+    if (noticeBtn) {
+        noticeBtn.addEventListener("click", function () {
+            document.documentElement.classList.add("agtj-notice-dismissed");
+            try {
+                localStorage.setItem("agtj-notice-dismissed", "1");
+            } catch (e) { }
+        });
     }
 
     var btn = document.getElementById("themeToggleBtn");

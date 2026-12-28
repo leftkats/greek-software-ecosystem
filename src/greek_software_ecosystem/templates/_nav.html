@@ -1,48 +1,63 @@
-{# Primary site navigation. Expects: current_page #}
-{# Mobile: row1 = hub + site title + theme; row2 = horizontal-scroll nav pills. md+: single row. #}
-<nav aria-label="Primary"
-    class="sticky top-0 z-30 shadow-sm shadow-slate-900/5 dark:shadow-black/40 backdrop-blur-md bg-white/90 dark:bg-slate-950/90 border-b border-slate-200/90 dark:border-slate-800">
-    <div
-        class="max-w-6xl mx-auto agtj-site-px py-2.5 sm:py-3 flex flex-col gap-2.5 sm:gap-3 md:flex-row md:items-center md:justify-between md:gap-3 lg:gap-4">
-        <div class="flex items-center gap-2 sm:gap-3 min-w-0 md:contents">
-            <a href="{{ nav.home }}"
-                class="group flex min-w-0 flex-1 items-center gap-2 rounded-xl pr-1 md:inline-flex md:order-1 md:max-w-none md:flex-initial md:pr-0 hover:bg-slate-100/80 dark:hover:bg-slate-800/80 md:hover:bg-transparent md:dark:hover:bg-transparent focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950"
-                aria-label="Home — Greek Software Ecosystem">
-                <span
-                    class="inline-flex h-11 min-w-[2.75rem] shrink-0 items-center justify-center rounded-xl group-hover:bg-slate-100 dark:group-hover:bg-slate-800 md:group-hover:bg-transparent md:dark:group-hover:bg-transparent">
-                    <span class="material-symbols-outlined text-xl text-cyan-600 dark:text-cyan-400"
-                        aria-hidden="true">hub</span>
-                </span>
-                <span
-                    class="md:hidden min-w-0 flex-1 truncate text-left text-sm font-semibold tracking-tight text-slate-900 dark:text-white group-hover:text-cyan-800 dark:group-hover:text-cyan-200">
-                    Greek Software Ecosystem
-                </span>
-            </a>
-            <div class="flex items-center justify-end flex-shrink-0 md:order-3">
-                <button type="button" id="themeToggleBtn"
-                    class="w-11 h-11 shrink-0 rounded-xl inline-flex items-center justify-center hover:bg-slate-100 dark:hover:bg-slate-800 focus:outline-none focus-visible:ring-2 focus-visible:ring-cyan-500 focus-visible:ring-offset-2 dark:focus-visible:ring-offset-slate-950"
-                    title="Toggle dark mode" aria-label="Toggle dark mode">
-                    <span class="material-symbols-outlined" aria-hidden="true">contrast</span>
-                </button>
-            </div>
+{# Primary site navigation. Expects: current_page, nav #}
+{% set nav_items = [
+    ("home", nav.home, "Home"),
+    ("job-search", nav.job_search, "Remote jobs"),
+    ("resources", nav.resources, "Resources"),
+    ("open-source", nav.open_source, "Open source"),
+    ("podcasts", nav.podcasts, "Podcasts"),
+    ("workspaces", nav.workspaces, "Workspaces"),
+] %}
+<nav class="site-nav" aria-label="Primary">
+    <div class="site-nav-inner">
+        <a href="{{ nav.home }}" class="site-brand" aria-label="Home - Greek Software Ecosystem">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M12 9V5M12 15v4M9.4 10.5 6 8.5M14.6 13.5l3.4 2M14.6 10.5l3.4-2M9.4 13.5l-3.4 2" />
+                <circle cx="12" cy="12" r="3" fill="currentColor" />
+                <circle cx="12" cy="3.5" r="1.5" /><circle cx="12" cy="20.5" r="1.5" />
+                <circle cx="4.7" cy="7.8" r="1.5" /><circle cx="19.3" cy="16.2" r="1.5" />
+                <circle cx="19.3" cy="7.8" r="1.5" /><circle cx="4.7" cy="16.2" r="1.5" />
+            </svg>
+            <span>Greek Software Ecosystem</span>
+        </a>
+        <div class="site-links" id="siteLinks">
+            {% for key, href, label in nav_items %}
+            <a href="{{ href }}"{% if current_page == key %} aria-current="page"{% endif %}>{{ label }}</a>
+            {% endfor %}
         </div>
-        <div
-            class="agtj-nav-pills-scroll flex flex-nowrap md:flex-wrap items-stretch md:items-center gap-2 md:gap-x-2 lg:gap-x-2 overflow-x-auto md:overflow-visible md:order-2 md:flex-1 md:min-w-0 justify-start md:justify-center pb-0.5 md:pb-0 -mx-0.5 px-0.5 md:mx-0 md:px-0 text-xs sm:text-xs font-medium md:font-mono uppercase tracking-wide md:tracking-wide rounded-xl md:rounded-none bg-slate-100/90 dark:bg-slate-900/60 md:bg-transparent ring-1 ring-slate-200/80 dark:ring-slate-700/80 md:ring-0 p-1.5 md:p-0">
-            <a href="{{ nav.home }}"
-                class="nav-pill shrink-0 min-h-[2.75rem] inline-flex items-center rounded-lg px-3 py-2 md:px-2.5 md:py-1.5 {% if current_page == 'home' %}bg-white dark:bg-slate-800 text-cyan-900 dark:text-cyan-200 shadow-sm ring-1 ring-cyan-300/60 dark:ring-cyan-600/50 md:bg-cyan-100/80 md:dark:bg-cyan-950/50 md:shadow-none{% else %}text-slate-700 dark:text-slate-200 hover:bg-white/80 dark:hover:bg-slate-800/80 md:text-slate-600 md:dark:text-slate-300 md:hover:bg-slate-100 md:dark:hover:bg-slate-800{% endif %}"
-                {% if current_page=='home' %}aria-current="page" {% endif %}>Home</a>
-            <a href="{{ nav.job_search }}"
-                class="nav-pill shrink-0 min-h-[2.75rem] inline-flex items-center rounded-lg px-3 py-2 md:px-2.5 md:py-1.5 {% if current_page == 'job-search' %}bg-white dark:bg-slate-800 text-cyan-900 dark:text-cyan-200 shadow-sm ring-1 ring-cyan-300/60 dark:ring-cyan-600/50 md:bg-cyan-100/80 md:dark:bg-cyan-950/50 md:shadow-none{% else %}text-slate-700 dark:text-slate-200 hover:bg-white/80 dark:hover:bg-slate-800/80 md:text-slate-600 md:dark:text-slate-300 md:hover:bg-slate-100 md:dark:hover:bg-slate-800{% endif %}"
-                {% if current_page=='job-search' %}aria-current="page" {% endif %}>Remote jobs</a>
-            <a href="{{ nav.resources }}"
-                class="nav-pill shrink-0 min-h-[2.75rem] inline-flex items-center rounded-lg px-3 py-2 md:px-2.5 md:py-1.5 {% if current_page == 'resources' %}bg-white dark:bg-slate-800 text-cyan-900 dark:text-cyan-200 shadow-sm ring-1 ring-cyan-300/60 dark:ring-cyan-600/50 md:bg-cyan-100/80 md:dark:bg-cyan-950/50 md:shadow-none{% else %}text-slate-700 dark:text-slate-200 hover:bg-white/80 dark:hover:bg-slate-800/80 md:text-slate-600 md:dark:text-slate-300 md:hover:bg-slate-100 md:dark:hover:bg-slate-800{% endif %}"
-                {% if current_page=='resources' %}aria-current="page" {% endif %}>Resources</a>
-            <a href="{{ nav.open_source }}"
-                class="nav-pill shrink-0 min-h-[2.75rem] inline-flex items-center rounded-lg px-3 py-2 md:px-2.5 md:py-1.5 {% if current_page == 'open-source' %}bg-white dark:bg-slate-800 text-cyan-900 dark:text-cyan-200 shadow-sm ring-1 ring-cyan-300/60 dark:ring-cyan-600/50 md:bg-cyan-100/80 md:dark:bg-cyan-950/50 md:shadow-none{% else %}text-slate-700 dark:text-slate-200 hover:bg-white/80 dark:hover:bg-slate-800/80 md:text-slate-600 md:dark:text-slate-300 md:hover:bg-slate-100 md:dark:hover:bg-slate-800{% endif %}"
-                {% if current_page=='open-source' %}aria-current="page" {% endif %}>Open source</a>
-            <a href="{{ nav.podcasts }}"
-                class="nav-pill shrink-0 min-h-[2.75rem] inline-flex items-center rounded-lg px-3 py-2 md:px-2.5 md:py-1.5 {% if current_page == 'podcasts' %}bg-white dark:bg-slate-800 text-cyan-900 dark:text-cyan-200 shadow-sm ring-1 ring-cyan-300/60 dark:ring-cyan-600/50 md:bg-cyan-100/80 md:dark:bg-cyan-950/50 md:shadow-none{% else %}text-slate-700 dark:text-slate-200 hover:bg-white/80 dark:hover:bg-slate-800/80 md:text-slate-600 md:dark:text-slate-300 md:hover:bg-slate-100 md:dark:hover:bg-slate-800{% endif %}"
-                {% if current_page=='podcasts' %}aria-current="page" {% endif %}>Podcasts</a>
-        </div>
+        <button type="button" id="themeToggleBtn" class="site-theme" title="Toggle dark mode" aria-label="Toggle dark mode">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" />
+            </svg>
+        </button>
     </div>
+    <script>
+        /* Narrow screens: bring the current link into view before first paint. */
+        (function () {
+            var box = document.getElementById("siteLinks");
+            var cur = box.querySelector("[aria-current]");
+            function place() {
+                if (!cur || !box.clientWidth) return;
+                var left = cur.offsetLeft;
+                var right = left + cur.offsetWidth;
+                if (left < box.scrollLeft + 8 || right > box.scrollLeft + box.clientWidth - 8) {
+                    box.scrollLeft = Math.max(0, left - box.clientWidth / 2);
+                }
+            }
+            function fades() {
+                var max = box.scrollWidth - box.clientWidth;
+                var left = box.scrollLeft > 2;
+                var right = max > 2 && box.scrollLeft < max - 2;
+                var start = left ? "transparent 0, #000 1.1rem" : "#000 0";
+                var end = right ? "#000 calc(100% - 1.5rem), transparent 100%" : "#000 100%";
+                box.style.maskImage = "linear-gradient(to right, " + start + ", " + end + ")";
+                box.style.webkitMaskImage = box.style.maskImage;
+            }
+            place();
+            fades();
+            requestAnimationFrame(function () { place(); fades(); });
+            box.addEventListener("scroll", fades, { passive: true });
+            window.addEventListener("resize", function () { place(); fades(); });
+        })();
+    </script>
 </nav>

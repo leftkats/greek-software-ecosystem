@@ -4,7 +4,7 @@ This directory holds **structured source data** for the Greek Software Ecosystem
 
 ## Rules
 
-- **Always edit files here first** — not `docs/*.md` or root `README.md` (those are generated).
+- **Always edit files here first** - not `docs/*.md` or root `README.md` (those are generated).
 - After YAML changes, run **`just readme`** and/or **`just generate`** and commit regenerated files in the same PR when possible.
 - See **[contributing.md → Repository rules](../contributing.md#repository-rules-read-this-first)** for the full source → output map.
 
@@ -17,6 +17,6 @@ This directory holds **structured source data** for the Greek Software Ecosystem
 | **`open_source_projects.yaml`** | Greek-related **open source** GitHub projects (`title`, `url`, `description`). Feeds **[docs/open-source-projects.md](../docs/open-source-projects.md)**, **`open-source.html`**, and the main readme overview. |
 | **`open_source_github_stats.yaml`** | **Generated** star/fork counts per `owner/repo` (from the GitHub API). Written by **`just fetch-open-source-stats`**; read by **`just readme`** / **`just index`** for sorting and display. Do not edit by hand. |
 | **`cafe_resources.yaml`** | Laptop-friendly **cafés**, workspace **directories**, and **remote hubs** (`kind: cafe`, `directory`, or `remote_hub`). Feeds **[docs/remote-cafe-resources.md](../docs/remote-cafe-resources.md)** and searchable **`workspaces.html`**. |
-| **`workable_counts.yaml`** | **Generated** snapshot of open-role counts from Workable's public API (per slug, totals, timestamps). Refreshed by **`just fetch`** / CI—do not edit by hand unless you know what you are doing. |
+| **`workable_counts.yaml`** | **Generated** snapshot of open-role counts from Workable's public API (per slug, totals, timestamps). Refreshed by **`just fetch`** / CI - do not edit by hand unless you know what you are doing. |
 
 For contribution rules, validation, and examples, see **[contributing.md](../contributing.md)**.

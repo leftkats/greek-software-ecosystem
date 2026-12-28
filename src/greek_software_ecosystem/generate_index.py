@@ -2,14 +2,14 @@
 
 Data flow
 ---------
-1. ``_data/companies/*.yaml`` — one file per company (sectors, locations, careers URLs, policies).
+1. ``_data/companies/*.yaml`` - one file per company (sectors, locations, careers URLs, policies).
    Coarse **industries** (≤20, for the dropdown) are derived from ``sectors`` via
    ``greek_software_ecosystem.industry_clusters`` at build time. **Locations** are Greece-focused:
    known non-Greek place names are dropped (see ``_NON_GREEK_LOCATIONS_CASEFOLD``),
    and common Greek spelling variants are canonicalised in ``normalize_location``.
 2. This module normalises rows and sets ``workable_slug`` for apply.workable.com URLs
    (see ``greek_software_ecosystem.workable_apply_slug``).
-3. ``_data/workable_counts.yaml`` — Greece ``incountry`` counts per slug, from
+3. ``_data/workable_counts.yaml`` - Greece ``incountry`` counts per slug, from
    ``python -m greek_software_ecosystem.fetch_workable_counts`` (server-side; avoids browser CORS).
    Embedded in the page for badges, header totals, sort, and hiring-only filter.
 4. ``templates/index_template.html`` → ``index.html`` (hub); ``page_job_search_combined.html`` →
@@ -21,8 +21,8 @@ Data flow
 
 Run
 ---
-* ``uv run python -m greek_software_ecosystem.generate_index`` — render (use existing snapshot YAML if any).
-* ``uv run python -m greek_software_ecosystem.generate_index --fetch-workable`` — fetch then render.
+* ``uv run python -m greek_software_ecosystem.generate_index`` - render (use existing snapshot YAML if any).
+* ``uv run python -m greek_software_ecosystem.generate_index --fetch-workable`` - fetch then render.
 
 CI: ``.github/workflows/sync-on-main-merge.yaml`` runs on ``main`` (push, weekly,
 manual): refreshes ``_data/workable_counts.yaml`` on schedule, regenerates readme /
@@ -52,6 +52,13 @@ from greek_software_ecosystem.industry_clusters import (
     sort_industries_for_filter,
 )
 from greek_software_ecosystem.generate_readme import build_remote_cafe_resources_markdown
+from greek_software_ecosystem.data_freshness import (
+    company_key,
+    load_data_freshness,
+    podcast_key,
+    repo_key,
+    url_key,
+)
 from greek_software_ecosystem.github_stars import (
     format_compact_github_count,
     load_open_source_github_stats_yaml,
@@ -79,7 +86,7 @@ OUTPUT_RESOURCES = "resources.html"
 OUTPUT_PODCASTS = "podcasts.html"
 OUTPUT_WORKSPACES = "workspaces.html"
 OUTPUT_OPEN_SOURCE = "open-source.html"
-ITEMS_PER_PAGE = 20
+ITEMS_PER_PAGE = 30
 WORKABLE_SNAPSHOT_PATH = WORKABLE_COUNTS_YAML
 PODCASTS_YAML = Path("_data/podcasts.yaml")
 CAFE_RESOURCES_YAML = Path("_data/cafe_resources.yaml")
@@ -91,7 +98,7 @@ OPEN_SOURCE_GITHUB_STATS_YAML = Path("_data/open_source_github_stats.yaml")
 FIRST_CARD_DESC_MAX = 130
 
 # ``open-source.html`` hero (YAML ``intro`` still feeds ``just readme`` / docs only).
-OSP_HERO_SUBTITLE = "Greek-related GitHub repos sorted by stars (counts at build). "
+OSP_HERO_SUBTITLE = "Greek-related GitHub projects, sorted by stars."
 
 # Per-page ``meta name="keywords"`` (unique, topical; home keeps ``load_site_meta`` defaults).
 _SEO_KW_JOB = (
@@ -144,7 +151,7 @@ def navigation_hrefs(site_baseurl: str, *, local_flat: bool) -> dict[str, str]:
 
     Local preview uses **relative** paths (no leading ``/``) so nav and assets work when the site is
     served under a subpath (e.g. Live Server), from ``python -m http.server`` at the repo root, or
-    via ``file://`` — root-absolute ``/…`` URLs break in those cases.
+    via ``file://`` - root-absolute ``/…`` URLs break in those cases.
     """
     if local_flat:
         return {
@@ -213,7 +220,7 @@ def load_site_meta() -> dict:
     origin = "https://leftkats.github.io/greek-software-ecosystem"
     title = "Greek Software Ecosystem"
     desc = (
-        "A community-maintained list of remote-first employers hiring for technology roles in Greece — "
+        "A community-maintained list of remote-first employers hiring for technology roles in Greece - "
         "sectors, careers, and remote job resources."
     )
     repo_slug = "leftkats/greek-software-ecosystem"
@@ -261,7 +268,7 @@ def load_site_meta() -> dict:
         "document_title": document_title,
         "og_description": desc,
         "og_image_url": og_image_url,
-        "og_image_alt": f"{title} — preview image",
+        "og_image_alt": f"{title} - preview image",
         "og_site_name": title,
         "github_repo_url": github_repo_url,
         "seo_keywords": seo_keywords,
@@ -520,7 +527,7 @@ def load_readme_hero() -> tuple[str, str]:
     default_tag = "The open-source pulse on remote-first IT and software jobs in Greece"
     default_intro = (
         "Browse remote jobs, remote-first employers, job boards, curated lists, remote café guides, and "
-        "podcasts—aligned with the GitHub repository."
+        "podcasts - aligned with the GitHub repository."
     )
     if not _README_YAML.is_file():
         return default_tag, default_intro
@@ -714,19 +721,23 @@ def build_resources_table_rows(
     return rows
 
 
-_WORKSPACE_KIND_META: dict[str, tuple[str, str]] = {
-    "directory": (
-        "Directory",
-        "border-violet-200 bg-violet-50 text-violet-800 dark:border-violet-800/80 dark:bg-violet-950/50 dark:text-violet-200",
-    ),
-    "cafe": (
-        "Café",
-        "border-amber-200 bg-amber-50 text-amber-900 dark:border-amber-800/80 dark:bg-amber-950/50 dark:text-amber-200",
-    ),
-    "remote_hub": (
-        "Remote hub",
-        "border-cyan-200 bg-cyan-50 text-cyan-900 dark:border-cyan-800/80 dark:bg-cyan-950/50 dark:text-cyan-200",
-    ),
+def group_resource_rows(rows: list[dict]) -> list[dict]:
+    """Keep YAML order: one section per category, in first-seen order."""
+    groups: list[dict] = []
+    index: dict[str, int] = {}
+    for row in rows:
+        category = row.get("category") or ""
+        if category not in index:
+            index[category] = len(groups)
+            groups.append({"category": category, "rows": []})
+        groups[index[category]]["rows"].append(row)
+    return groups
+
+
+_WORKSPACE_KIND_LABELS: dict[str, str] = {
+    "directory": "Directory",
+    "cafe": "Café",
+    "remote_hub": "Remote hub",
 }
 
 
@@ -872,26 +883,16 @@ def _workspace_primary_location_label(location: str) -> str | None:
 
 
 def build_workspace_location_filters(rows: list[dict]) -> list[dict]:
-    """Distinct location labels from entries (with counts), plus major Greek cities for map focus."""
+    """Distinct location labels from entries, with counts. Empty cities stay off the filter."""
     counts: Counter[str] = Counter()
     for row in rows:
         label = _workspace_primary_location_label(row.get("location") or "")
         if label:
             counts[label] += 1
-    from_data = [
+    return [
         {"label": label, "key": label.lower(), "count": count}
         for label, count in sorted(counts.items(), key=lambda x: (-x[1], x[0].lower()))
     ]
-    seen_keys = {item["key"] for item in from_data}
-    extras: list[dict] = []
-    for key in sorted(_WORKSPACE_CITY_MAP_VIEWS.keys()):
-        if key in seen_keys:
-            continue
-        label = key.replace("-", " ").title()
-        if key == "thessaloniki":
-            label = "Thessaloniki"
-        extras.append({"label": label, "key": key, "count": 0})
-    return from_data + sorted(extras, key=lambda x: x["label"].lower())
 
 
 def build_workspace_table_rows(
@@ -919,9 +920,7 @@ def build_workspace_table_rows(
         coords = _parse_entry_coordinates(ent)
         lat = coords[0] if coords else None
         lng = coords[1] if coords else None
-        type_label, type_badge_class = _WORKSPACE_KIND_META.get(
-            kind, ("Place", "border-slate-200 bg-slate-50 text-slate-700 dark:border-slate-600 dark:bg-slate-800 dark:text-slate-300")
-        )
+        type_label = _WORKSPACE_KIND_LABELS.get(kind, "Place")
         location = (ent.get("location") or "").strip()
         google_maps_url = (ent.get("google_maps_url") or "").strip()
         raw_tags = ent.get("tags")
@@ -955,7 +954,6 @@ def build_workspace_table_rows(
                 "row_id": row_id,
                 "type_label": type_label,
                 "type_kind": kind,
-                "type_badge_class": type_badge_class,
                 "title": title,
                 "url": url,
                 "location": location,
@@ -1049,11 +1047,13 @@ def load_workspace_page_context(
     }
 
 
-def load_podcasts_page_data() -> dict:
+def load_podcasts_page_data(added_display: dict[str, str] | None = None) -> dict:
     """YAML → structured data for ``page_podcasts.html`` (summary table)."""
     out: dict = {
         "summary_table_html": "",
+        "podcast_count": 0,
     }
+    added_display = added_display or {}
     if not PODCASTS_YAML.is_file():
         return out
     try:
@@ -1069,6 +1069,9 @@ def load_podcasts_page_data() -> dict:
         for p in (data.get("podcasts") or [])
         if isinstance(p, dict) and (p.get("title") or "").strip()
     ]
+    for pod in raw_podcasts:
+        pod["added_display"] = added_display.get(podcast_key(str(pod.get("title") or "")), "")
+    out["podcast_count"] = len(raw_podcasts)
     if raw_podcasts:
         out["summary_table_html"] = podcast_summary_table_html(raw_podcasts)
 
@@ -1116,8 +1119,8 @@ def _open_source_row_search_text(
         title,
         url,
         desc_raw,
-        stars_display.replace("—", " "),
-        forks_display.replace("—", " "),
+        stars_display.replace("-", " "),
+        forks_display.replace("-", " "),
     ]
     if is_archived:
         parts.append("archived")
@@ -1173,7 +1176,7 @@ def load_open_source_projects_page(
         if not stats_cache and total > 0:
             print(
                 "Open source: no _data/open_source_github_stats.yaml (or empty). "
-                "Star/fork columns show —. Run: just fetch-open-source-stats",
+                "Star/fork columns show -. Run: just fetch-open-source-stats",
                 file=sys.stderr,
                 flush=True,
             )
@@ -1186,7 +1189,7 @@ def load_open_source_projects_page(
             )
     else:
         print(
-            "Open source: skipping cached GitHub stats (stars/forks show as —).",
+            "Open source: skipping cached GitHub stats (stars/forks show as -).",
             file=sys.stderr,
             flush=True,
         )
@@ -1225,6 +1228,7 @@ def load_open_source_projects_page(
             {
                 "title": title_s,
                 "url": url_s,
+                "owner": (parse_github_repo_url(url_s) or ("",))[0],
                 "stars": stars,
                 "forks": forks,
                 "stars_display": stars_display,
@@ -1403,7 +1407,7 @@ def run_generate_index(
     """Load YAML, snapshot, render ``index.html`` and static resource subpages.
 
     Set ``local_flat=True`` (``--local`` or ``AGTJ_LOCAL``) for sibling ``*.html`` links,
-    relative ``assets/``, and no YAML front matter — suitable for ``python -m http.server``
+    relative ``assets/``, and no YAML front matter - suitable for ``python -m http.server``
     from the repo root without Jekyll.
 
     Set ``skip_github_stats=True`` to skip per-repo GitHub API calls (fast local iteration).
@@ -1415,6 +1419,13 @@ def run_generate_index(
             flush=True,
         )
         companies_data = load_companies()
+        freshness = load_data_freshness(_REPO_ROOT)
+        if freshness.get("site_updated_display"):
+            print(
+                f"Data freshness: directory updated {freshness['site_updated_display']}.",
+                file=sys.stderr,
+                flush=True,
+            )
 
         if not companies_data:
             print("No companies found in source.")
@@ -1483,6 +1494,10 @@ def run_generate_index(
             c["locations"] = loc_deduped
             # Card / row data: only this company’s offices (never the global directory list).
             c["office_locations"] = loc_deduped
+            c["added_display"] = freshness["added_display"]["employers"].get(
+                company_key(str(c.get("name") or "")),
+                "",
+            )
 
             for s in c.get("sectors", []):
                 all_sectors.add(s)
@@ -1523,6 +1538,41 @@ def run_generate_index(
 
     _workable_snapshot = load_workable_snapshot()
     _meta = apply_site_navigation_context(load_site_meta(), local_flat=local_flat)
+    resource_rows = build_resources_table_rows(
+        query_sections=job_sections,
+        awesome_queries=awesome_queries,
+        open_greek_data_queries=open_greek_data_queries,
+        github_repo_url=_meta["github_repo_url"],
+        site_baseurl=_meta["site_baseurl"],
+        local_flat=local_flat,
+    )
+    for row in resource_rows:
+        row["added_display"] = freshness["added_display"]["resources"].get(
+            url_key(str(row.get("url") or "")),
+            "",
+        )
+    pod_page = load_podcasts_page_data(freshness["added_display"]["podcasts"])
+    ws_page = load_workspace_page_context(
+        github_repo_url=_meta["github_repo_url"],
+        site_baseurl=_meta["site_baseurl"],
+        local_flat=local_flat,
+    )
+    osp_page = load_open_source_projects_page(
+        _meta["github_repo_url"],
+        site_baseurl=_meta["site_baseurl"],
+        local_flat=local_flat,
+        skip_github_stats=skip_github_stats,
+    )
+    for row in ws_page["workspace_rows"]:
+        row["added_display"] = freshness["added_display"]["workspaces"].get(
+            url_key(str(row.get("url") or "")),
+            "",
+        )
+    for row in osp_page["rows"]:
+        row["added_display"] = freshness["added_display"]["open_source"].get(
+            repo_key(str(row.get("url") or "")),
+            "",
+        )
     _home_schema = build_schema_home_hub(
         canonical_url=_meta["canonical_url"],
         origin=_meta["site_origin"],
@@ -1537,6 +1587,11 @@ def run_generate_index(
         site_intro_blurb=intro_blurb,
         show_workable_job_counts=show_workable_job_counts,
         current_page="home",
+        hub_employer_count=stats["total_companies"],
+        hub_resource_count=len(resource_rows),
+        hub_repository_count=osp_page["project_count"],
+        hub_podcast_count=pod_page["podcast_count"],
+        hub_workspace_count=len(ws_page["workspace_rows"]),
         **_meta,
     )
 
@@ -1545,7 +1600,7 @@ def run_generate_index(
     site_name = _meta["og_site_name"]
 
     job_combined_desc = _truncate_first_card_description(
-        "Remote tech jobs in Greece — searchable remote-first employers, sectors, locations, and careers links."
+        "Remote tech jobs in Greece - searchable remote-first employers, sectors, locations, and careers links."
     )
     job_meta = meta_page(
         _meta,
@@ -1585,8 +1640,10 @@ def run_generate_index(
             workable_snapshot_json=json.dumps(_workable_snapshot, ensure_ascii=False),
             schema_json_ld=job_schema_combined,
             current_page="job-search",
-            page_kicker="Remote jobs · Employers & links",
+            page_kicker="employers & links",
             page_title="Remote jobs",
+            page_subtitle=f"{stats['total_companies']} remote-first employers hiring in Greece.",
+            page_updated_display=freshness["updated_display"].get("employers") or "",
             **job_meta,
         ),
         local_flat=local_flat,
@@ -1601,8 +1658,7 @@ def run_generate_index(
     )
 
     res_desc = _truncate_first_card_description(
-        "Job boards, awesome GitHub lists, open Greek data—all YAML-driven. "
-        "Laptop cafés: Workspaces page."
+        "Job boards, curated lists, and open data about Greece."
     )
     res_meta = meta_page(
         _meta,
@@ -1622,23 +1678,17 @@ def run_generate_index(
             _meta["site_origin"], "Resources", OUTPUT_RESOURCES
         ),
     )
-    resource_rows = build_resources_table_rows(
-        query_sections=job_sections,
-        awesome_queries=awesome_queries,
-        open_greek_data_queries=open_greek_data_queries,
-        github_repo_url=_meta["github_repo_url"],
-        site_baseurl=_meta["site_baseurl"],
-        local_flat=local_flat,
-    )
     write_jekyll_html(
         Path(OUTPUT_RESOURCES),
         env.get_template("page_resources.html").render(
-            page_kicker="Resources · Lists & data",
-            page_title="Resources & curated links",
+            page_kicker="lists & data",
+            page_title="Resources",
             page_subtitle=res_desc,
             resource_rows=resource_rows,
+            resource_groups=group_resource_rows(resource_rows),
             resource_count=len(resource_rows),
             has_resource_rows=bool(resource_rows),
+            page_updated_display=freshness["updated_display"].get("resources") or "",
             current_page="resources",
             schema_json_ld=res_schema,
             **res_meta,
@@ -1647,7 +1697,7 @@ def run_generate_index(
     )
 
     pod_desc = _truncate_first_card_description(
-        "Greek tech & startup podcasts—video/audio, platform links in one table (YAML)."
+        "Greek tech and startup podcasts, with links to every platform."
     )
     pod_meta = meta_page(
         _meta,
@@ -1667,17 +1717,17 @@ def run_generate_index(
             _meta["site_origin"], "Podcasts", OUTPUT_PODCASTS
         ),
     )
-    pod_page = load_podcasts_page_data()
     write_jekyll_html(
         Path(OUTPUT_PODCASTS),
         env.get_template("page_podcasts.html").render(
             current_page="podcasts",
             schema_json_ld=pod_schema,
-            page_kicker="Podcasts · Greek tech & startups",
-            page_title="Greek tech & startup podcasts",
+            page_kicker="greek tech & startups",
+            page_title="Podcasts",
             page_subtitle=_truncate_first_card_description(
-                "Shows from Greece on tech, startups & engineering-curated list."
+                "Greek shows on technology, startups, and engineering."
             ),
+            page_updated_display=freshness["updated_display"].get("podcasts") or "",
             **pod_page,
             **pod_meta,
         ),
@@ -1685,7 +1735,7 @@ def run_generate_index(
     )
 
     ws_desc = _truncate_first_card_description(
-        "Laptop-friendly cafés, workspace directories, and remote hubs in Greece—searchable table; add venues via YAML."
+        "Laptop-friendly cafés, remote hubs, and workspace directories in Greece."
     )
     ws_meta = meta_page(
         _meta,
@@ -1705,19 +1755,15 @@ def run_generate_index(
             _meta["site_origin"], "Workspaces & cafés", OUTPUT_WORKSPACES
         ),
     )
-    ws_page = load_workspace_page_context(
-        github_repo_url=_meta["github_repo_url"],
-        site_baseurl=_meta["site_baseurl"],
-        local_flat=local_flat,
-    )
     write_jekyll_html(
         Path(OUTPUT_WORKSPACES),
         env.get_template("page_workspaces.html").render(
             current_page="workspaces",
             schema_json_ld=ws_schema,
-            page_kicker="Workspaces · Cafés & places",
-            page_title="Workspaces & laptop-friendly cafés",
+            page_kicker="cafés & places",
+            page_title="Workspaces",
             page_subtitle=ws_desc,
+            page_updated_display=freshness["updated_display"].get("workspaces") or "",
             has_workspace_rows=bool(ws_page["workspace_rows"]),
             workspace_count=len(ws_page["workspace_rows"]),
             **ws_page,
@@ -1733,12 +1779,6 @@ def run_generate_index(
         document_title=f"{site_name} | Open source",
         og_description=osp_desc,
         seo_keywords=_SEO_KW_OSP,
-    )
-    osp_page = load_open_source_projects_page(
-        _meta["github_repo_url"],
-        site_baseurl=_meta["site_baseurl"],
-        local_flat=local_flat,
-        skip_github_stats=skip_github_stats,
     )
     osp_schema = build_schema_subpage(
         canonical_url=osp_meta["canonical_url"],
@@ -1759,9 +1799,11 @@ def run_generate_index(
         env.get_template("page_open_source.html").render(
             current_page="open-source",
             schema_json_ld=osp_schema,
-            page_kicker="Open source · GitHub",
-            page_title="Greek open source on GitHub",
+            page_kicker="github projects",
+            page_title="Open source",
             page_subtitle=osp_desc,
+            page_updated_display=freshness["updated_display"].get("open_source") or "",
+            stars_updated_display=freshness.get("stars_updated_display") or "",
             **osp_page,
             **osp_meta,
         ),
@@ -1825,7 +1867,7 @@ def main(argv: list[str] | None = None) -> int:
         "--skip-github-stats",
         action="store_true",
         help=(
-            "Ignore _data/open_source_github_stats.yaml for open-source rows (stars/forks show as —). "
+            "Ignore _data/open_source_github_stats.yaml for open-source rows (stars/forks show as -). "
             "Also AGTJ_SKIP_GITHUB_STATS=1."
         ),
     )

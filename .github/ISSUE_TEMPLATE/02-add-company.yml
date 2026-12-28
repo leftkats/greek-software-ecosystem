@@ -38,7 +38,7 @@ body:
     id: sectors
     attributes:
       label: Focus sectors (comma-separated)
-      description: Short labels like Software Development, AI, Consulting — see existing entries for examples.
+      description: Short labels like Software Development, AI, Consulting - see existing entries for examples.
       placeholder: e.g. Software Development, Cloud
     validations:
       required: true

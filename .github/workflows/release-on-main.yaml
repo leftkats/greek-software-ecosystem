@@ -45,7 +45,7 @@ jobs:
           TAG="${NEXT#v}"
           TAG="v${TAG}"
 
-          # Nepal / Nepal–border Himalaya (release titles must not contain the word "peak").
+          # Nepal / Nepal-border Himalaya (release titles must not contain the word "peak").
           PEAKS=(
             "Everest" "Sagarmatha" "Kangchenjunga" "Lhotse" "Makalu" "Cho Oyu"
             "Dhaulagiri" "Manaslu" "Annapurna" "Gyachung Kang" "Ama Dablam"

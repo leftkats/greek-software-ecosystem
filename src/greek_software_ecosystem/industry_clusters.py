@@ -91,7 +91,7 @@ _EXACT: dict[str, str] = {
     "messaging": "Cloud & Infrastructure",
 }
 
-# (industry, substrings) — first matching rule wins. Sectors compared lowercased.
+# (industry, substrings) - first matching rule wins. Sectors compared lowercased.
 _SUBSTRING_RULES: tuple[tuple[str, tuple[str, ...]], ...] = (
     (
         "Gaming & Entertainment",
