@@ -2959,3 +2959,9 @@ projects:
     description: >
       Official **BestPrice.gr** MCP server and agent plugin (Claude, Codex, Gemini CLI, Cursor): read-only product search,
       current offers from Greek shops with delivered totals, and price history over a keyless remote endpoint. Apache-2.0.
+
+  - title: Sendium
+    url: https://github.com/cytechmobile/sendium
+    description: >
+      Headless, self-hosted SMS gateway built with Java and Quarkus and maintained by Cytech in Greece.
+      Supports HTTP and SMPP, configurable routing, and delivery receipts. GPL-3.0.

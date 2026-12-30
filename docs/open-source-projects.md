@@ -602,5 +602,6 @@ Repositories are **sorted by GitHub stars** (highest first). **Star** and **fork
 | [jbook](https://github.com/chrismitsdev/jbook) | - | - | jBook cli, local-api & local-client monorepo |
 | [AstroEmbedAutoimportError](https://github.com/VisualEhrmanntraut/AstroEmbedAutoimportError) | - | - | No description on GitHub - see the repository README. |
 | [rickychilcott.github.io](https://github.com/rickychilcott/rickychilcott.github.io) | - | - | rickychilcott.com |
+| [Sendium](https://github.com/cytechmobile/sendium) | - | - | Headless, self-hosted SMS gateway built with Java and Quarkus and maintained by Cytech in Greece. Supports HTTP and SMPP, configurable routing, and delivery receipts. GPL-3.0. |
 
 *Each description is one line in the table; open the repository for the full README, licence, and contribution guidelines.*
