@@ -1,0 +1,29 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-labelledby="hub-icon-title">
+  <title id="hub-icon-title">Greek Software Ecosystem</title>
+  <style>
+    .tile { fill: #fdfcfc; stroke: #201d1d; }
+    .mark { fill: none; stroke: #201d1d; }
+    .dot { fill: #fdfcfc; stroke: #201d1d; }
+    .core { fill: #201d1d; }
+    @media (prefers-color-scheme: dark) {
+      .tile { fill: #201d1d; stroke: #f4f1ef; }
+      .mark { stroke: #f4f1ef; }
+      .dot { fill: #201d1d; stroke: #f4f1ef; }
+      .core { fill: #f4f1ef; }
+    }
+  </style>
+  <rect class="tile" x="1.5" y="1.5" width="61" height="61" rx="6" stroke-width="3"/>
+  <g class="mark" stroke-width="3.5" stroke-linecap="round">
+    <path d="M32 24V14M32 40v10M25.1 28 16.5 23M38.9 36l8.6 5M38.9 28l8.6-5M25.1 36l-8.6 5"/>
+  </g>
+  <g class="dot" stroke-width="3">
+    <circle cx="32" cy="10" r="4"/>
+    <circle cx="32" cy="54" r="4"/>
+    <circle cx="13" cy="21" r="4"/>
+    <circle cx="51" cy="43" r="4"/>
+    <circle cx="51" cy="21" r="4"/>
+    <circle cx="13" cy="43" r="4"/>
+  </g>
+  <circle class="core" cx="32" cy="32" r="7"/>
+</svg>

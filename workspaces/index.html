@@ -1,0 +1,502 @@
+<!DOCTYPE html>
+<html class="light" lang="en-GB">
+
+<head>
+    <meta name="agtj-theme-cookie-path"
+        content="/greek-software-ecosystem/" />
+    <meta name="theme-color" content="#fdfcfc" />
+    <script>
+        (function () {
+            try {
+                var k = "agtj-color-scheme";
+                var v = null;
+                try {
+                    v = localStorage.getItem(k);
+                } catch (e0) { }
+                if (v == null) {
+                    try {
+                        v = sessionStorage.getItem(k);
+                    } catch (e1) { }
+                }
+                if (v == null) {
+                    var m = document.cookie.match(/(?:^|; )agtj-color-scheme=([^;]*)/);
+                    if (m) {
+                        try {
+                            v = decodeURIComponent(m[1].trim());
+                        } catch (e2) {
+                            v = m[1].trim();
+                        }
+                    }
+                }
+                var r = document.documentElement;
+                if (v === "dark") {
+                    r.classList.add("dark");
+                    r.classList.remove("light");
+                    document.querySelector('meta[name="theme-color"]').content = "#161414";
+                } else if (v === "light") {
+                    r.classList.remove("dark");
+                    r.classList.add("light");
+                }
+            } catch (e) { }
+            try {
+                if (localStorage.getItem("agtj-notice-dismissed") === "1") {
+                    document.documentElement.classList.add("agtj-notice-dismissed");
+                }
+            } catch (e) { }
+        })();
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Greek Software Ecosystem | Workspaces & cafés</title>
+    <meta name="description" content="Laptop-friendly cafés, remote hubs, and workspace directories in Greece." />
+    <meta name="keywords" content="laptop friendly cafes Greece, remote work cafes Athens, coworking Greece, workspace YAML Greece" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="canonical" href="https://leftkats.github.io/greek-software-ecosystem/workspaces/" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://leftkats.github.io/greek-software-ecosystem/sitemap.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" href="/greek-software-ecosystem/assets/hub-icon.svg" type="image/svg+xml" sizes="any" />
+    <link rel="shortcut icon" href="/greek-software-ecosystem/assets/hub-icon.svg" type="image/svg+xml" />
+    <link rel="alternate" hreflang="en" href="https://leftkats.github.io/greek-software-ecosystem/workspaces/" />
+    <link rel="alternate" hreflang="x-default" href="https://leftkats.github.io/greek-software-ecosystem/workspaces/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://leftkats.github.io/greek-software-ecosystem/workspaces/" />
+    <meta property="og:title" content="Greek Software Ecosystem | Workspaces & cafés" />
+    <meta property="og:description" content="Laptop-friendly cafés, remote hubs, and workspace directories in Greece." />
+    <meta property="og:image" content="https://leftkats.github.io/greek-software-ecosystem/assets/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Greek Software Ecosystem - preview image" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:site_name" content="Greek Software Ecosystem" />
+    <meta property="og:locale" content="en_GB" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://leftkats.github.io/greek-software-ecosystem/workspaces/" />
+    <meta name="twitter:title" content="Greek Software Ecosystem | Workspaces & cafés" />
+    <meta name="twitter:description" content="Laptop-friendly cafés, remote hubs, and workspace directories in Greece." />
+    <meta name="twitter:image" content="https://leftkats.github.io/greek-software-ecosystem/assets/og-image.png" />
+
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://leftkats.github.io/greek-software-ecosystem/#website", "name": "Greek Software Ecosystem", "url": "https://leftkats.github.io/greek-software-ecosystem/", "inLanguage": "en-GB", "publisher": {"@id": "https://leftkats.github.io/greek-software-ecosystem/#organization"}}, {"@type": "Organization", "@id": "https://leftkats.github.io/greek-software-ecosystem/#organization", "name": "Greek Software Ecosystem", "url": "https://leftkats.github.io/greek-software-ecosystem/", "logo": {"@type": "ImageObject", "url": "https://leftkats.github.io/greek-software-ecosystem/assets/og-image.png", "width": 1200, "height": 630}, "sameAs": ["https://github.com/leftkats/greek-software-ecosystem"]}, {"@type": "WebPage", "@id": "https://leftkats.github.io/greek-software-ecosystem/workspaces/", "url": "https://leftkats.github.io/greek-software-ecosystem/workspaces/", "name": "Greek Software Ecosystem | Workspaces & cafés", "description": "Laptop-friendly cafés, remote hubs, and workspace directories in Greece.", "inLanguage": "en-GB", "isPartOf": {"@id": "https://leftkats.github.io/greek-software-ecosystem/#website"}}, {"@type": "BreadcrumbList", "@id": "https://leftkats.github.io/greek-software-ecosystem/workspaces/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://leftkats.github.io/greek-software-ecosystem/"}, {"@type": "ListItem", "position": 2, "name": "Workspaces & cafés", "item": "https://leftkats.github.io/greek-software-ecosystem/workspaces/"}]}]}</script>
+
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/greek-software-ecosystem/assets/css/index.css" />
+    
+<link rel="stylesheet" href="/greek-software-ecosystem/assets/vendor/leaflet/leaflet.css" />
+
+</head>
+
+<body>
+    <a href="#main-content" class="sr-only skip-link">Skip to content</a>
+
+    <header class="site-header">
+        <div class="agtj-notice" role="note" aria-label="Site notice">
+            <p>Community-maintained. Verify details with each company.</p>
+            <button type="button" id="noticeDismissBtn" aria-label="Dismiss notice" title="Dismiss notice">&times;</button>
+        </div>
+        
+
+<nav class="site-nav" aria-label="Primary">
+    <div class="site-nav-inner">
+        <a href="/greek-software-ecosystem/" class="site-brand" aria-label="Home - Greek Software Ecosystem">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M12 9V5M12 15v4M9.4 10.5 6 8.5M14.6 13.5l3.4 2M14.6 10.5l3.4-2M9.4 13.5l-3.4 2" />
+                <circle cx="12" cy="12" r="3" fill="currentColor" />
+                <circle cx="12" cy="3.5" r="1.5" /><circle cx="12" cy="20.5" r="1.5" />
+                <circle cx="4.7" cy="7.8" r="1.5" /><circle cx="19.3" cy="16.2" r="1.5" />
+                <circle cx="19.3" cy="7.8" r="1.5" /><circle cx="4.7" cy="16.2" r="1.5" />
+            </svg>
+            <span>Greek Software Ecosystem</span>
+        </a>
+        <div class="site-links" id="siteLinks">
+            
+            <a href="/greek-software-ecosystem/">Home</a>
+            
+            <a href="/greek-software-ecosystem/job-search/">Remote jobs</a>
+            
+            <a href="/greek-software-ecosystem/resources/">Resources</a>
+            
+            <a href="/greek-software-ecosystem/open-source/">Open source</a>
+            
+            <a href="/greek-software-ecosystem/podcasts/">Podcasts</a>
+            
+            <a href="/greek-software-ecosystem/workspaces/" aria-current="page">Workspaces</a>
+            
+        </div>
+        <button type="button" id="themeToggleBtn" class="site-theme" title="Toggle dark mode" aria-label="Toggle dark mode">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" />
+            </svg>
+        </button>
+    </div>
+    <script>
+        /* Narrow screens: bring the current link into view before first paint. */
+        (function () {
+            var box = document.getElementById("siteLinks");
+            var cur = box.querySelector("[aria-current]");
+            function place() {
+                if (!cur || !box.clientWidth) return;
+                var left = cur.offsetLeft;
+                var right = left + cur.offsetWidth;
+                if (left < box.scrollLeft + 8 || right > box.scrollLeft + box.clientWidth - 8) {
+                    box.scrollLeft = Math.max(0, left - box.clientWidth / 2);
+                }
+            }
+            function fades() {
+                var max = box.scrollWidth - box.clientWidth;
+                var left = box.scrollLeft > 2;
+                var right = max > 2 && box.scrollLeft < max - 2;
+                var start = left ? "transparent 0, #000 1.1rem" : "#000 0";
+                var end = right ? "#000 calc(100% - 1.5rem), transparent 100%" : "#000 100%";
+                box.style.maskImage = "linear-gradient(to right, " + start + ", " + end + ")";
+                box.style.webkitMaskImage = box.style.maskImage;
+            }
+            place();
+            fades();
+            requestAnimationFrame(function () { place(); fades(); });
+            box.addEventListener("scroll", fades, { passive: true });
+            window.addEventListener("resize", function () { place(); fades(); });
+        })();
+    </script>
+</nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        
+
+<header>
+    <p class="oc-kicker">[*] cafés & places</p>
+    <h1 class="oc-display">Workspaces</h1>
+    
+    <p class="oc-lead">Laptop-friendly cafés, remote hubs, and workspace directories in Greece.</p>
+    
+    
+    <p class="oc-updated">Updated 28 Dec 2026</p>
+    
+</header>
+
+<div class="oc-toolbar">
+    <div role="search">
+        <input type="search" id="ws-filter-input" name="q" class="oc-field" autocomplete="off" enterkeyhint="search"
+            aria-label="Filter workspaces and cafés" placeholder="Search by name, type, or tag…" />
+    </div>
+    
+    <select id="ws-location-filter" name="location" class="oc-field ws-location" aria-label="Location">
+        <option value="">All locations</option>
+        
+        <option value="athens">Athens (10)</option>
+        
+    </select>
+    
+    <div class="ws-view-toggle" role="tablist" aria-label="Workspaces view">
+        <button type="button" id="ws-view-table" class="ws-view-btn ws-view-active" role="tab" aria-selected="true" aria-controls="ws-table-panel">Table</button>
+        <button type="button" id="ws-view-map" class="ws-view-btn" role="tab" aria-selected="false" aria-controls="ws-map-panel" title="Directories without one street address stay in the table and are not pinned.">Map · 10 pinned</button>
+    </div>
+    <p id="ws-filter-hint" class="oc-hint">11 places</p>
+</div>
+
+<div id="ws-table-panel" role="tabpanel" aria-labelledby="ws-view-table">
+    <div class="job-head ws-grid" aria-hidden="true">
+        <span>Place</span>
+        <span>Type</span>
+        <span>Location</span>
+        <span>Features</span>
+    </div>
+    <div id="ws-tbody" class="oc-rows">
+        
+        <article class="company-row ws-grid agtj-ws-row" id="ws-0" data-search="directory remote work café https://remotework.cafe/ global (greece listings included) [**remote work café**](https://remotework.cafe/) is a community-powered guide to **work-friendly cafés** worldwide: explore by location or **near you**, filter by quiet, meals, wi‑fi, natural light, outdoor seating, and accessibility, and read short reviews from other remote workers. greek examples appear among global listings (e.g. **thessaloniki**, **cyclades**); use the site’s search and filters for your area. directory filters reviews"
+            data-location-filter="" data-has-coords="false">
+            <div>
+                <h2><a href="https://remotework.cafe/" target="_blank" rel="noopener noreferrer" class="oc-link">Remote Work Café</a></h2>
+                <div class="oc-added">Added 13 Apr 2026</div>
+            </div>
+            <span class="ws-meta">Directory</span>
+            <span class="ws-meta">Global (Greece listings included)</span>
+            <div class="ws-meta ws-tags"><span>directory</span><span>filters</span><span>reviews</span></div>
+            <div class="company-links">
+                
+                <button type="button" class="ws-action ws-details-btn" aria-expanded="false" aria-controls="ws-0-about" aria-label="Details about Remote Work Café">Details</button>
+            </div>
+            <div id="ws-0-about" class="ws-about oc-prose" hidden>
+                <p><a href="https://remotework.cafe/"><strong>Remote Work Café</strong></a> is a community-powered guide to <strong>work-friendly cafés</strong> worldwide: explore by location or <strong>near you</strong>, filter by quiet, meals, Wi‑Fi, natural light, outdoor seating, and accessibility, and read short reviews from other remote workers.</p>
+                <p>Greek examples appear among global listings (e.g. <strong>Thessaloniki</strong>, <strong>Cyclades</strong>); use the site’s search and filters for your area.</p>
+            </div>
+        </article>
+        
+        <article class="company-row ws-grid agtj-ws-row" id="ws-1" data-search="café sync https://www.instagram.com/sync.ath/ athens, monastiraki (psiri) https://www.google.com/maps/search/?api=1&amp;query=sync+vissis+25+athens all-day **restaurant and coffee spot** on vissis 25 (former dope site): specialty coffee (qahwa), brunch, and an upper **mezzanine suited for laptop work** with natural light. evenings shift to dining and cocktails - confirm laptop policy if you stay late. wifi power all-day brunch coffee"
+            data-location-filter="athens monastiraki psiri" data-has-coords="true">
+            <div>
+                <h2><a href="https://www.instagram.com/sync.ath/" target="_blank" rel="noopener noreferrer" class="oc-link">Sync</a></h2>
+                <div class="oc-added">Added 4 Aug 2026</div>
+            </div>
+            <span class="ws-meta">Café</span>
+            <span class="ws-meta">Athens, Monastiraki (Psiri)</span>
+            <div class="ws-meta ws-tags"><span>wifi</span><span>power</span><span>all-day</span><span>brunch</span><span>coffee</span></div>
+            <div class="company-links">
+                
+                <a class="ws-action" href="https://www.google.com/maps/search/?api=1&query=Sync+Vissis+25+Athens" target="_blank" rel="noopener noreferrer" aria-label="Sync on Google Maps">Maps</a>
+                
+                <button type="button" class="ws-action ws-details-btn" aria-expanded="false" aria-controls="ws-1-about" aria-label="Details about Sync">Details</button>
+            </div>
+            <div id="ws-1-about" class="ws-about oc-prose" hidden>
+                <p>All-day <strong>restaurant and coffee spot</strong> on Vissis 25 (former Dope site): specialty coffee (Qahwa), brunch, and an upper <strong>mezzanine suited for laptop work</strong> with natural light. Evenings shift to dining and cocktails - confirm laptop policy if you stay late.</p>
+                
+            </div>
+        </article>
+        
+        <article class="company-row ws-grid agtj-ws-row" id="ws-2" data-search="remote hub stone soup coworking https://www.stonesoup.io/ athens, exarchia https://www.google.com/maps/search/?api=1&amp;query=stone+soup+charilaou+trikoupi+18+athens independent **coworking and private offices** on the 5th-6th floors at akadimias &amp; charilaou trikoupi 18 - one of athens’ longest-running shared workspaces, run by its founders with flexible desks and meeting rooms. coworking day-pass meeting-rooms private-offices"
+            data-location-filter="athens exarchia" data-has-coords="true">
+            <div>
+                <h2><a href="https://www.stonesoup.io/" target="_blank" rel="noopener noreferrer" class="oc-link">Stone Soup Coworking</a></h2>
+                <div class="oc-added">Added 4 Aug 2026</div>
+            </div>
+            <span class="ws-meta">Remote hub</span>
+            <span class="ws-meta">Athens, Exarchia</span>
+            <div class="ws-meta ws-tags"><span>coworking</span><span>day-pass</span><span>meeting-rooms</span><span>private-offices</span></div>
+            <div class="company-links">
+                
+                <a class="ws-action" href="https://www.google.com/maps/search/?api=1&query=Stone+Soup+Charilaou+Trikoupi+18+Athens" target="_blank" rel="noopener noreferrer" aria-label="Stone Soup Coworking on Google Maps">Maps</a>
+                
+                <button type="button" class="ws-action ws-details-btn" aria-expanded="false" aria-controls="ws-2-about" aria-label="Details about Stone Soup Coworking">Details</button>
+            </div>
+            <div id="ws-2-about" class="ws-about oc-prose" hidden>
+                <p>Independent <strong>coworking and private offices</strong> on the 5th-6th floors at Akadimias &amp; Charilaou Trikoupi 18 - one of Athens’ longest-running shared workspaces, run by its founders with flexible desks and meeting rooms.</p>
+                
+            </div>
+        </article>
+        
+        <article class="company-row ws-grid agtj-ws-row" id="ws-3" data-search="remote hub vios coworking (downtown athens) https://vios.gr/locations/vios-downtown/ athens, kaniggos / omonia https://www.google.com/maps/search/?api=1&amp;query=vios+feidiou+9+athens **vios downtown** at feidiou 9: coworking, private offices, meeting rooms, and wellness-oriented design near kaniggos and omonia metro stations. 24/7 access on selected memberships. coworking wellness 24-7 meeting-rooms"
+            data-location-filter="athens kaniggos omonia" data-has-coords="true">
+            <div>
+                <h2><a href="https://vios.gr/locations/vios-downtown/" target="_blank" rel="noopener noreferrer" class="oc-link">ViOS Coworking (Downtown Athens)</a></h2>
+                <div class="oc-added">Added 4 Aug 2026</div>
+            </div>
+            <span class="ws-meta">Remote hub</span>
+            <span class="ws-meta">Athens, Kaniggos / Omonia</span>
+            <div class="ws-meta ws-tags"><span>coworking</span><span>wellness</span><span>24-7</span><span>meeting-rooms</span></div>
+            <div class="company-links">
+                
+                <a class="ws-action" href="https://www.google.com/maps/search/?api=1&query=ViOS+Feidiou+9+Athens" target="_blank" rel="noopener noreferrer" aria-label="ViOS Coworking (Downtown Athens) on Google Maps">Maps</a>
+                
+                <button type="button" class="ws-action ws-details-btn" aria-expanded="false" aria-controls="ws-3-about" aria-label="Details about ViOS Coworking (Downtown Athens)">Details</button>
+            </div>
+            <div id="ws-3-about" class="ws-about oc-prose" hidden>
+                <p><strong>ViOS Downtown</strong> at Feidiou 9: coworking, private offices, meeting rooms, and wellness-oriented design near Kaniggos and Omonia metro stations. 24/7 access on selected memberships.</p>
+                
+            </div>
+        </article>
+        
+        <article class="company-row ws-grid agtj-ws-row" id="ws-4" data-search="remote hub impact hub athens https://athens.impacthub.net/?lang=en athens, psyrri https://www.google.com/maps/search/?api=1&amp;query=impact+hub+karaiskaki+28+athens **coworking, events, and community** for social innovation at karaiskaki 28 (psiri) - part of the global impact hub network, with open desks, private offices, and a garden-connected campus. coworking events social-innovation day-pass"
+            data-location-filter="athens psyrri" data-has-coords="true">
+            <div>
+                <h2><a href="https://athens.impacthub.net/?lang=en" target="_blank" rel="noopener noreferrer" class="oc-link">Impact Hub Athens</a></h2>
+                <div class="oc-added">Added 4 Aug 2026</div>
+            </div>
+            <span class="ws-meta">Remote hub</span>
+            <span class="ws-meta">Athens, Psyrri</span>
+            <div class="ws-meta ws-tags"><span>coworking</span><span>events</span><span>social-innovation</span><span>day-pass</span></div>
+            <div class="company-links">
+                
+                <a class="ws-action" href="https://www.google.com/maps/search/?api=1&query=Impact+Hub+Karaiskaki+28+Athens" target="_blank" rel="noopener noreferrer" aria-label="Impact Hub Athens on Google Maps">Maps</a>
+                
+                <button type="button" class="ws-action ws-details-btn" aria-expanded="false" aria-controls="ws-4-about" aria-label="Details about Impact Hub Athens">Details</button>
+            </div>
+            <div id="ws-4-about" class="ws-about oc-prose" hidden>
+                <p><strong>Coworking, events, and community</strong> for social innovation at Karaiskaki 28 (Psiri) - part of the global Impact Hub network, with open desks, private offices, and a garden-connected campus.</p>
+                
+            </div>
+        </article>
+        
+        <article class="company-row ws-grid agtj-ws-row" id="ws-5" data-search="remote hub when hub https://hub.when.org.gr/en/ athens, omonia https://www.google.com/maps/search/?api=1&amp;query=when+hub+sokratous+29+athens co-working and advocacy hub at sokratous 29 (omonia) with desks, meeting rooms, a podcast studio, and **when mini hub** creative childcare - focused on gender equality and inclusive workplaces. coworking inclusion childcare meeting-rooms"
+            data-location-filter="athens omonia" data-has-coords="true">
+            <div>
+                <h2><a href="https://hub.when.org.gr/en/" target="_blank" rel="noopener noreferrer" class="oc-link">WHEN Hub</a></h2>
+                <div class="oc-added">Added 4 Aug 2026</div>
+            </div>
+            <span class="ws-meta">Remote hub</span>
+            <span class="ws-meta">Athens, Omonia</span>
+            <div class="ws-meta ws-tags"><span>coworking</span><span>inclusion</span><span>childcare</span><span>meeting-rooms</span></div>
+            <div class="company-links">
+                
+                <a class="ws-action" href="https://www.google.com/maps/search/?api=1&query=WHEN+Hub+Sokratous+29+Athens" target="_blank" rel="noopener noreferrer" aria-label="WHEN Hub on Google Maps">Maps</a>
+                
+                <button type="button" class="ws-action ws-details-btn" aria-expanded="false" aria-controls="ws-5-about" aria-label="Details about WHEN Hub">Details</button>
+            </div>
+            <div id="ws-5-about" class="ws-about oc-prose" hidden>
+                <p>Co-working and advocacy hub at Sokratous 29 (Omonia) with desks, meeting rooms, a podcast studio, and <strong>WHEN Mini Hub</strong> creative childcare - focused on gender equality and inclusive workplaces.</p>
+                
+            </div>
+        </article>
+        
+        <article class="company-row ws-grid agtj-ws-row" id="ws-6" data-search="remote hub suihub athens https://www.linkedin.com/company/suihub-athens/ athens, monastiraki https://www.google.com/maps/search/?api=1&amp;query=suihub+agiou+markou+22+athens **free coworking** and web3 builder hub at agiou markou 22, powered by the sui foundation. open mon-fri 10:00-19:00; email **suihubathens@sui.io** to reserve a slot. coworking web3 free community"
+            data-location-filter="athens monastiraki" data-has-coords="true">
+            <div>
+                <h2><a href="https://www.linkedin.com/company/suihub-athens/" target="_blank" rel="noopener noreferrer" class="oc-link">SuiHub Athens</a></h2>
+                <div class="oc-added">Added 4 Aug 2026</div>
+            </div>
+            <span class="ws-meta">Remote hub</span>
+            <span class="ws-meta">Athens, Monastiraki</span>
+            <div class="ws-meta ws-tags"><span>coworking</span><span>web3</span><span>free</span><span>community</span></div>
+            <div class="company-links">
+                
+                <a class="ws-action" href="https://www.google.com/maps/search/?api=1&query=SuiHub+Agiou+Markou+22+Athens" target="_blank" rel="noopener noreferrer" aria-label="SuiHub Athens on Google Maps">Maps</a>
+                
+                <button type="button" class="ws-action ws-details-btn" aria-expanded="false" aria-controls="ws-6-about" aria-label="Details about SuiHub Athens">Details</button>
+            </div>
+            <div id="ws-6-about" class="ws-about oc-prose" hidden>
+                <p><strong>Free coworking</strong> and Web3 builder hub at Agiou Markou 22, powered by the Sui Foundation. Open Mon-Fri 10:00-19:00; email <strong>suihubathens@sui.io</strong> to reserve a slot.</p>
+                
+            </div>
+        </article>
+        
+        <article class="company-row ws-grid agtj-ws-row" id="ws-7" data-search="remote hub the snappi hub https://www.snappibank.com/en/snappi-hub-en/ athens, korai square (panepistimio) https://www.google.com/maps/search/?api=1&amp;query=snappi+hub+korai+5+athens **free co-working** for snappi bank customers at korai 5, steps from panepistimio metro - wi‑fi, coffee/tea, and a quiet city-centre space (book hourly slots on the snappi site; mon-fri 10:00-17:00). coworking wifi free snappi-customers"
+            data-location-filter="athens korai square panepistimio" data-has-coords="true">
+            <div>
+                <h2><a href="https://www.snappibank.com/en/snappi-hub-en/" target="_blank" rel="noopener noreferrer" class="oc-link">The Snappi Hub</a></h2>
+                <div class="oc-added">Added 4 Aug 2026</div>
+            </div>
+            <span class="ws-meta">Remote hub</span>
+            <span class="ws-meta">Athens, Korai Square (Panepistimio)</span>
+            <div class="ws-meta ws-tags"><span>coworking</span><span>wifi</span><span>free</span><span>snappi-customers</span></div>
+            <div class="company-links">
+                
+                <a class="ws-action" href="https://www.google.com/maps/search/?api=1&query=Snappi+Hub+Korai+5+Athens" target="_blank" rel="noopener noreferrer" aria-label="The Snappi Hub on Google Maps">Maps</a>
+                
+                <button type="button" class="ws-action ws-details-btn" aria-expanded="false" aria-controls="ws-7-about" aria-label="Details about The Snappi Hub">Details</button>
+            </div>
+            <div id="ws-7-about" class="ws-about oc-prose" hidden>
+                <p><strong>Free co-working</strong> for Snappi bank customers at Korai 5, steps from Panepistimio metro - Wi‑Fi, coffee/tea, and a quiet city-centre space (book hourly slots on the Snappi site; Mon-Fri 10:00-17:00).</p>
+                
+            </div>
+        </article>
+        
+        <article class="company-row ws-grid agtj-ws-row" id="ws-8" data-search="remote hub spaces solonos https://www.spacesworks.com/en/gr/5296 athens, kolonaki https://www.google.com/maps/search/?api=1&amp;query=spaces+solonos+53+athens **spaces / regus** location at solonos 53 &amp; sina street (kolonaki) - hot desks, dedicated desks, private offices, and meeting rooms near the parliament and benaki museum. coworking day-pass meeting-rooms"
+            data-location-filter="athens kolonaki" data-has-coords="true">
+            <div>
+                <h2><a href="https://www.spacesworks.com/en/gr/5296" target="_blank" rel="noopener noreferrer" class="oc-link">Spaces Solonos</a></h2>
+                <div class="oc-added">Added 4 Aug 2026</div>
+            </div>
+            <span class="ws-meta">Remote hub</span>
+            <span class="ws-meta">Athens, Kolonaki</span>
+            <div class="ws-meta ws-tags"><span>coworking</span><span>day-pass</span><span>meeting-rooms</span></div>
+            <div class="company-links">
+                
+                <a class="ws-action" href="https://www.google.com/maps/search/?api=1&query=Spaces+Solonos+53+Athens" target="_blank" rel="noopener noreferrer" aria-label="Spaces Solonos on Google Maps">Maps</a>
+                
+                <button type="button" class="ws-action ws-details-btn" aria-expanded="false" aria-controls="ws-8-about" aria-label="Details about Spaces Solonos">Details</button>
+            </div>
+            <div id="ws-8-about" class="ws-about oc-prose" hidden>
+                <p><strong>Spaces / Regus</strong> location at Solonos 53 &amp; Sina Street (Kolonaki) - hot desks, dedicated desks, private offices, and meeting rooms near the Parliament and Benaki Museum.</p>
+                
+            </div>
+        </article>
+        
+        <article class="company-row ws-grid agtj-ws-row" id="ws-9" data-search="remote hub spaces ermou https://www.spacesworks.com/en/gr/4697 athens, ermou street https://www.google.com/maps/search/?api=1&amp;query=spaces+ermou+56+athens **spaces / regus** on ermou 56 in the retail heart of athens - coworking, offices, and meeting rooms near monastiraki and syntagma metro. coworking day-pass meeting-rooms"
+            data-location-filter="athens ermou street" data-has-coords="true">
+            <div>
+                <h2><a href="https://www.spacesworks.com/en/gr/4697" target="_blank" rel="noopener noreferrer" class="oc-link">Spaces Ermou</a></h2>
+                <div class="oc-added">Added 4 Aug 2026</div>
+            </div>
+            <span class="ws-meta">Remote hub</span>
+            <span class="ws-meta">Athens, Ermou Street</span>
+            <div class="ws-meta ws-tags"><span>coworking</span><span>day-pass</span><span>meeting-rooms</span></div>
+            <div class="company-links">
+                
+                <a class="ws-action" href="https://www.google.com/maps/search/?api=1&query=Spaces+Ermou+56+Athens" target="_blank" rel="noopener noreferrer" aria-label="Spaces Ermou on Google Maps">Maps</a>
+                
+                <button type="button" class="ws-action ws-details-btn" aria-expanded="false" aria-controls="ws-9-about" aria-label="Details about Spaces Ermou">Details</button>
+            </div>
+            <div id="ws-9-about" class="ws-about oc-prose" hidden>
+                <p><strong>Spaces / Regus</strong> on Ermou 56 in the retail heart of Athens - coworking, offices, and meeting rooms near Monastiraki and Syntagma metro.</p>
+                
+            </div>
+        </article>
+        
+        <article class="company-row ws-grid agtj-ws-row" id="ws-10" data-search="remote hub nxt - private offices https://thenxtcity.com/ athens, central https://www.google.com/maps/search/?api=1&amp;query=nxt+private+offices+athens **the nxt city** operates move-in-ready **premium private offices** across central athens (multiple buildings; contact for availability). furnished team spaces rather than hot-desk coworking. private-offices furnished teams"
+            data-location-filter="athens central" data-has-coords="true">
+            <div>
+                <h2><a href="https://thenxtcity.com/" target="_blank" rel="noopener noreferrer" class="oc-link">NXT - Private Offices</a></h2>
+                <div class="oc-added">Added 4 Aug 2026</div>
+            </div>
+            <span class="ws-meta">Remote hub</span>
+            <span class="ws-meta">Athens, central</span>
+            <div class="ws-meta ws-tags"><span>private-offices</span><span>furnished</span><span>teams</span></div>
+            <div class="company-links">
+                
+                <a class="ws-action" href="https://www.google.com/maps/search/?api=1&query=NXT+Private+Offices+Athens" target="_blank" rel="noopener noreferrer" aria-label="NXT - Private Offices on Google Maps">Maps</a>
+                
+                <button type="button" class="ws-action ws-details-btn" aria-expanded="false" aria-controls="ws-10-about" aria-label="Details about NXT - Private Offices">Details</button>
+            </div>
+            <div id="ws-10-about" class="ws-about oc-prose" hidden>
+                <p><strong>THE NXT CITY</strong> operates move-in-ready <strong>premium private offices</strong> across central Athens (multiple buildings; contact for availability). Furnished team spaces rather than hot-desk coworking.</p>
+                
+            </div>
+        </article>
+        
+    </div>
+    <p id="ws-empty" class="oc-empty" hidden>No places match these filters.</p>
+</div>
+
+<div id="ws-map-panel" role="tabpanel" aria-labelledby="ws-view-map" hidden>
+    <div class="ws-map-bar">
+        <p id="ws-map-count-hint"></p>
+        <ul class="ws-map-legend" aria-label="Map pin legend">
+            <li class="ws-map-legend-item ws-map-legend-item--cafe">Café</li>
+            <li class="ws-map-legend-item ws-map-legend-item--hub">Remote hub</li>
+        </ul>
+    </div>
+    <div class="ws-map-frame">
+        <div id="ws-map" aria-label="Map of laptop-friendly workspaces"></div>
+        <div id="ws-map-empty" class="ws-map-empty" hidden>
+            <div><p>No mapped places yet.</p></div>
+        </div>
+    </div>
+</div>
+
+<script type="application/json" id="ws-map-data">[{"id": "ws-1", "lat": 37.978533, "lng": 23.727368, "title": "Sync", "type": "Café", "type_kind": "cafe", "location": "Athens, Monastiraki (Psiri)", "location_filter": "athens monastiraki psiri", "url": "https://www.instagram.com/sync.ath/", "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Sync+Vissis+25+Athens", "search_text": "café sync https://www.instagram.com/sync.ath/ athens, monastiraki (psiri) https://www.google.com/maps/search/?api=1&query=sync+vissis+25+athens all-day **restaurant and coffee spot** on vissis 25 (former dope site): specialty coffee (qahwa), brunch, and an upper **mezzanine suited for laptop work** with natural light. evenings shift to dining and cocktails - confirm laptop policy if you stay late. wifi power all-day brunch coffee"}, {"id": "ws-2", "lat": 37.982983, "lng": 23.73352, "title": "Stone Soup Coworking", "type": "Remote hub", "type_kind": "remote_hub", "location": "Athens, Exarchia", "location_filter": "athens exarchia", "url": "https://www.stonesoup.io/", "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Stone+Soup+Charilaou+Trikoupi+18+Athens", "search_text": "remote hub stone soup coworking https://www.stonesoup.io/ athens, exarchia https://www.google.com/maps/search/?api=1&query=stone+soup+charilaou+trikoupi+18+athens independent **coworking and private offices** on the 5th-6th floors at akadimias & charilaou trikoupi 18 - one of athens’ longest-running shared workspaces, run by its founders with flexible desks and meeting rooms. coworking day-pass meeting-rooms private-offices"}, {"id": "ws-3", "lat": 37.9841, "lng": 23.7289, "title": "ViOS Coworking (Downtown Athens)", "type": "Remote hub", "type_kind": "remote_hub", "location": "Athens, Kaniggos / Omonia", "location_filter": "athens kaniggos omonia", "url": "https://vios.gr/locations/vios-downtown/", "google_maps_url": "https://www.google.com/maps/search/?api=1&query=ViOS+Feidiou+9+Athens", "search_text": "remote hub vios coworking (downtown athens) https://vios.gr/locations/vios-downtown/ athens, kaniggos / omonia https://www.google.com/maps/search/?api=1&query=vios+feidiou+9+athens **vios downtown** at feidiou 9: coworking, private offices, meeting rooms, and wellness-oriented design near kaniggos and omonia metro stations. 24/7 access on selected memberships. coworking wellness 24-7 meeting-rooms"}, {"id": "ws-4", "lat": 37.978107, "lng": 23.72474, "title": "Impact Hub Athens", "type": "Remote hub", "type_kind": "remote_hub", "location": "Athens, Psyrri", "location_filter": "athens psyrri", "url": "https://athens.impacthub.net/?lang=en", "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Impact+Hub+Karaiskaki+28+Athens", "search_text": "remote hub impact hub athens https://athens.impacthub.net/?lang=en athens, psyrri https://www.google.com/maps/search/?api=1&query=impact+hub+karaiskaki+28+athens **coworking, events, and community** for social innovation at karaiskaki 28 (psiri) - part of the global impact hub network, with open desks, private offices, and a garden-connected campus. coworking events social-innovation day-pass"}, {"id": "ws-5", "lat": 37.983875, "lng": 23.726721, "title": "WHEN Hub", "type": "Remote hub", "type_kind": "remote_hub", "location": "Athens, Omonia", "location_filter": "athens omonia", "url": "https://hub.when.org.gr/en/", "google_maps_url": "https://www.google.com/maps/search/?api=1&query=WHEN+Hub+Sokratous+29+Athens", "search_text": "remote hub when hub https://hub.when.org.gr/en/ athens, omonia https://www.google.com/maps/search/?api=1&query=when+hub+sokratous+29+athens co-working and advocacy hub at sokratous 29 (omonia) with desks, meeting rooms, a podcast studio, and **when mini hub** creative childcare - focused on gender equality and inclusive workplaces. coworking inclusion childcare meeting-rooms"}, {"id": "ws-6", "lat": 37.978731, "lng": 23.728988, "title": "SuiHub Athens", "type": "Remote hub", "type_kind": "remote_hub", "location": "Athens, Monastiraki", "location_filter": "athens monastiraki", "url": "https://www.linkedin.com/company/suihub-athens/", "google_maps_url": "https://www.google.com/maps/search/?api=1&query=SuiHub+Agiou+Markou+22+Athens", "search_text": "remote hub suihub athens https://www.linkedin.com/company/suihub-athens/ athens, monastiraki https://www.google.com/maps/search/?api=1&query=suihub+agiou+markou+22+athens **free coworking** and web3 builder hub at agiou markou 22, powered by the sui foundation. open mon-fri 10:00-19:00; email **suihubathens@sui.io** to reserve a slot. coworking web3 free community"}, {"id": "ws-7", "lat": 37.98028, "lng": 23.73237, "title": "The Snappi Hub", "type": "Remote hub", "type_kind": "remote_hub", "location": "Athens, Korai Square (Panepistimio)", "location_filter": "athens korai square panepistimio", "url": "https://www.snappibank.com/en/snappi-hub-en/", "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Snappi+Hub+Korai+5+Athens", "search_text": "remote hub the snappi hub https://www.snappibank.com/en/snappi-hub-en/ athens, korai square (panepistimio) https://www.google.com/maps/search/?api=1&query=snappi+hub+korai+5+athens **free co-working** for snappi bank customers at korai 5, steps from panepistimio metro - wi‑fi, coffee/tea, and a quiet city-centre space (book hourly slots on the snappi site; mon-fri 10:00-17:00). coworking wifi free snappi-customers"}, {"id": "ws-8", "lat": 37.980549, "lng": 23.736481, "title": "Spaces Solonos", "type": "Remote hub", "type_kind": "remote_hub", "location": "Athens, Kolonaki", "location_filter": "athens kolonaki", "url": "https://www.spacesworks.com/en/gr/5296", "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Spaces+Solonos+53+Athens", "search_text": "remote hub spaces solonos https://www.spacesworks.com/en/gr/5296 athens, kolonaki https://www.google.com/maps/search/?api=1&query=spaces+solonos+53+athens **spaces / regus** location at solonos 53 & sina street (kolonaki) - hot desks, dedicated desks, private offices, and meeting rooms near the parliament and benaki museum. coworking day-pass meeting-rooms"}, {"id": "ws-9", "lat": 37.976459, "lng": 23.728007, "title": "Spaces Ermou", "type": "Remote hub", "type_kind": "remote_hub", "location": "Athens, Ermou Street", "location_filter": "athens ermou street", "url": "https://www.spacesworks.com/en/gr/4697", "google_maps_url": "https://www.google.com/maps/search/?api=1&query=Spaces+Ermou+56+Athens", "search_text": "remote hub spaces ermou https://www.spacesworks.com/en/gr/4697 athens, ermou street https://www.google.com/maps/search/?api=1&query=spaces+ermou+56+athens **spaces / regus** on ermou 56 in the retail heart of athens - coworking, offices, and meeting rooms near monastiraki and syntagma metro. coworking day-pass meeting-rooms"}, {"id": "ws-10", "lat": 37.977572, "lng": 23.726599, "title": "NXT - Private Offices", "type": "Remote hub", "type_kind": "remote_hub", "location": "Athens, central", "location_filter": "athens central", "url": "https://thenxtcity.com/", "google_maps_url": "https://www.google.com/maps/search/?api=1&query=NXT+Private+Offices+Athens", "search_text": "remote hub nxt - private offices https://thenxtcity.com/ athens, central https://www.google.com/maps/search/?api=1&query=nxt+private+offices+athens **the nxt city** operates move-in-ready **premium private offices** across central athens (multiple buildings; contact for availability). furnished team spaces rather than hot-desk coworking. private-offices furnished teams"}]</script>
+<script type="application/json" id="ws-location-bounds">{"athens": {"center": [37.9838, 23.7275], "zoom": 12}, "thessaloniki": {"center": [40.6401, 22.9444], "zoom": 12}, "patras": {"center": [38.2466, 21.7346], "zoom": 12}, "heraklion": {"center": [35.3387, 25.1442], "zoom": 12}, "larissa": {"center": [39.639, 22.4191], "zoom": 12}, "volos": {"center": [39.361, 22.942], "zoom": 12}, "ioannina": {"center": [39.665, 20.853], "zoom": 12}, "chania": {"center": [35.5138, 24.018], "zoom": 12}, "rhodes": {"center": [36.4341, 28.2176], "zoom": 12}, "corfu": {"center": [39.6243, 19.9217], "zoom": 12}}</script>
+
+
+
+
+
+
+<p class="oc-add">
+    <a href="https://github.com/leftkats/greek-software-ecosystem/blob/main/contributing.md#how-to-contribute-via-pull-request" target="_blank" rel="noopener noreferrer">Add a place on GitHub</a>
+</p>
+
+
+    </main>
+
+    <footer class="site-footer" aria-label="Repository and disclaimer">
+        <div>
+            <a href="https://github.com/leftkats/greek-software-ecosystem">GitHub</a>
+            <a href="https://github.com/leftkats/greek-software-ecosystem/blob/main/contributing.md" target="_blank" rel="noopener noreferrer">Contribute</a>
+            <details>
+                <summary>Disclaimer</summary>
+                <div class="site-disclaimer"><p>
+    This project is for community and educational purposes only. Data is aggregated from public sources
+    (company websites, LinkedIn, and other public career pages).
+</p>
+<p>
+    Non-affiliation: this project is independent and not affiliated with, sponsored by, or endorsed by
+    any listed company. Remote, hybrid, and on-site labels are crowdsourced and may be wrong. Always verify
+    openings, work arrangements, and policies on each employer's official website using the listed URLs.
+</p></div>
+            </details>
+        </div>
+    </footer>
+
+    
+
+    <script src="/greek-software-ecosystem/assets/js/site-chrome.js"></script>
+    
+<script src="/greek-software-ecosystem/assets/vendor/leaflet/leaflet.js"></script>
+<script src="/greek-software-ecosystem/assets/js/workspaces-page.js?v=3" defer></script>
+
+</body>
+
+</html>

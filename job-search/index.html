@@ -1,0 +1,2380 @@
+<!DOCTYPE html>
+<html class="light" lang="en-GB">
+
+<head>
+    <meta name="agtj-theme-cookie-path"
+        content="/greek-software-ecosystem/" />
+    <meta name="theme-color" content="#fdfcfc" />
+    <script>
+        (function () {
+            try {
+                var k = "agtj-color-scheme";
+                var v = null;
+                try {
+                    v = localStorage.getItem(k);
+                } catch (e0) { }
+                if (v == null) {
+                    try {
+                        v = sessionStorage.getItem(k);
+                    } catch (e1) { }
+                }
+                if (v == null) {
+                    var m = document.cookie.match(/(?:^|; )agtj-color-scheme=([^;]*)/);
+                    if (m) {
+                        try {
+                            v = decodeURIComponent(m[1].trim());
+                        } catch (e2) {
+                            v = m[1].trim();
+                        }
+                    }
+                }
+                var r = document.documentElement;
+                if (v === "dark") {
+                    r.classList.add("dark");
+                    r.classList.remove("light");
+                    document.querySelector('meta[name="theme-color"]').content = "#161414";
+                } else if (v === "light") {
+                    r.classList.remove("dark");
+                    r.classList.add("light");
+                }
+            } catch (e) { }
+            try {
+                if (localStorage.getItem("agtj-notice-dismissed") === "1") {
+                    document.documentElement.classList.add("agtj-notice-dismissed");
+                }
+            } catch (e) { }
+        })();
+    </script>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <title>Greek Software Ecosystem | Remote jobs</title>
+    <meta name="description" content="Remote tech jobs in Greece - searchable remote-first employers, sectors, locations, and careers links." />
+    <meta name="keywords" content="Greek tech jobs, software engineer Greece, IT employer directory, remote work Greece tech, hybrid jobs Athens, developer careers Thessaloniki" />
+    <meta name="robots" content="index, follow, max-image-preview:large, max-snippet:-1, max-video-preview:-1" />
+    <meta name="color-scheme" content="light dark" />
+    <link rel="canonical" href="https://leftkats.github.io/greek-software-ecosystem/job-search/" />
+    <link rel="sitemap" type="application/xml" title="Sitemap" href="https://leftkats.github.io/greek-software-ecosystem/sitemap.xml" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link rel="icon" href="/greek-software-ecosystem/assets/hub-icon.svg" type="image/svg+xml" sizes="any" />
+    <link rel="shortcut icon" href="/greek-software-ecosystem/assets/hub-icon.svg" type="image/svg+xml" />
+    <link rel="alternate" hreflang="en" href="https://leftkats.github.io/greek-software-ecosystem/job-search/" />
+    <link rel="alternate" hreflang="x-default" href="https://leftkats.github.io/greek-software-ecosystem/job-search/" />
+
+    <meta property="og:type" content="website" />
+    <meta property="og:url" content="https://leftkats.github.io/greek-software-ecosystem/job-search/" />
+    <meta property="og:title" content="Greek Software Ecosystem | Remote jobs" />
+    <meta property="og:description" content="Remote tech jobs in Greece - searchable remote-first employers, sectors, locations, and careers links." />
+    <meta property="og:image" content="https://leftkats.github.io/greek-software-ecosystem/assets/og-image.png" />
+    <meta property="og:image:width" content="1200" />
+    <meta property="og:image:height" content="630" />
+    <meta property="og:image:alt" content="Greek Software Ecosystem - preview image" />
+    <meta property="og:image:type" content="image/png" />
+    <meta property="og:site_name" content="Greek Software Ecosystem" />
+    <meta property="og:locale" content="en_GB" />
+
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:url" content="https://leftkats.github.io/greek-software-ecosystem/job-search/" />
+    <meta name="twitter:title" content="Greek Software Ecosystem | Remote jobs" />
+    <meta name="twitter:description" content="Remote tech jobs in Greece - searchable remote-first employers, sectors, locations, and careers links." />
+    <meta name="twitter:image" content="https://leftkats.github.io/greek-software-ecosystem/assets/og-image.png" />
+
+    <script type="application/ld+json">{"@context": "https://schema.org", "@graph": [{"@type": "WebSite", "@id": "https://leftkats.github.io/greek-software-ecosystem/#website", "url": "https://leftkats.github.io/greek-software-ecosystem/", "name": "Greek Software Ecosystem", "description": "Remote tech jobs in Greece - searchable remote-first employers, sectors, locations, and careers links.", "inLanguage": "en-GB", "publisher": {"@id": "https://leftkats.github.io/greek-software-ecosystem/#organization"}, "potentialAction": {"@type": "SearchAction", "target": {"@type": "EntryPoint", "urlTemplate": "https://leftkats.github.io/greek-software-ecosystem/job-search/?q={search_term_string}"}, "query-input": "required name=search_term_string"}}, {"@type": "Organization", "@id": "https://leftkats.github.io/greek-software-ecosystem/#organization", "name": "Greek Software Ecosystem", "url": "https://leftkats.github.io/greek-software-ecosystem/", "logo": {"@type": "ImageObject", "url": "https://leftkats.github.io/greek-software-ecosystem/assets/og-image.png", "width": 1200, "height": 630}, "sameAs": ["https://github.com/leftkats/greek-software-ecosystem"]}, {"@type": "WebPage", "@id": "https://leftkats.github.io/greek-software-ecosystem/job-search/", "url": "https://leftkats.github.io/greek-software-ecosystem/job-search/", "name": "Greek Software Ecosystem | Remote jobs", "description": "Remote tech jobs in Greece - searchable remote-first employers, sectors, locations, and careers links.", "inLanguage": "en-GB", "isPartOf": {"@id": "https://leftkats.github.io/greek-software-ecosystem/#website"}, "about": {"@type": "Thing", "name": "Remote technology and software jobs in Greece"}}, {"@type": "CollectionPage", "@id": "https://leftkats.github.io/greek-software-ecosystem/job-search/#employers", "name": "Remote-first employers hiring in Greece", "isPartOf": {"@id": "https://leftkats.github.io/greek-software-ecosystem/job-search/"}, "numberOfItems": 59}, {"@type": "BreadcrumbList", "@id": "https://leftkats.github.io/greek-software-ecosystem/job-search/#breadcrumb", "itemListElement": [{"@type": "ListItem", "position": 1, "name": "Home", "item": "https://leftkats.github.io/greek-software-ecosystem/"}, {"@type": "ListItem", "position": 2, "name": "Remote jobs", "item": "https://leftkats.github.io/greek-software-ecosystem/job-search/"}]}]}</script>
+
+    <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;700&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="/greek-software-ecosystem/assets/css/index.css" />
+    
+</head>
+
+<body>
+    <a href="#main-content" class="sr-only skip-link">Skip to content</a>
+
+    <header class="site-header">
+        <div class="agtj-notice" role="note" aria-label="Site notice">
+            <p>Community-maintained. Verify details with each company.</p>
+            <button type="button" id="noticeDismissBtn" aria-label="Dismiss notice" title="Dismiss notice">&times;</button>
+        </div>
+        
+
+<nav class="site-nav" aria-label="Primary">
+    <div class="site-nav-inner">
+        <a href="/greek-software-ecosystem/" class="site-brand" aria-label="Home - Greek Software Ecosystem">
+            <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" aria-hidden="true">
+                <path d="M12 9V5M12 15v4M9.4 10.5 6 8.5M14.6 13.5l3.4 2M14.6 10.5l3.4-2M9.4 13.5l-3.4 2" />
+                <circle cx="12" cy="12" r="3" fill="currentColor" />
+                <circle cx="12" cy="3.5" r="1.5" /><circle cx="12" cy="20.5" r="1.5" />
+                <circle cx="4.7" cy="7.8" r="1.5" /><circle cx="19.3" cy="16.2" r="1.5" />
+                <circle cx="19.3" cy="7.8" r="1.5" /><circle cx="4.7" cy="16.2" r="1.5" />
+            </svg>
+            <span>Greek Software Ecosystem</span>
+        </a>
+        <div class="site-links" id="siteLinks">
+            
+            <a href="/greek-software-ecosystem/">Home</a>
+            
+            <a href="/greek-software-ecosystem/job-search/" aria-current="page">Remote jobs</a>
+            
+            <a href="/greek-software-ecosystem/resources/">Resources</a>
+            
+            <a href="/greek-software-ecosystem/open-source/">Open source</a>
+            
+            <a href="/greek-software-ecosystem/podcasts/">Podcasts</a>
+            
+            <a href="/greek-software-ecosystem/workspaces/">Workspaces</a>
+            
+        </div>
+        <button type="button" id="themeToggleBtn" class="site-theme" title="Toggle dark mode" aria-label="Toggle dark mode">
+            <svg width="18" height="18" viewBox="0 0 24 24" aria-hidden="true">
+                <circle cx="12" cy="12" r="9" fill="none" stroke="currentColor" stroke-width="2" />
+                <path d="M12 3a9 9 0 0 1 0 18z" fill="currentColor" />
+            </svg>
+        </button>
+    </div>
+    <script>
+        /* Narrow screens: bring the current link into view before first paint. */
+        (function () {
+            var box = document.getElementById("siteLinks");
+            var cur = box.querySelector("[aria-current]");
+            function place() {
+                if (!cur || !box.clientWidth) return;
+                var left = cur.offsetLeft;
+                var right = left + cur.offsetWidth;
+                if (left < box.scrollLeft + 8 || right > box.scrollLeft + box.clientWidth - 8) {
+                    box.scrollLeft = Math.max(0, left - box.clientWidth / 2);
+                }
+            }
+            function fades() {
+                var max = box.scrollWidth - box.clientWidth;
+                var left = box.scrollLeft > 2;
+                var right = max > 2 && box.scrollLeft < max - 2;
+                var start = left ? "transparent 0, #000 1.1rem" : "#000 0";
+                var end = right ? "#000 calc(100% - 1.5rem), transparent 100%" : "#000 100%";
+                box.style.maskImage = "linear-gradient(to right, " + start + ", " + end + ")";
+                box.style.webkitMaskImage = box.style.maskImage;
+            }
+            place();
+            fades();
+            requestAnimationFrame(function () { place(); fades(); });
+            box.addEventListener("scroll", fades, { passive: true });
+            window.addEventListener("resize", function () { place(); fades(); });
+        })();
+    </script>
+</nav>
+    </header>
+
+    <main id="main-content" tabindex="-1">
+        
+
+
+
+
+<header>
+    <p class="oc-kicker">[*] employers & links</p>
+    <h1 class="oc-display">Remote jobs</h1>
+    
+    <p class="oc-lead">59 remote-first employers hiring in Greece.</p>
+    
+    
+    <p class="oc-updated">Updated 4 Aug 2026</p>
+    
+</header>
+
+
+<div class="oc-toolbar has-dropdowns" role="region" aria-label="Search and filter remote employers">
+    <div role="search">
+        <input id="searchInput" type="search" class="oc-field" autocomplete="off" spellcheck="false"
+            aria-label="Search remote employers by name, sector, industry, location, or policy"
+            placeholder="Search employers, sectors, locations…" />
+    </div>
+    <div id="industryFilterWrap" class="oc-dropdown">
+        <button type="button" id="industryFilterToggle" class="oc-field" aria-expanded="false"
+            aria-controls="industryFilterPanel" title="Filter by industry">
+            <span id="industryFilterSummary">All industries</span>
+            <span id="industryFilterChevron" class="oc-chevron" aria-hidden="true"></span>
+        </button>
+        <div id="industryFilterPanel" class="oc-panel hidden" role="group" aria-label="Industry filter">
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="AI & Machine Learning" /> <span>AI & Machine Learning</span></label>
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="Cybersecurity" /> <span>Cybersecurity</span></label>
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="Data & Analytics" /> <span>Data & Analytics</span></label>
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="Cloud & Infrastructure" /> <span>Cloud & Infrastructure</span></label>
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="Software & SaaS" /> <span>Software & SaaS</span></label>
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="IT Services & Consulting" /> <span>IT Services & Consulting</span></label>
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="Fintech & Insurance" /> <span>Fintech & Insurance</span></label>
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="Health & Life Sciences" /> <span>Health & Life Sciences</span></label>
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="E-commerce & Retail" /> <span>E-commerce & Retail</span></label>
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="Marketing & AdTech" /> <span>Marketing & AdTech</span></label>
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="Gaming & Entertainment" /> <span>Gaming & Entertainment</span></label>
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="Travel, Mobility & Logistics" /> <span>Travel, Mobility & Logistics</span></label>
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="Industrial & Manufacturing" /> <span>Industrial & Manufacturing</span></label>
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="Energy & Resources" /> <span>Energy & Resources</span></label>
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="HR & Education Tech" /> <span>HR & Education Tech</span></label>
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="Professional & Business Services" /> <span>Professional & Business Services</span></label>
+            
+            <label><input type="checkbox" class="industry-filter-cb" value="Other" /> <span>Other</span></label>
+            
+        </div>
+    </div>
+    <div id="locationFilterWrap" class="oc-dropdown">
+        <button type="button" id="locationFilterToggle" class="oc-field" aria-expanded="false"
+            aria-controls="locationFilterPanel" title="Filter by location">
+            <span id="locationFilterSummary">All locations</span>
+            <span id="locationFilterChevron" class="oc-chevron" aria-hidden="true"></span>
+        </button>
+        <div id="locationFilterPanel" class="oc-panel hidden" role="group" aria-label="Location filter">
+            
+            <label><input type="checkbox" class="location-filter-cb" value="Amsterdam" /> <span>Amsterdam</span></label>
+            
+            <label><input type="checkbox" class="location-filter-cb" value="Athens" /> <span>Athens</span></label>
+            
+            <label><input type="checkbox" class="location-filter-cb" value="Berlin" /> <span>Berlin</span></label>
+            
+            <label><input type="checkbox" class="location-filter-cb" value="Bratislava" /> <span>Bratislava</span></label>
+            
+            <label><input type="checkbox" class="location-filter-cb" value="Crete" /> <span>Crete</span></label>
+            
+            <label><input type="checkbox" class="location-filter-cb" value="Cyprus" /> <span>Cyprus</span></label>
+            
+            <label><input type="checkbox" class="location-filter-cb" value="Hamburg" /> <span>Hamburg</span></label>
+            
+            <label><input type="checkbox" class="location-filter-cb" value="New York" /> <span>New York</span></label>
+            
+            <label><input type="checkbox" class="location-filter-cb" value="San Jose, CA" /> <span>San Jose, CA</span></label>
+            
+            <label><input type="checkbox" class="location-filter-cb" value="Sofia" /> <span>Sofia</span></label>
+            
+            <label><input type="checkbox" class="location-filter-cb" value="Thessaloniki" /> <span>Thessaloniki</span></label>
+            
+        </div>
+    </div>
+    
+    <button type="button" id="clearDropdownFiltersBtn" class="oc-button" title="Clear industry and location">Clear</button>
+    <p id="jobs-filter-hint" class="oc-hint">59 employers</p>
+</div>
+<div class="job-head" aria-hidden="true">
+    <span>Company</span>
+    <span>Sectors</span>
+    <span>Office</span>
+</div>
+<section id="employers" aria-label="Remote employer directory">
+    <div id="companyList">
+        
+        <article class="company-row" data-name="AbZorba Games P.C." data-policy="remote"
+        data-sectors="Computer Games" data-sectors-list="Computer Games"
+        data-industries="Gaming & Entertainment"
+        data-industries-list="Gaming & Entertainment"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="abzorba-games">
+            <div class="company-name">
+                <a href="http://www.abzorbagames.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>AbZorba Games P.C.</h2></a>
+                
+                <span class="oc-added">Added 27 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Computer Games" aria-pressed="false" title="Filter by Computer Games">Computer Games</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://apply.workable.com/abzorbagames/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at AbZorba Games P.C."><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/abzorba-games/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="AbZorba Games P.C. on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Acronis" data-policy="remote"
+        data-sectors="Cyber Protection" data-sectors-list="Cyber Protection"
+        data-industries="Cybersecurity"
+        data-industries-list="Cybersecurity"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="acronis">
+            <div class="company-name">
+                <a href="https://www.acronis.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Acronis</h2></a>
+                
+                <span class="oc-added">Added 2 Feb 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Cyber Protection" aria-pressed="false" title="Filter by Cyber Protection">Cyber Protection</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.acronis.com/en/careers/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Acronis"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/acronis/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Acronis on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Aisera" data-policy="remote"
+        data-sectors="AI Software Development" data-sectors-list="AI||Software Development"
+        data-industries="AI & Machine Learning Software & SaaS"
+        data-industries-list="AI & Machine Learning||Software & SaaS"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="aisera">
+            <div class="company-name">
+                <a href="https://aisera.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Aisera</h2></a>
+                
+                <span class="oc-added">Added 13 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="AI" aria-pressed="false" title="Filter by AI">AI</button>
+                
+                <button type="button" class="sector-filter" data-sector="Software Development" aria-pressed="false" title="Filter by Software Development">Software Development</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://job-boards.greenhouse.io/aiserajobs" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Aisera"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/aisera/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Aisera on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Altamira" data-policy="remote"
+        data-sectors="Information Technology & Services" data-sectors-list="Information Technology & Services"
+        data-industries="IT Services & Consulting"
+        data-industries-list="IT Services & Consulting"
+        data-locations="Bratislava"
+        data-locations-list="Bratislava"
+        data-linkedin="altamiraai">
+            <div class="company-name">
+                <a href="https://www.altamira.ai/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Altamira</h2></a>
+                
+                <span class="oc-added">Added 11 Jul 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Information Technology & Services" aria-pressed="false" title="Filter by Information Technology & Services">Information Technology & Services</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Bratislava" aria-pressed="false" title="Filter by Bratislava">Bratislava</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.altamira.ai/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Altamira"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/altamiraai/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Altamira on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Astrato Analytics" data-policy="remote"
+        data-sectors="AI Business Intelligence Cloud Platforms Data Analytics" data-sectors-list="AI||Business Intelligence||Cloud Platforms||Data Analytics"
+        data-industries="AI & Machine Learning Data & Analytics Cloud & Infrastructure"
+        data-industries-list="AI & Machine Learning||Data & Analytics||Cloud & Infrastructure"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="astratoanalytics">
+            <div class="company-name">
+                <a href="https://www.astrato.io/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Astrato Analytics</h2></a>
+                
+                <span class="oc-added">Added 27 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="AI" aria-pressed="false" title="Filter by AI">AI</button>
+                
+                <button type="button" class="sector-filter" data-sector="Business Intelligence" aria-pressed="false" title="Filter by Business Intelligence">Business Intelligence</button>
+                
+                <button type="button" class="sector-filter" data-sector="Cloud Platforms" aria-pressed="false" title="Filter by Cloud Platforms">Cloud Platforms</button>
+                
+                <button type="button" class="sector-filter" data-sector="Data Analytics" aria-pressed="false" title="Filter by Data Analytics">Data Analytics</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://apply.workable.com/astrato-analytics/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Astrato Analytics"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/astratoanalytics/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Astrato Analytics on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Automation Anywhere" data-policy="remote"
+        data-sectors="Software Development" data-sectors-list="Software Development"
+        data-industries="Software & SaaS"
+        data-industries-list="Software & SaaS"
+        data-locations="San Jose, CA"
+        data-locations-list="San Jose, CA"
+        data-linkedin="automation-anywhere">
+            <div class="company-name">
+                <a href="https://www.automationanywhere.com/home" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Automation Anywhere</h2></a>
+                
+                <span class="oc-added">Added 12 Jul 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Software Development" aria-pressed="false" title="Filter by Software Development">Software Development</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="San Jose, CA" aria-pressed="false" title="Filter by San Jose, CA">San Jose, CA</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.automationanywhere.com/company/careers" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Automation Anywhere"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/automation-anywhere/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Automation Anywhere on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Block Labs" data-policy="remote"
+        data-sectors="Information and Internet Technology Web3" data-sectors-list="Information and Internet||Technology||Web3"
+        data-industries="IT Services & Consulting Fintech & Insurance"
+        data-industries-list="IT Services & Consulting||Fintech & Insurance"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="block-labs-web3">
+            <div class="company-name">
+                <a href="https://careers.blocklabs.io/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Block Labs</h2></a>
+                
+                <span class="oc-added">Added 15 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Information and Internet" aria-pressed="false" title="Filter by Information and Internet">Information and Internet</button>
+                
+                <button type="button" class="sector-filter" data-sector="Technology" aria-pressed="false" title="Filter by Technology">Technology</button>
+                
+                <button type="button" class="sector-filter" data-sector="Web3" aria-pressed="false" title="Filter by Web3">Web3</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://careers.blocklabs.io/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Block Labs"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/block-labs-web3/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Block Labs on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Care Across" data-policy="remote"
+        data-sectors="Cancer Care Clinical Trial Recruitment Digital Health Patient Support Real-World Data Solutions" data-sectors-list="Cancer Care||Clinical Trial Recruitment||Digital Health||Patient Support||Real-World Data Solutions"
+        data-industries="Data & Analytics Health & Life Sciences"
+        data-industries-list="Data & Analytics||Health & Life Sciences"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="care-across">
+            <div class="company-name">
+                <a href="https://gr.careacross.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Care Across</h2></a>
+                
+                <span class="oc-added">Added 27 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Cancer Care" aria-pressed="false" title="Filter by Cancer Care">Cancer Care</button>
+                
+                <button type="button" class="sector-filter" data-sector="Clinical Trial Recruitment" aria-pressed="false" title="Filter by Clinical Trial Recruitment">Clinical Trial Recruitment</button>
+                
+                <button type="button" class="sector-filter" data-sector="Digital Health" aria-pressed="false" title="Filter by Digital Health">Digital Health</button>
+                
+                <button type="button" class="sector-filter" data-sector="Patient Support" aria-pressed="false" title="Filter by Patient Support">Patient Support</button>
+                
+                <button type="button" class="sector-filter" data-sector="Real-World Data Solutions" aria-pressed="false" title="Filter by Real-World Data Solutions">Real-World Data Solutions</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://apply.workable.com/careacross/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Care Across"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/care-across/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Care Across on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Channel Factory" data-policy="remote"
+        data-sectors="Advertising Marketing" data-sectors-list="Advertising||Marketing"
+        data-industries="Marketing & AdTech"
+        data-industries-list="Marketing & AdTech"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="channel-factory">
+            <div class="company-name">
+                <a href="https://www.channelfactory.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Channel Factory</h2></a>
+                
+                <span class="oc-added">Added 27 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Advertising" aria-pressed="false" title="Filter by Advertising">Advertising</button>
+                
+                <button type="button" class="sector-filter" data-sector="Marketing" aria-pressed="false" title="Filter by Marketing">Marketing</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://apply.workable.com/channel-factory/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Channel Factory"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/channel-factory/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Channel Factory on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Decisal" data-policy="remote"
+        data-sectors="Airline Software" data-sectors-list="Airline Software"
+        data-industries="Travel, Mobility & Logistics"
+        data-industries-list="Travel, Mobility & Logistics"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="decisal">
+            <div class="company-name">
+                <a href="https://www.decisal.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Decisal</h2></a>
+                
+                <span class="oc-added">Added 27 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Airline Software" aria-pressed="false" title="Filter by Airline Software">Airline Software</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://apply.workable.com/decisal/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Decisal"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/decisal/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Decisal on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="DeepSea" data-policy="remote"
+        data-sectors="AI Data Maritime" data-sectors-list="AI||Data||Maritime"
+        data-industries="AI & Machine Learning Data & Analytics Travel, Mobility & Logistics"
+        data-industries-list="AI & Machine Learning||Data & Analytics||Travel, Mobility & Logistics"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="deepsea-technologies">
+            <div class="company-name">
+                <a href="https://www.deepsea.ai/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>DeepSea</h2></a>
+                
+                <span class="oc-added">Added 8 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="AI" aria-pressed="false" title="Filter by AI">AI</button>
+                
+                <button type="button" class="sector-filter" data-sector="Data" aria-pressed="false" title="Filter by Data">Data</button>
+                
+                <button type="button" class="sector-filter" data-sector="Maritime" aria-pressed="false" title="Filter by Maritime">Maritime</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.deepsea.ai/careers/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at DeepSea"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/deepsea-technologies/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="DeepSea on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Dreamix" data-policy="remote"
+        data-sectors="Software Development" data-sectors-list="Software Development"
+        data-industries="Software & SaaS"
+        data-industries-list="Software & SaaS"
+        data-locations="Sofia"
+        data-locations-list="Sofia"
+        data-linkedin="dreamix-ltd">
+            <div class="company-name">
+                <a href="https://dreamix.eu/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Dreamix</h2></a>
+                
+                <span class="oc-added">Added 19 Jul 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Software Development" aria-pressed="false" title="Filter by Software Development">Software Development</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Sofia" aria-pressed="false" title="Filter by Sofia">Sofia</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://dreamix.eu/careers/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Dreamix"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/dreamix-ltd/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Dreamix on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="DualEntry" data-policy="remote"
+        data-sectors="AI ERP Software Development" data-sectors-list="AI||ERP||Software Development"
+        data-industries="AI & Machine Learning Software & SaaS"
+        data-industries-list="AI & Machine Learning||Software & SaaS"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="dualentry">
+            <div class="company-name">
+                <a href="https://www.dualentry.com" target="_blank" rel="noopener noreferrer" class="company-link"><h2>DualEntry</h2></a>
+                
+                <span class="oc-added">Added 21 Feb 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="AI" aria-pressed="false" title="Filter by AI">AI</button>
+                
+                <button type="button" class="sector-filter" data-sector="ERP" aria-pressed="false" title="Filter by ERP">ERP</button>
+                
+                <button type="button" class="sector-filter" data-sector="Software Development" aria-pressed="false" title="Filter by Software Development">Software Development</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.dualentry.com/careers" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at DualEntry"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/dualentry/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="DualEntry on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="DuckDuckGo" data-policy="remote"
+        data-sectors="Internet Services Privacy Tech Search Engine" data-sectors-list="Internet Services||Privacy Tech||Search Engine"
+        data-industries="Cybersecurity IT Services & Consulting Marketing & AdTech"
+        data-industries-list="Cybersecurity||IT Services & Consulting||Marketing & AdTech"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="duck-duck-go">
+            <div class="company-name">
+                <a href="https://duckduckgo.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>DuckDuckGo</h2></a>
+                
+                <span class="oc-added">Added 12 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Internet Services" aria-pressed="false" title="Filter by Internet Services">Internet Services</button>
+                
+                <button type="button" class="sector-filter" data-sector="Privacy Tech" aria-pressed="false" title="Filter by Privacy Tech">Privacy Tech</button>
+                
+                <button type="button" class="sector-filter" data-sector="Search Engine" aria-pressed="false" title="Filter by Search Engine">Search Engine</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://duckduckgo.com/hiring" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at DuckDuckGo"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/duck-duck-go/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="DuckDuckGo on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="efood" data-policy="remote"
+        data-sectors="Delivery E-commerce FoodTech" data-sectors-list="Delivery||E-commerce||FoodTech"
+        data-industries="Health & Life Sciences E-commerce & Retail Travel, Mobility & Logistics"
+        data-industries-list="Health & Life Sciences||E-commerce & Retail||Travel, Mobility & Logistics"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="efood-gr">
+            <div class="company-name">
+                <a href="https://www.efood.gr/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>efood</h2></a>
+                
+                <span class="oc-added">Added 8 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Delivery" aria-pressed="false" title="Filter by Delivery">Delivery</button>
+                
+                <button type="button" class="sector-filter" data-sector="E-commerce" aria-pressed="false" title="Filter by E-commerce">E-commerce</button>
+                
+                <button type="button" class="sector-filter" data-sector="FoodTech" aria-pressed="false" title="Filter by FoodTech">FoodTech</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://careers.deliveryhero.com/efood" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at efood"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/efood-gr/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="efood on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Elastic" data-policy="remote"
+        data-sectors="Cloud Data Search" data-sectors-list="Cloud||Data||Search"
+        data-industries="Data & Analytics Cloud & Infrastructure Marketing & AdTech"
+        data-industries-list="Data & Analytics||Cloud & Infrastructure||Marketing & AdTech"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="elastic-co">
+            <div class="company-name">
+                <a href="https://www.elastic.co/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Elastic</h2></a>
+                
+                <span class="oc-added">Added 8 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Cloud" aria-pressed="false" title="Filter by Cloud">Cloud</button>
+                
+                <button type="button" class="sector-filter" data-sector="Data" aria-pressed="false" title="Filter by Data">Data</button>
+                
+                <button type="button" class="sector-filter" data-sector="Search" aria-pressed="false" title="Filter by Search">Search</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://jobs.elastic.co/jobs/country/greece" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Elastic"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/elastic-co/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Elastic on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Epam" data-policy="remote"
+        data-sectors="Consulting Digital Platform Development Software Engineering" data-sectors-list="Consulting||Digital Platform Development||Software Engineering"
+        data-industries="Software & SaaS Professional & Business Services"
+        data-industries-list="Software & SaaS||Professional & Business Services"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="epam-systems">
+            <div class="company-name">
+                <a href="https://www.epam.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Epam</h2></a>
+                
+                <span class="oc-added">Added 9 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Consulting" aria-pressed="false" title="Filter by Consulting">Consulting</button>
+                
+                <button type="button" class="sector-filter" data-sector="Digital Platform Development" aria-pressed="false" title="Filter by Digital Platform Development">Digital Platform Development</button>
+                
+                <button type="button" class="sector-filter" data-sector="Software Engineering" aria-pressed="false" title="Filter by Software Engineering">Software Engineering</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.epam.com/careers/locations/greece" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Epam"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/epam-systems/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Epam on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="EUROPEAN DYNAMICS" data-policy="remote"
+        data-sectors="IT Services & IT Consulting" data-sectors-list="IT Services & IT Consulting"
+        data-industries="IT Services & Consulting"
+        data-industries-list="IT Services & Consulting"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="european-dynamics">
+            <div class="company-name">
+                <a href="https://www.eurodyn.com/careers/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>EUROPEAN DYNAMICS</h2></a>
+                
+                <span class="oc-added">Added 8 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="IT Services & IT Consulting" aria-pressed="false" title="Filter by IT Services & IT Consulting">IT Services & IT Consulting</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.eurodyn.com/careers/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at EUROPEAN DYNAMICS"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/european-dynamics/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="EUROPEAN DYNAMICS on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Exandia" data-policy="remote"
+        data-sectors="Software Development" data-sectors-list="Software Development"
+        data-industries="Software & SaaS"
+        data-industries-list="Software & SaaS"
+        data-locations="Thessaloniki"
+        data-locations-list="Thessaloniki"
+        data-linkedin="exandiainc">
+            <div class="company-name">
+                <a href="http://exandia.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Exandia</h2></a>
+                
+                <span class="oc-added">Added 21 Feb 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Software Development" aria-pressed="false" title="Filter by Software Development">Software Development</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Thessaloniki" aria-pressed="false" title="Filter by Thessaloniki">Thessaloniki</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="http://exandia.com/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Exandia"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/exandiainc/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Exandia on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Finom" data-policy="remote"
+        data-sectors="Financial Services" data-sectors-list="Financial Services"
+        data-industries="Fintech & Insurance"
+        data-industries-list="Fintech & Insurance"
+        data-locations="Amsterdam"
+        data-locations-list="Amsterdam"
+        data-linkedin="finomhq">
+            <div class="company-name">
+                <a href="https://finom.co/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Finom</h2></a>
+                
+                <span class="oc-added">Added 18 Jul 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Financial Services" aria-pressed="false" title="Filter by Financial Services">Financial Services</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Amsterdam" aria-pressed="false" title="Filter by Amsterdam">Amsterdam</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://careers.finom.co/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Finom"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/finomhq/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Finom on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Firstsource" data-policy="remote"
+        data-sectors="Consulting Outsourcing" data-sectors-list="Consulting||Outsourcing"
+        data-industries="IT Services & Consulting Professional & Business Services"
+        data-industries-list="IT Services & Consulting||Professional & Business Services"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="firstsource-solutions-limited">
+            <div class="company-name">
+                <a href="https://www.firstsource.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Firstsource</h2></a>
+                
+                <span class="oc-added">Added 18 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Consulting" aria-pressed="false" title="Filter by Consulting">Consulting</button>
+                
+                <button type="button" class="sector-filter" data-sector="Outsourcing" aria-pressed="false" title="Filter by Outsourcing">Outsourcing</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://careers.firstsource.com/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Firstsource"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/firstsource-solutions-limited/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Firstsource on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="GoMining" data-policy="remote"
+        data-sectors="Bitcoin Blockchain Cryptocurrency" data-sectors-list="Bitcoin||Blockchain||Cryptocurrency"
+        data-industries="Fintech & Insurance"
+        data-industries-list="Fintech & Insurance"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="gmtio">
+            <div class="company-name">
+                <a href="https://gomining.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>GoMining</h2></a>
+                
+                <span class="oc-added">Added 27 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Bitcoin" aria-pressed="false" title="Filter by Bitcoin">Bitcoin</button>
+                
+                <button type="button" class="sector-filter" data-sector="Blockchain" aria-pressed="false" title="Filter by Blockchain">Blockchain</button>
+                
+                <button type="button" class="sector-filter" data-sector="Cryptocurrency" aria-pressed="false" title="Filter by Cryptocurrency">Cryptocurrency</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://apply.workable.com/gomining/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at GoMining"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/gmtio/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="GoMining on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Huzzle.com" data-policy="remote"
+        data-sectors="AI Recruitment Talent Management" data-sectors-list="AI||Recruitment||Talent Management"
+        data-industries="AI & Machine Learning HR & Education Tech"
+        data-industries-list="AI & Machine Learning||HR & Education Tech"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="huzzle-com">
+            <div class="company-name">
+                <a href="https://www.huzzle.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Huzzle.com</h2></a>
+                
+                <span class="oc-added">Added 27 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="AI" aria-pressed="false" title="Filter by AI">AI</button>
+                
+                <button type="button" class="sector-filter" data-sector="Recruitment" aria-pressed="false" title="Filter by Recruitment">Recruitment</button>
+                
+                <button type="button" class="sector-filter" data-sector="Talent Management" aria-pressed="false" title="Filter by Talent Management">Talent Management</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://apply.workable.com/huzzle/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Huzzle.com"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/huzzle-com/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Huzzle.com on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Infiterra" data-policy="remote"
+        data-sectors="Consulting IT Services" data-sectors-list="Consulting||IT Services"
+        data-industries="IT Services & Consulting Professional & Business Services"
+        data-industries-list="IT Services & Consulting||Professional & Business Services"
+        data-locations="Thessaloniki"
+        data-locations-list="Thessaloniki"
+        data-linkedin="infiterra">
+            <div class="company-name">
+                <a href="https://infiterra.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Infiterra</h2></a>
+                
+                <span class="oc-added">Added 3 Feb 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Consulting" aria-pressed="false" title="Filter by Consulting">Consulting</button>
+                
+                <button type="button" class="sector-filter" data-sector="IT Services" aria-pressed="false" title="Filter by IT Services">IT Services</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Thessaloniki" aria-pressed="false" title="Filter by Thessaloniki">Thessaloniki</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://infiterra.com/careers/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Infiterra"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/infiterra/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Infiterra on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="IQVIA" data-policy="remote"
+        data-sectors="Healthcare" data-sectors-list="Healthcare"
+        data-industries="Health & Life Sciences"
+        data-industries-list="Health & Life Sciences"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="iqvia">
+            <div class="company-name">
+                <a href="https://www.iqvia.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>IQVIA</h2></a>
+                
+                <span class="oc-added">Added 20 Feb 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Healthcare" aria-pressed="false" title="Filter by Healthcare">Healthcare</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://jobs.iqvia.com/en/jobs" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at IQVIA"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/iqvia/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="IQVIA on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Keragon" data-policy="remote"
+        data-sectors="Hospitals and HealthCare" data-sectors-list="Hospitals and HealthCare"
+        data-industries="Health & Life Sciences"
+        data-industries-list="Health & Life Sciences"
+        data-locations="New York"
+        data-locations-list="New York"
+        data-linkedin="keragon">
+            <div class="company-name">
+                <a href="http://www.keragon.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Keragon</h2></a>
+                
+                <span class="oc-added">Added 12 Jul 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Hospitals and HealthCare" aria-pressed="false" title="Filter by Hospitals and HealthCare">Hospitals and HealthCare</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="New York" aria-pressed="false" title="Filter by New York">New York</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.keragon.com/careers" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Keragon"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/keragon/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Keragon on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Keyrock" data-policy="remote"
+        data-sectors="Fintech" data-sectors-list="Fintech"
+        data-industries="Fintech & Insurance"
+        data-industries-list="Fintech & Insurance"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="keyrock">
+            <div class="company-name">
+                <a href="https://keyrock.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Keyrock</h2></a>
+                
+                <span class="oc-added">Added 20 Feb 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Fintech" aria-pressed="false" title="Filter by Fintech">Fintech</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://keyrock.com/careers/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Keyrock"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/keyrock/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Keyrock on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Kpler" data-policy="remote"
+        data-sectors="Analytics Data Global Trade Intelligence Maritime" data-sectors-list="Analytics||Data||Global Trade Intelligence||Maritime"
+        data-industries="Data & Analytics Fintech & Insurance Travel, Mobility & Logistics"
+        data-industries-list="Data & Analytics||Fintech & Insurance||Travel, Mobility & Logistics"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="kpler">
+            <div class="company-name">
+                <a href="https://www.kpler.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Kpler</h2></a>
+                
+                <span class="oc-added">Added 8 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Analytics" aria-pressed="false" title="Filter by Analytics">Analytics</button>
+                
+                <button type="button" class="sector-filter" data-sector="Data" aria-pressed="false" title="Filter by Data">Data</button>
+                
+                <button type="button" class="sector-filter" data-sector="Global Trade Intelligence" aria-pressed="false" title="Filter by Global Trade Intelligence">Global Trade Intelligence</button>
+                
+                <button type="button" class="sector-filter" data-sector="Maritime" aria-pressed="false" title="Filter by Maritime">Maritime</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.kpler.com/company/careers" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Kpler"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/kpler/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Kpler on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Leadtech Group" data-policy="remote"
+        data-sectors="Software Development" data-sectors-list="Software Development"
+        data-industries="Software & SaaS"
+        data-industries-list="Software & SaaS"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="leadtech-group">
+            <div class="company-name">
+                <a href="https://leadtech.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Leadtech Group</h2></a>
+                
+                <span class="oc-added">Added 27 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Software Development" aria-pressed="false" title="Filter by Software Development">Software Development</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://apply.workable.com/leadtech/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Leadtech Group"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/leadtech-group/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Leadtech Group on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="LearnWorlds" data-policy="remote"
+        data-sectors="E-learning" data-sectors-list="E-learning"
+        data-industries="HR & Education Tech"
+        data-industries-list="HR & Education Tech"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="learnworlds">
+            <div class="company-name">
+                <a href="https://www.learnworlds.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>LearnWorlds</h2></a>
+                
+                <span class="oc-added">Added 20 Feb 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="E-learning" aria-pressed="false" title="Filter by E-learning">E-learning</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.learnworlds.com/careers/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at LearnWorlds"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/learnworlds/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="LearnWorlds on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Mercier Consultancy Europe" data-policy="remote"
+        data-sectors="IT Consulting IT Services" data-sectors-list="IT Consulting||IT Services"
+        data-industries="IT Services & Consulting"
+        data-industries-list="IT Services & Consulting"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="mercier-consultancy-europe">
+            <div class="company-name">
+                <a href="http://www.mercierconsultancy.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Mercier Consultancy Europe</h2></a>
+                
+                <span class="oc-added">Added 27 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="IT Consulting" aria-pressed="false" title="Filter by IT Consulting">IT Consulting</button>
+                
+                <button type="button" class="sector-filter" data-sector="IT Services" aria-pressed="false" title="Filter by IT Services">IT Services</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://apply.workable.com/mercier-consultancy/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Mercier Consultancy Europe"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/mercier-consultancy-europe/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Mercier Consultancy Europe on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="MindFriend PRO" data-policy="remote"
+        data-sectors="Business Consulting IT Services" data-sectors-list="Business Consulting||IT Services"
+        data-industries="IT Services & Consulting Professional & Business Services"
+        data-industries-list="IT Services & Consulting||Professional & Business Services"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="mindfriend-pro">
+            <div class="company-name">
+                <a href="https://mindfriendpro.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>MindFriend PRO</h2></a>
+                
+                <span class="oc-added">Added 21 Feb 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Business Consulting" aria-pressed="false" title="Filter by Business Consulting">Business Consulting</button>
+                
+                <button type="button" class="sector-filter" data-sector="IT Services" aria-pressed="false" title="Filter by IT Services">IT Services</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://apply.workable.com/mind-friend/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at MindFriend PRO"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/mindfriend-pro/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="MindFriend PRO on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Mindrift" data-policy="remote"
+        data-sectors="Data & AI" data-sectors-list="Data & AI"
+        data-industries="AI & Machine Learning"
+        data-industries-list="AI & Machine Learning"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="mindrift-ai">
+            <div class="company-name">
+                <a href="https://mindrift.ai/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Mindrift</h2></a>
+                
+                <span class="oc-added">Added 27 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Data & AI" aria-pressed="false" title="Filter by Data & AI">Data & AI</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://apply.workable.com/toloka-ai/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Mindrift"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/mindrift-ai/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Mindrift on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Monterail" data-policy="remote"
+        data-sectors="Software Development" data-sectors-list="Software Development"
+        data-industries="Software & SaaS"
+        data-industries-list="Software & SaaS"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="monterail">
+            <div class="company-name">
+                <a href="https://www.monterail.com" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Monterail</h2></a>
+                
+                <span class="oc-added">Added 27 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Software Development" aria-pressed="false" title="Filter by Software Development">Software Development</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://apply.workable.com/monterail/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Monterail"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/monterail/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Monterail on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="n8n" data-policy="remote"
+        data-sectors="Software Development Workflow Management Software" data-sectors-list="Software Development||Workflow Management Software"
+        data-industries="Software & SaaS Other"
+        data-industries-list="Software & SaaS||Other"
+        data-locations="Berlin"
+        data-locations-list="Berlin"
+        data-linkedin="n8n">
+            <div class="company-name">
+                <a href="https://n8n.io/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>n8n</h2></a>
+                
+                <span class="oc-added">Added 19 Jul 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Software Development" aria-pressed="false" title="Filter by Software Development">Software Development</button>
+                
+                <button type="button" class="sector-filter" data-sector="Workflow Management Software" aria-pressed="false" title="Filter by Workflow Management Software">Workflow Management Software</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Berlin" aria-pressed="false" title="Filter by Berlin">Berlin</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://n8n.io/careers/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at n8n"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/n8n/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="n8n on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Neurocom SA" data-policy="remote"
+        data-sectors="Consulting IT Services" data-sectors-list="Consulting||IT Services"
+        data-industries="IT Services & Consulting Professional & Business Services"
+        data-industries-list="IT Services & Consulting||Professional & Business Services"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="neurocom-sa">
+            <div class="company-name">
+                <a href="https://www.neurocom.gr/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Neurocom SA</h2></a>
+                
+                <span class="oc-added">Added 15 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Consulting" aria-pressed="false" title="Filter by Consulting">Consulting</button>
+                
+                <button type="button" class="sector-filter" data-sector="IT Services" aria-pressed="false" title="Filter by IT Services">IT Services</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.neurocom.gr/career/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Neurocom SA"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/neurocom-sa/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Neurocom SA on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Omilia" data-policy="remote"
+        data-sectors="AI Conversational AI Voice Technology" data-sectors-list="AI||Conversational AI||Voice Technology"
+        data-industries="AI & Machine Learning"
+        data-industries-list="AI & Machine Learning"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="omilia-conversational-ai">
+            <div class="company-name">
+                <a href="https://omilia.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Omilia</h2></a>
+                
+                <span class="oc-added">Added 8 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="AI" aria-pressed="false" title="Filter by AI">AI</button>
+                
+                <button type="button" class="sector-filter" data-sector="Conversational AI" aria-pressed="false" title="Filter by Conversational AI">Conversational AI</button>
+                
+                <button type="button" class="sector-filter" data-sector="Voice Technology" aria-pressed="false" title="Filter by Voice Technology">Voice Technology</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://omilia.com/careers/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Omilia"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/omilia-conversational-ai/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Omilia on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="OpenStateStack" data-policy="remote"
+        data-sectors="Blockchain Digital Identity" data-sectors-list="Blockchain||Digital Identity"
+        data-industries="Cybersecurity Fintech & Insurance"
+        data-industries-list="Cybersecurity||Fintech & Insurance"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="openstatestack">
+            <div class="company-name">
+                <a href="https://openstatestack.io/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>OpenStateStack</h2></a>
+                
+                <span class="oc-added">Added 2 Feb 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Blockchain" aria-pressed="false" title="Filter by Blockchain">Blockchain</button>
+                
+                <button type="button" class="sector-filter" data-sector="Digital Identity" aria-pressed="false" title="Filter by Digital Identity">Digital Identity</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://openstatestack.io/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at OpenStateStack"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/openstatestack/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="OpenStateStack on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Oumi" data-policy="remote"
+        data-sectors="AI Software Development" data-sectors-list="AI||Software Development"
+        data-industries="AI & Machine Learning Software & SaaS"
+        data-industries-list="AI & Machine Learning||Software & SaaS"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="oumi-ai">
+            <div class="company-name">
+                <a href="https://oumi.ai/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Oumi</h2></a>
+                
+                <span class="oc-added">Added 18 Jul 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="AI" aria-pressed="false" title="Filter by AI">AI</button>
+                
+                <button type="button" class="sector-filter" data-sector="Software Development" aria-pressed="false" title="Filter by Software Development">Software Development</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://oumi.ai/careers" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Oumi"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/oumi-ai/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Oumi on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Persado" data-policy="remote"
+        data-sectors="AI Digital Marketing Marketing Tech" data-sectors-list="AI||Digital Marketing||Marketing Tech"
+        data-industries="AI & Machine Learning Marketing & AdTech"
+        data-industries-list="AI & Machine Learning||Marketing & AdTech"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="persado">
+            <div class="company-name">
+                <a href="https://www.persado.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Persado</h2></a>
+                
+                <span class="oc-added">Added 8 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="AI" aria-pressed="false" title="Filter by AI">AI</button>
+                
+                <button type="button" class="sector-filter" data-sector="Digital Marketing" aria-pressed="false" title="Filter by Digital Marketing">Digital Marketing</button>
+                
+                <button type="button" class="sector-filter" data-sector="Marketing Tech" aria-pressed="false" title="Filter by Marketing Tech">Marketing Tech</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.persado.com/company/careers/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Persado"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/persado/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Persado on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Plentific" data-policy="remote"
+        data-sectors="Software Development" data-sectors-list="Software Development"
+        data-industries="Software & SaaS"
+        data-industries-list="Software & SaaS"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="plentific">
+            <div class="company-name">
+                <a href="https://www.plentific.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Plentific</h2></a>
+                
+                <span class="oc-added">Added 20 Feb 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Software Development" aria-pressed="false" title="Filter by Software Development">Software Development</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.plentific.com/careers/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Plentific"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/plentific/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Plentific on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Pod Network" data-policy="remote"
+        data-sectors="Blockchain & Web3 Fintech" data-sectors-list="Blockchain & Web3||Fintech"
+        data-industries="Fintech & Insurance"
+        data-industries-list="Fintech & Insurance"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="pod-dot-network">
+            <div class="company-name">
+                <a href="https://pod.network/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Pod Network</h2></a>
+                
+                <span class="oc-added">Added 19 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Blockchain & Web3" aria-pressed="false" title="Filter by Blockchain & Web3">Blockchain & Web3</button>
+                
+                <button type="button" class="sector-filter" data-sector="Fintech" aria-pressed="false" title="Filter by Fintech">Fintech</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://pod.network/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Pod Network"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/pod-dot-network/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Pod Network on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Quadible" data-policy="remote"
+        data-sectors="Data Security" data-sectors-list="Data Security"
+        data-industries="Cybersecurity"
+        data-industries-list="Cybersecurity"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="quadible">
+            <div class="company-name">
+                <a href="https://www.quadible.co.uk/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Quadible</h2></a>
+                
+                <span class="oc-added">Added 27 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Data Security" aria-pressed="false" title="Filter by Data Security">Data Security</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://apply.workable.com/quadible/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Quadible"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/quadible/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Quadible on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Repath Solutions" data-policy="remote"
+        data-sectors="IT Consulting IT Services" data-sectors-list="IT Consulting||IT Services"
+        data-industries="IT Services & Consulting"
+        data-industries-list="IT Services & Consulting"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="">
+            <div class="company-name">
+                <a href="https://repathsolutions.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Repath Solutions</h2></a>
+                
+                <span class="oc-added">Added 21 Feb 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="IT Consulting" aria-pressed="false" title="Filter by IT Consulting">IT Consulting</button>
+                
+                <button type="button" class="sector-filter" data-sector="IT Services" aria-pressed="false" title="Filter by IT Services">IT Services</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://repathsolutions.com/careers/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Repath Solutions"><span class="career-btn-label">Careers</span></a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="RetinAI" data-policy="remote"
+        data-sectors="Clinical Trials Healthcare Pharmaceuticals" data-sectors-list="Clinical Trials||Healthcare||Pharmaceuticals"
+        data-industries="Health & Life Sciences"
+        data-industries-list="Health & Life Sciences"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="retinai">
+            <div class="company-name">
+                <a href="https://www.retinai.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>RetinAI</h2></a>
+                
+                <span class="oc-added">Added 27 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Clinical Trials" aria-pressed="false" title="Filter by Clinical Trials">Clinical Trials</button>
+                
+                <button type="button" class="sector-filter" data-sector="Healthcare" aria-pressed="false" title="Filter by Healthcare">Healthcare</button>
+                
+                <button type="button" class="sector-filter" data-sector="Pharmaceuticals" aria-pressed="false" title="Filter by Pharmaceuticals">Pharmaceuticals</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://apply.workable.com/retinai/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at RetinAI"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/retinai/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="RetinAI on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Revolut" data-policy="remote"
+        data-sectors="Fintech" data-sectors-list="Fintech"
+        data-industries="Fintech & Insurance"
+        data-industries-list="Fintech & Insurance"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="revolut">
+            <div class="company-name">
+                <a href="https://www.revolut.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Revolut</h2></a>
+                
+                <span class="oc-added">Added 20 Feb 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Fintech" aria-pressed="false" title="Filter by Fintech">Fintech</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.revolut.com/careers/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Revolut"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/revolut/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Revolut on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="SalesCaptain" data-policy="remote"
+        data-sectors="AI GTM Strategy Outbound Sales" data-sectors-list="AI||GTM Strategy||Outbound Sales"
+        data-industries="AI & Machine Learning Marketing & AdTech"
+        data-industries-list="AI & Machine Learning||Marketing & AdTech"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="salescaptainio">
+            <div class="company-name">
+                <a href="https://salescaptain.io/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>SalesCaptain</h2></a>
+                
+                <span class="oc-added">Added 27 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="AI" aria-pressed="false" title="Filter by AI">AI</button>
+                
+                <button type="button" class="sector-filter" data-sector="GTM Strategy" aria-pressed="false" title="Filter by GTM Strategy">GTM Strategy</button>
+                
+                <button type="button" class="sector-filter" data-sector="Outbound Sales" aria-pressed="false" title="Filter by Outbound Sales">Outbound Sales</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://apply.workable.com/salescaptain/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at SalesCaptain"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/salescaptainio/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="SalesCaptain on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Siemens" data-policy="remote"
+        data-sectors="Energy Healthcare Industrial Automation Infrastructure" data-sectors-list="Energy||Healthcare||Industrial Automation||Infrastructure"
+        data-industries="Cloud & Infrastructure Health & Life Sciences Industrial & Manufacturing Energy & Resources"
+        data-industries-list="Cloud & Infrastructure||Health & Life Sciences||Industrial & Manufacturing||Energy & Resources"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="siemens">
+            <div class="company-name">
+                <a href="https://www.siemens.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Siemens</h2></a>
+                
+                <span class="oc-added">Added 1 Feb 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Energy" aria-pressed="false" title="Filter by Energy">Energy</button>
+                
+                <button type="button" class="sector-filter" data-sector="Healthcare" aria-pressed="false" title="Filter by Healthcare">Healthcare</button>
+                
+                <button type="button" class="sector-filter" data-sector="Industrial Automation" aria-pressed="false" title="Filter by Industrial Automation">Industrial Automation</button>
+                
+                <button type="button" class="sector-filter" data-sector="Infrastructure" aria-pressed="false" title="Filter by Infrastructure">Infrastructure</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://jobs.siemens.com/en_US/externaljobs" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Siemens"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/siemens/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Siemens on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Sticker Mule" data-policy="remote"
+        data-sectors="Printing Services" data-sectors-list="Printing Services"
+        data-industries="Professional & Business Services"
+        data-industries-list="Professional & Business Services"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="sticker-mule">
+            <div class="company-name">
+                <a href="https://www.stickermule.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Sticker Mule</h2></a>
+                
+                <span class="oc-added">Added 13 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Printing Services" aria-pressed="false" title="Filter by Printing Services">Printing Services</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.stickermule.com/careers" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Sticker Mule"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/sticker-mule/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Sticker Mule on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Sui Foundation" data-policy="remote"
+        data-sectors="Blockchain Cryptocurrency Web3" data-sectors-list="Blockchain||Cryptocurrency||Web3"
+        data-industries="Fintech & Insurance"
+        data-industries-list="Fintech & Insurance"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="sui-foundation">
+            <div class="company-name">
+                <a href="https://sui.io/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Sui Foundation</h2></a>
+                
+                <span class="oc-added">Added 9 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Blockchain" aria-pressed="false" title="Filter by Blockchain">Blockchain</button>
+                
+                <button type="button" class="sector-filter" data-sector="Cryptocurrency" aria-pressed="false" title="Filter by Cryptocurrency">Cryptocurrency</button>
+                
+                <button type="button" class="sector-filter" data-sector="Web3" aria-pressed="false" title="Filter by Web3">Web3</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://jobs.sui.io/jobs" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Sui Foundation"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/sui-foundation/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Sui Foundation on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="team.blue" data-policy="remote"
+        data-sectors="Software Development" data-sectors-list="Software Development"
+        data-industries="Software & SaaS"
+        data-industries-list="Software & SaaS"
+        data-locations="Crete"
+        data-locations-list="Crete"
+        data-linkedin="teamblue">
+            <div class="company-name">
+                <a href="https://team.blue/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>team.blue</h2></a>
+                
+                <span class="oc-added">Added 17 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Software Development" aria-pressed="false" title="Filter by Software Development">Software Development</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Crete" aria-pressed="false" title="Filter by Crete">Crete</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://team.blue/careers/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at team.blue"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/teamblue/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="team.blue on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Techbridge Global" data-policy="remote"
+        data-sectors="Employment Solutions Information Internet Technology" data-sectors-list="Employment Solutions||Information||Internet||Technology"
+        data-industries="IT Services & Consulting HR & Education Tech"
+        data-industries-list="IT Services & Consulting||HR & Education Tech"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="techbridgeltd">
+            <div class="company-name">
+                <a href="https://techbridgeglobal.io/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Techbridge Global</h2></a>
+                
+                <span class="oc-added">Added 13 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Employment Solutions" aria-pressed="false" title="Filter by Employment Solutions">Employment Solutions</button>
+                
+                <button type="button" class="sector-filter" data-sector="Information" aria-pressed="false" title="Filter by Information">Information</button>
+                
+                <button type="button" class="sector-filter" data-sector="Internet" aria-pressed="false" title="Filter by Internet">Internet</button>
+                
+                <button type="button" class="sector-filter" data-sector="Technology" aria-pressed="false" title="Filter by Technology">Technology</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://techbridge.org/careers/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Techbridge Global"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/techbridgeltd/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Techbridge Global on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="The Flex" data-policy="remote"
+        data-sectors="Real Estate" data-sectors-list="Real Estate"
+        data-industries="Professional & Business Services"
+        data-industries-list="Professional & Business Services"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="theflexglobal">
+            <div class="company-name">
+                <a href="https://theflex.global/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>The Flex</h2></a>
+                
+                <span class="oc-added">Added 21 Feb 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Real Estate" aria-pressed="false" title="Filter by Real Estate">Real Estate</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://theflex.global/careers" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at The Flex"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/theflexglobal/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="The Flex on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Toloka Annotators" data-policy="remote"
+        data-sectors="AI Data Annotation Machine Learning" data-sectors-list="AI||Data Annotation||Machine Learning"
+        data-industries="AI & Machine Learning Data & Analytics"
+        data-industries-list="AI & Machine Learning||Data & Analytics"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="toloka-annotators">
+            <div class="company-name">
+                <a href="https://toloka.ai/annotators" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Toloka Annotators</h2></a>
+                
+                <span class="oc-added">Added 27 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="AI" aria-pressed="false" title="Filter by AI">AI</button>
+                
+                <button type="button" class="sector-filter" data-sector="Data Annotation" aria-pressed="false" title="Filter by Data Annotation">Data Annotation</button>
+                
+                <button type="button" class="sector-filter" data-sector="Machine Learning" aria-pressed="false" title="Filter by Machine Learning">Machine Learning</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://apply.workable.com/toloka-annotators/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Toloka Annotators"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/toloka-annotators/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Toloka Annotators on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Toptal" data-policy="remote"
+        data-sectors="Freelance Platforms" data-sectors-list="Freelance Platforms"
+        data-industries="IT Services & Consulting"
+        data-industries-list="IT Services & Consulting"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="toptal">
+            <div class="company-name">
+                <a href="https://www.toptal.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Toptal</h2></a>
+                
+                <span class="oc-added">Added 13 Jan 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Freelance Platforms" aria-pressed="false" title="Filter by Freelance Platforms">Freelance Platforms</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.toptal.com/careers" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Toptal"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/toptal/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Toptal on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="TRG Tech Research Group" data-policy="remote"
+        data-sectors="Intelligence Insights IT Services and IT Consulting" data-sectors-list="Intelligence Insights||IT Services and IT Consulting"
+        data-industries="Data & Analytics IT Services & Consulting"
+        data-industries-list="Data & Analytics||IT Services & Consulting"
+        data-locations="Cyprus"
+        data-locations-list="Cyprus"
+        data-linkedin="trg-intelligence-group">
+            <div class="company-name">
+                <a href="https://www.trgint.com/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>TRG Tech Research Group</h2></a>
+                
+                <span class="oc-added">Added 2 Feb 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Intelligence Insights" aria-pressed="false" title="Filter by Intelligence Insights">Intelligence Insights</button>
+                
+                <button type="button" class="sector-filter" data-sector="IT Services and IT Consulting" aria-pressed="false" title="Filter by IT Services and IT Consulting">IT Services and IT Consulting</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Cyprus" aria-pressed="false" title="Filter by Cyprus">Cyprus</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.careers.trgint.com/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at TRG Tech Research Group"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/trg-intelligence-group/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="TRG Tech Research Group on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="Vimachem - IIoT Pharma 4.0 AI Platform" data-policy="remote"
+        data-sectors="Biotechnology" data-sectors-list="Biotechnology"
+        data-industries="Health & Life Sciences"
+        data-industries-list="Health & Life Sciences"
+        data-locations=""
+        data-locations-list=""
+        data-linkedin="vimachem">
+            <div class="company-name">
+                <a href="https://www.vimachem.com" target="_blank" rel="noopener noreferrer" class="company-link"><h2>Vimachem - IIoT Pharma 4.0 AI Platform</h2></a>
+                
+                <span class="oc-added">Added 19 Mar 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Biotechnology" aria-pressed="false" title="Filter by Biotechnology">Biotechnology</button>
+                
+            </div>
+            <div class="company-tags">
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.vimachem.com/company/careers/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at Vimachem - IIoT Pharma 4.0 AI Platform"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/vimachem/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="Vimachem - IIoT Pharma 4.0 AI Platform on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="VODA.ai" data-policy="remote"
+        data-sectors="Asset Management" data-sectors-list="Asset Management"
+        data-industries="Fintech & Insurance"
+        data-industries-list="Fintech & Insurance"
+        data-locations="Athens"
+        data-locations-list="Athens"
+        data-linkedin="voda-ai">
+            <div class="company-name">
+                <a href="https://www.voda.ai/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>VODA.ai</h2></a>
+                
+                <span class="oc-added">Added 20 Feb 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="Asset Management" aria-pressed="false" title="Filter by Asset Management">Asset Management</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Athens" aria-pressed="false" title="Filter by Athens">Athens</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://careers.voda.ai/" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at VODA.ai"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/voda-ai/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="VODA.ai on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+        <article class="company-row" data-name="x1F" data-policy="remote"
+        data-sectors="IT Services and IT Consulting" data-sectors-list="IT Services and IT Consulting"
+        data-industries="IT Services & Consulting"
+        data-industries-list="IT Services & Consulting"
+        data-locations="Hamburg"
+        data-locations-list="Hamburg"
+        data-linkedin="x1f">
+            <div class="company-name">
+                <a href="https://x1f.one/" target="_blank" rel="noopener noreferrer" class="company-link"><h2>x1F</h2></a>
+                
+                <span class="oc-added">Added 11 Jul 2026</span>
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="sector-filter" data-sector="IT Services and IT Consulting" aria-pressed="false" title="Filter by IT Services and IT Consulting">IT Services and IT Consulting</button>
+                
+            </div>
+            <div class="company-tags">
+                
+                <button type="button" class="company-location-tag" data-location="Hamburg" aria-pressed="false" title="Filter by Hamburg">Hamburg</button>
+                
+            </div>
+            <div class="company-links">
+                <a class="company-career-link" href="https://www.x1f.one/en/jobs" target="_blank" rel="noopener noreferrer"
+                    aria-label="Careers at x1F"><span class="career-btn-label">Careers</span></a>
+                
+                <a class="company-linkedin" href="https://www.linkedin.com/company/x1f/" target="_blank"
+                    rel="noopener noreferrer" title="LinkedIn" aria-label="x1F on LinkedIn">
+                    <svg width="14" height="14" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M20.45 20.45h-3.56v-5.57c0-1.33-.03-3.04-1.86-3.04-1.86 0-2.15 1.45-2.15 2.95v5.66H9.33V9h3.41v1.56h.05c.48-.9 1.64-1.86 3.37-1.86 3.6 0 4.27 2.37 4.27 5.45v6.3zM5.34 7.43a2.07 2.07 0 1 1 0-4.14 2.07 2.07 0 0 1 0 4.14zM7.12 20.45H3.56V9h3.56v11.45z" /></svg>
+                </a>
+                
+            </div>
+        </article>
+        
+    </div>
+</section>
+<p id="jobs-empty" class="oc-empty" hidden>No employers match these filters.</p>
+<div class="oc-pagination" id="paginationControls">
+    <button type="button" id="prevBtn" class="oc-button">Prev</button>
+    <span id="pageIndicator">01</span>
+    <button type="button" id="nextBtn" class="oc-button">Next</button>
+</div>
+
+
+
+<p class="oc-add">
+    <a href="https://github.com/leftkats/greek-software-ecosystem/issues/new?template=02-add-company.yml" target="_blank" rel="noopener noreferrer">Add an employer on GitHub</a>
+</p>
+
+    </main>
+
+    <footer class="site-footer" aria-label="Repository and disclaimer">
+        <div>
+            <a href="https://github.com/leftkats/greek-software-ecosystem">GitHub</a>
+            <a href="https://github.com/leftkats/greek-software-ecosystem/blob/main/contributing.md" target="_blank" rel="noopener noreferrer">Contribute</a>
+            <details>
+                <summary>Disclaimer</summary>
+                <div class="site-disclaimer"><p>
+    This project is for community and educational purposes only. Data is aggregated from public sources
+    (company websites, LinkedIn, and other public career pages).
+</p>
+<p>
+    Non-affiliation: this project is independent and not affiliated with, sponsored by, or endorsed by
+    any listed company. Remote, hybrid, and on-site labels are crowdsourced and may be wrong. Always verify
+    openings, work arrangements, and policies on each employer's official website using the listed URLs.
+</p></div>
+            </details>
+        </div>
+    </footer>
+
+    
+
+<script type="application/json" id="agtj-config">{"itemsPerPage": 30, "showWorkableJobCounts": false}</script>
+<script src="/greek-software-ecosystem/assets/js/site-chrome.js"></script>
+<script src="/greek-software-ecosystem/assets/js/index.js"></script>
+
+</body>
+
+</html>
